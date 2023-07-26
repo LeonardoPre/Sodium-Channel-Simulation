@@ -13,6 +13,6 @@ conda env update -f environment.yml
 ```
 4. Activate the environment and start the jupyter notebook server.
 ```commandline
-conda activate normal_form_reduction
+conda activate neuronal_dynamics
 jupyter notebook
 ```

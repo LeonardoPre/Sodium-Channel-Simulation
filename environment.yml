@@ -1,0 +1,17 @@
+name: neuronal_dynamics
+channels:
+  - defaults
+dependencies:
+  - jupyter
+  - python
+  - matplotlib
+  - numpy=1.23
+  - sympy
+  - pip
+  - pip:
+      - brian2
+      - git+https://itbgit.biologie.hu-berlin.de/compneurophys/autoutils
+      - git+https://itbgit.biologie.hu-berlin.de/compneurophys/brianutils.git
+      - git+https://github.com/auto-07p/auto-07p
+
+
