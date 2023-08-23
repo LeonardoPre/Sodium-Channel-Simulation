@@ -5,9 +5,10 @@ dependencies:
   - jupyter
   - python
   - matplotlib
-  - numpy=1.23
+  - numpy
   - sympy
   - pip
+  - ipympl
   - pip:
       - brian2
       - git+https://itbgit.biologie.hu-berlin.de/compneurophys/autoutils
