@@ -1,0 +1,41 @@
+{
+   "ode": [
+    "C_m*dv/dt = I_app - I_L - I_K - I_Ca",
+    "dn/dt = phi*(n_inf-n)/tau_n"
+  ],
+  "definitions":
+  {
+    "I_L" : "g_L*(v-E_L)",
+    "I_K" : "g_K*n*(v-E_K)",
+    "I_Ca" : "g_Ca*m_inf*(v-E_Ca)"
+
+  },
+  "init_states":
+  {
+    "v" : "-60 * mV",
+    "n" : "0.1"
+  },
+  "functions":
+  {
+    "m_inf": "1/2*(1+tanh((v-v_1)/v_2))",
+    "tau_n": "1/cosh((v-v_3)/(2*v_4))",
+    "n_inf": "1/2*(1+tanh((v-v_3)/v_4))"
+  },
+  "parameters":
+  {
+    
+    "I_app": "0 * uA / cm2",
+    "phi": "0.04 / ms",
+    "g_Ca": "4.4 * msiemens / cm2",
+    "v_3": "2 * mV",
+    "v_4": "30 * mV",
+    "E_Ca": "120 * mV",
+    "E_K": "-84 * mV",
+    "E_L": "-60 * mV",
+    "g_K": "8 * msiemens / cm2",
+    "g_L": "2 * msiemens / cm2",
+    "v_1": "-1.2 * mV",
+    "v_2": "18 * mV",
+    "C_m" : "20 * ufarad / cm2"
+  }
+}
