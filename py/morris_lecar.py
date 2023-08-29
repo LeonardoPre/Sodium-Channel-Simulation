@@ -1,83 +1,35 @@
+from __future__ import annotations
+
 import auto
 import numpy as np
 import brian2 as b2
 import matplotlib.pyplot as plt
 import pickle as pickle
 import autoutils
-import copy
+import json
 import os
+import brianutils
 
 import utils.auto_helper as auto_helper
 
 from typing import Any
 from pathlib import Path
 from enum import Enum
+from contextlib import contextmanager
+
+I_APP_STR: str = "I_app"
 
 from regimes import Regimes, ML_PARAMS_HOPF, ML_PARAMS_SNIC, ML_PARAMS_HOPF_AUTO, ML_PARAMS_SNIC_AUTO
-
-#NOTE maybe all equations on
-# steady state gating variables relations
-M_INF: str = "(1/2*(1+tanh((v-v_1)/v_2)))"
-N_INF: str = "(1/2*(1+tanh((v-v_3)/v_4)))"
-# dependence of the potassium channels time constant (how fast they open/close) on the voltage
-TAU_N: str = "(1/cosh((v-v_3)/(2*v_4)))"
-
-
-
-
+from json_auto_helper import generic_neuron_from_json, get_expressions_and_ss
 class ModelML():
-    #brian equations
-    ml_eqs: str = """
-        dv/dt = 1/C_m * (I_app - g_L * (v - E_L) - g_K * n * (v - E_K) - g_Ca * m_inf * (v - E_Ca)): volt
-        dn/dt = phi * (n_inf - n) / tau_n : 1
-
-        m_inf = 1/2*(1+tanh((v-v_1)/v_2)) : 1
-        tau_n = 1/cosh((v-v_3)/(2*v_4)) : 1
-        n_inf = 1/2*(1+tanh((v-v_3)/v_4)) : 1
-
-        I_app: amp/metre**2
-        C_m: farad/metre**2
-        E_L: volt
-        E_K: volt
-        E_Ca: volt
-        g_L: siemens/metre**2
-        g_K: siemens/metre**2
-        g_Ca: siemens/metre**2
-        v_1: volt
-        v_2: volt
-        v_3: volt
-        v_4: volt
-        phi: 1/second
-        """
     model_name = "ml"
-    #auto_equations
-    ml_eqs_auto = [
-    f"1/C_m * (I_app - g_L * (v - E_L) - g_K * n * (v - E_K) - g_Ca * {M_INF} * (v - E_Ca))",
-    f"phi * ({N_INF} - n) / {TAU_N}"]
-        
-    def __init__(self, regime: Enum, I_app, v_init: float|int,
-                 n_init: float, duration: int|None = None,
-                 output_dir: Path| None = None) -> None:
+    def __init__(self, regime: Enum, I_app,
+                 model_json_path: Path,
+                 neuron_snap: generic_neuron_from_json,
+                 duration: int|None = None,
+                 output_dir: Path| None = None, 
+                 I_app_val_rest: float|int = 60) -> None:
         self.regime = regime
-        
-        if regime == Regimes.HOPF:
-            self.brian_params = ML_PARAMS_HOPF
-            self.auto_params = ML_PARAMS_HOPF_AUTO
-        elif regime == Regimes.SNIC:
-            self.brian_params = ML_PARAMS_SNIC
-            self.auto_params = ML_PARAMS_SNIC_AUTO
-        else:
-            raise ValueError("Regime not defined!")
-        
-        self.n_init = n_init
-        self.v_init = v_init
-        self.I_app = I_app
-        self.inits = {'v': v_init, 'n': n_init}
-        
-        if duration == None:
-            self.duration = 1 * b2.second 
-        else:
-            self.duration = duration
 
         if output_dir == None:
             self.output_dir = Path.cwd()
@@ -88,7 +40,44 @@ class ModelML():
         self.brian_dir.mkdir(parents=True, exist_ok=True)
         self.auto_dir = self.output_dir.joinpath("auto")
         self.auto_dir.mkdir(parents=True, exist_ok=True)
+
         
+        #loading for brian
+        with open(model_json_path) as j:
+            self.model = json.load(j)
+        
+        self.brian_params = self.model['init_states']
+        self.param_names = list(self.params.keys())
+        self.inits: dict[str, float|int] = self.model['init_states']
+        self.brian_eqs = eqs = brianutils.load_model(self.model, self.param_names)
+        
+        
+        #attributes needed for auto
+        self.neuron_snap = neuron_snap
+        
+        self.brian_params = generic_neuron_from_json(model_json_path)
+        
+        self.params_bif = {I_APP_STR: f'{str(I_app_val_rest)}*uA/cm2'}  # parameters with respect to which we want to do continuation (here just applied current)
+        self.params_auto_bif = {I_APP_STR: I_app_val_rest}  # bifurcation parameters for auto (without physical units)
+
+        
+        self.n_init = self.inits['n']
+        self.v_init = self.inits['v']
+        self.I_app = I_app
+        var, rhs, spike_criterion, jac, inits_for_auto = get_expressions_and_ss(
+            neuron_snap, self.params_bif, self.params_auto_bif, self.str_I_app)
+
+        with cwd(self.auto_dir):
+            self.unames, self.parnames = autoutils.writeFP(
+                self.model_name, bifpar=self.params_auto_bif,
+                rhs=rhs, var=var, bc=[], ic=[])
+        
+        if duration == None:
+            self.duration = 1 * b2.second 
+        else:
+            self.duration = duration
+    
+    #TODO change both at the same time  
     @property
     def n_init(self):
         return self._n_init
@@ -185,13 +174,20 @@ class ModelML():
         # plot trajectory
         ax.plot(solution['v']/b2.mV, solution['n'], **kwargs)
     
-    def generate_auto_files(self) -> tuple[dict[Any, str], dict[Any, str]]:
-        os.chdir(self.auto_dir)
-        unames, parnames = autoutils.writeFP(
-            self.model_name, bifpar=self.auto_params, rhs=self.ml_eqs_auto,
-            var=["v", "n"], bc=[], ic=[])
-        os.chdir(self.output_dir)
-        return unames, parnames
+    #TODO add plotting for auto
     
-    
-#TODO add auto to the class and maybe a better way for the equations
+@contextmanager
+def cwd(path: Path):
+    """
+    contextmanager for directory, when leaving returns to initial directory.
+    Similar to "cd -"
+
+    Args:
+        path (Path): path to dir
+    """
+    oldpwd = Path.cwd()
+    os.chdir(path)
+    try:
+        yield
+    finally:
+        os.chdir(oldpwd)
