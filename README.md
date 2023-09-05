@@ -11,7 +11,7 @@ Nothing written in stone, this is just a sketch.
 
 ### Step 1: the model by Cressman et al.
 
-- Develop little framework to: load a model, run and plot simulations, compute and plot bifurcation diagrams. Does not have to be fancy, just something practical enough.
+- Developing little framework to: load a model, maybe change some parameter values, run and plot simulations, compute and plot bifurcation diagrams. Does not have to be fancy, just something practical enough.
 - Starting to read paper by Cressman et al. "The influence of sodium and potassium dynamics on excitability, seizures, and the stability of persistent states: I. Single neuron dynamics" (2009).
 - Implementing the two versions of their model: the full model (6-dimensional, equations 1 to 5) and the reduced model (2-dimensional, equations 2 to 5 + averaged currents in Appendix). Using json files or whatever seems convenient. Maybe useful: their implementation in the ModelDB database: https://modeldb.science/136773?tab=2. Note: the paper has a few typos, see explanation in https://modeldb.science/136773?tab=2&file=CressmanEtAl2009/Cressman_et_al_JCNS_1_reducedmodel.ode.
 - Sanity check: reproducing Figure 1 (simulation of both full and reduced models, e.g. with Brian).
