@@ -1,0 +1,8 @@
+#define v	u[0]
+#define n	u[1]
+#define I_app	par[0]
+#define period	par[10]
+#define v_left	u0[0]
+#define n_left	u0[1]
+#define v_right	u1[0]
+#define n_right	u1[1]
