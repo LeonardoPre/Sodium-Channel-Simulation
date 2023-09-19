@@ -4,8 +4,8 @@
      "dn/dt = psi*(alpha_n*(1-n)-beta_q*n)",
      "dh/dt = psi*(alpha_h*(1-h)-beta_h*h)",
      "dCa_i/dt = -0.002*g_Ca*(V-V_Ca)/(1+exp(-1*(V+25))/2.5) - Ca_i/80",
-     "dK_o/dt = -0.33 * I_K - 2 * beta * I_pump - I_glia - I_diff",
-     "dNa_i/dt = 0.33*(I_Na/beta)- 3 * I_pump"
+     "dK_o/dt = -0.33 * I_K - 2.0 * my_beta * I_pump - I_glia - I_diff",
+     "dNa_i/dt = 0.33*(I_Na/my_beta)- 3 * I_pump"
    ],
    "definitions":
    {
@@ -53,7 +53,7 @@
      "V_Cl": "-81.93 *  mV",
      "g_Ca": "0.1 * msiemens/meter**2",
      "V_Ca": "120 * mV",
-     "beta": "7.0",
+     "my_beta": "7.0",
      "roh": "1.25 * mmolar",
      "G_glia": "66 * mmolar/second",
      "epsilon": "1.2 * 1/second",
