@@ -31,7 +31,7 @@
      "I_Na": "-g_Na* (m_inf**3)*h*(v - V_Na)-g_NaL(v-V_Na)",
      "I_K": " -(g_K*n**4+(g_AHP*Ca_i)/(1+Ca_i))*(v-V_K)-g_KL*(v-V_K)",
      "I_Cl": " -g_CIL*(v-V_Cl)",
-     "I_pump": "(roh/(1.0+exp((25.0 * mmolar-Na_i)/3.0* mmolar))*(1.0/1.0+exp((5.5 * mmolar-K_o)/mmolar))",
+     "I_pump": "roh/(1.0+exp((25.0 * mmolar-Na_i)/3.0* mmolar))*(1.0/1.0+exp((5.5 * mmolar-K_o)/mmolar))",
      "I_glia": "G_glia/(1.0+ exp((18*mmolar-K_o)/2.5*mmolar))",
      "I_diff": "epsilon*(K_o - k_oinf)",
      "V_Na": "26.64*log(Na_o/Na_i) * mV",
