@@ -112,15 +112,7 @@ int main()
 
 void FullModel(double x, double y[], double dydx[])
 {
-	/*
-	as a reference
-	y[1]=V, the membrane voltage
-	y[2]=n, gating variable
-	y[3]=h, gating variable
-	y[4]=[K]_o, the extracellular potassium concentration
-	y[5]=[Na]_i, the intracellular sodium concentration
-	y[6]=[Ca], the calcium concentration
-	*/
+	
 	alpha_n = 0.01 * (y[1]+34.0)/( 1.0 - exp(-0.1 * (y[1]+34.0)) );
     beta_n = 0.125 * exp(-(y[1]+44.0)/80.0);
 	alpha_m = 0.1 * (y[1]+30.0)/( 1.0 - exp(-0.1 * (y[1]+30.0)) );
@@ -152,12 +144,12 @@ void FullModel(double x, double y[], double dydx[])
 	y[5]=[Na]_i, the intracellular sodium concentration
 	y[6]=[Ca], the calcium concentration
 	*/
-	dydx[1] = (1.0/Cm)*(-Ina -Ik -Icl);
+	dydx[1] = (1.0/Cm)*(-Ina);// -Ik -Icl);
 	dydx[2] = phi*(alpha_n*(1-y[2])-beta_n*y[2]);
 	dydx[3] = phi*(alpha_h*(1-y[3])-beta_h*y[3]);
-	dydx[4] = (1/tau)*(gamma*beta*Ik -2.0*beta*Itildepump -Itildeglia -Itildediffusion);
-	dydx[5] = (1/tau)*(-gamma*Ina -3.0*Itildepump);
-	dydx[6] = -0.002*g_ca*(y[1]-E_ca)/(1+exp(-(y[1]+25.0)/2.5)) -y[6]/80.0;
+	dydx[4] = 0.0000001*(1/tau)*(gamma*beta*Ik -2.0*beta*Itildepump -Itildeglia -Itildediffusion); // tau = 1000; gamma = 0.044494542
+	dydx[5] = 0.0000001*(1/tau)*(-gamma*Ina -3.0*Itildepump);
+	dydx[6] = 0.0000001*(-0.002*g_ca*(y[1]-E_ca)/(1+exp(-(y[1]+25.0)/2.5)) -y[6]/80.0);
 
 }
 

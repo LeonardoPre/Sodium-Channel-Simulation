@@ -1,11 +1,11 @@
 {
   "ode": [
-   "C*dv/dt = I_Na + I_K + I_Cl",
+   "C*dv/dt = I_Na",
    "dn/dt = psi*(alpha_n*(1-n)-beta_n*n)",
    "dh/dt = psi*(alpha_h*(1-h)-beta_h*h)",
-   "dCa_i/dt = (-0.002*(mM*cm2/ucoulomb)*g_Ca*(v-V_Ca)/(1+exp((-1*(v+25*mV))/(2.5*mV))) -  Ca_i/(80 * ms))",
-   "dK_o/dt = (-0.33*(mM*cm2/ucoulomb) * I_K - 2.0 * my_beta * I_pump - I_glia - I_diff)",
-   "dNa_i/dt = (0.33*(mM*cm2/ucoulomb)*(I_Na/my_beta)- 3 * I_pump)"
+   "dCa_i/dt = 0.0000001*(-0.002*(mM*cm2/ucoulomb)*g_Ca*(v-V_Ca)/(1+exp((-1*(v+25*mV))/(2.5*mV))) -  Ca_i/(80 * ms))",
+   "dK_o/dt = 0.0000001*(-0.33*(mM*cm2/ucoulomb) * I_K - 2.0 * my_beta * I_pump - I_glia - I_diff)",
+   "dNa_i/dt = 0.0000001*(0.33*(mM*cm2/ucoulomb)*(I_Na/my_beta)- 3 * I_pump)"
  ],
  "definitions":
  {
