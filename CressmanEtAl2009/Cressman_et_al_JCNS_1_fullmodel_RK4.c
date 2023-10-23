@@ -34,21 +34,21 @@ int main()
 	y[5]=[Na]_i, the intracellular sodium concentration
 	y[6]=[Ca], the calcium concentration
 	*/
-	y = dvector(1, 6);
-    derivs = dvector(1, 6);
+	y = dvector(1, 6); //array containing the initial states
+    derivs = dvector(1, 6); //vector containing the ode's
 
     /* set initial conditions */
-	y[1]=-50;
-	y[2]=0.08553;
-	y[3]=0.96859;
-	y[4]=7.8;
-	y[5]=15.5;
-	y[6]=0.0;
+	y[1]=-50; // V
+	y[2]=0.08553; //n
+	y[3]=0.96859; //h
+	y[4]=7.8; //K_o
+	y[5]=15.5; //Na_i
+	y[6]=0.0; //Ca_i
 
 	/* set parameters */
 
-	gamma = 0.044494542;
-	tau = 1000.0;
+	gamma = 0.044494542; // didnt use
+	tau = 1000.0; //didnt use
 	beta = 7.0;
 
 	rho = 1.25;
@@ -112,16 +112,25 @@ int main()
 
 void FullModel(double x, double y[], double dydx[])
 {
+	/*
+	as a reference
+	y[1]=V, the membrane voltage
+	y[2]=n, gating variable
+	y[3]=h, gating variable
+	y[4]=[K]_o, the extracellular potassium concentration
+	y[5]=[Na]_i, the intracellular sodium concentration
+	y[6]=[Ca], the calcium concentration
+	*/
 	alpha_n = 0.01 * (y[1]+34.0)/( 1.0 - exp(-0.1 * (y[1]+34.0)) );
     beta_n = 0.125 * exp(-(y[1]+44.0)/80.0);
 	alpha_m = 0.1 * (y[1]+30.0)/( 1.0 - exp(-0.1 * (y[1]+30.0)) );
 	beta_m = 4.0 * exp(-(y[1]+55.0)/18.0);
 	alpha_h = 0.07 * exp(-(y[1]+44.0)/20.0);
-	beta_h = 1.0/( 1.0 + exp(-0.1 * (y[1]+14.0)) );
+	beta_h = 1.0/( 1.0 + exp(-0.1 * (y[1]+14.0)) ); //NOTE this is different from the paper
 
 	m_inf = alpha_m/(alpha_m + beta_m);
 
-	Kin = 158.0-y[5];
+	Kin = 158.0-y[5]; // different
 	Naout = 144.0-beta*(y[5]-18.0);
 
 	E_k = 26.64 * log((y[4]/Kin));
