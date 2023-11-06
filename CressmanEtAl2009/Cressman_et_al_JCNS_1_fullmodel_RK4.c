@@ -34,21 +34,21 @@ int main()
 	y[5]=[Na]_i, the intracellular sodium concentration
 	y[6]=[Ca], the calcium concentration
 	*/
-	y = dvector(1, 6); //array containing the initial states
-    derivs = dvector(1, 6); //vector containing the ode's
+	y = dvector(1, 6);
+    derivs = dvector(1, 6);
 
     /* set initial conditions */
-	y[1]=-50; // V
-	y[2]=0.08553; //n
-	y[3]=0.96859; //h
-	y[4]=7.8; //K_o
-	y[5]=15.5; //Na_i
-	y[6]=0.0; //Ca_i
+	y[1]=-50;
+	y[2]=0.08553;
+	y[3]=0.96859;
+	y[4]=7.8;
+	y[5]=15.5;
+	y[6]=0.0;
 
 	/* set parameters */
 
-	gamma = 0.044494542; // didnt use
-	tau = 1000.0; //didnt use
+	gamma = 0.044494542;
+	tau = 1000.0;
 	beta = 7.0;
 
 	rho = 1.25;
@@ -76,11 +76,11 @@ int main()
 	totalsteps = (int)(1000*seconds/timestep);
 
 	/* preintegrate to remove transients */
-	for (j=1; j<=5000; j++) {
-		FullModel(time, y, derivs);
-		rk4(y, derivs, 6, time, timestep, y, FullModel);
-		time = time + timestep;
-	}
+	// for (j=1; j<=5000; j++) {
+	// 	FullModel(time, y, derivs);
+	// 	rk4(y, derivs, 6, time, timestep, y, FullModel);
+	// 	time = time + timestep;
+	// }
 
 	time = 0.0;
 
@@ -112,17 +112,16 @@ int main()
 
 void FullModel(double x, double y[], double dydx[])
 {
-	
 	alpha_n = 0.01 * (y[1]+34.0)/( 1.0 - exp(-0.1 * (y[1]+34.0)) );
     beta_n = 0.125 * exp(-(y[1]+44.0)/80.0);
 	alpha_m = 0.1 * (y[1]+30.0)/( 1.0 - exp(-0.1 * (y[1]+30.0)) );
 	beta_m = 4.0 * exp(-(y[1]+55.0)/18.0);
 	alpha_h = 0.07 * exp(-(y[1]+44.0)/20.0);
-	beta_h = 1.0/( 1.0 + exp(-0.1 * (y[1]+14.0)) ); //NOTE this is different from the paper
+	beta_h = 1.0/( 1.0 + exp(-0.1 * (y[1]+14.0)) );
 
 	m_inf = alpha_m/(alpha_m + beta_m);
 
-	Kin = 158.0-y[5]; // different
+	Kin = 158.0-y[5];
 	Naout = 144.0-beta*(y[5]-18.0);
 
 	E_k = 26.64 * log((y[4]/Kin));
@@ -144,12 +143,12 @@ void FullModel(double x, double y[], double dydx[])
 	y[5]=[Na]_i, the intracellular sodium concentration
 	y[6]=[Ca], the calcium concentration
 	*/
-	dydx[1] = (1.0/Cm)*(-Ina);// -Ik -Icl);
+	dydx[1] = (1.0/Cm)*(-Ina -Ik -Icl);
 	dydx[2] = phi*(alpha_n*(1-y[2])-beta_n*y[2]);
 	dydx[3] = phi*(alpha_h*(1-y[3])-beta_h*y[3]);
-	dydx[4] = 0.0000001*(1/tau)*(gamma*beta*Ik -2.0*beta*Itildepump -Itildeglia -Itildediffusion); // tau = 1000; gamma = 0.044494542
-	dydx[5] = 0.0000001*(1/tau)*(-gamma*Ina -3.0*Itildepump);
-	dydx[6] = 0.0000001*(-0.002*g_ca*(y[1]-E_ca)/(1+exp(-(y[1]+25.0)/2.5)) -y[6]/80.0);
+	dydx[4] = (1/tau)*(gamma*beta*Ik -2.0*beta*Itildepump -Itildeglia -Itildediffusion);
+	dydx[5] = (1/tau)*(-gamma*Ina -3.0*Itildepump);
+	dydx[6] = -0.002*g_ca*(y[1]-E_ca)/(1+exp(-(y[1]+25.0)/2.5)) -y[6]/80.0;
 
 }
 
@@ -187,4 +186,3 @@ void rk4(double y[], double dydx[], int n, double x, double h, double yout[],
     free_dvector(dym,1,n);
 }
 #undef NRANSI
-

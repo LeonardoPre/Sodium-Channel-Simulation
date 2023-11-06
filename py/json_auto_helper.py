@@ -7,6 +7,7 @@ from copy import copy
 import json
 from sympy import S, symbols, lambdify
 from scipy.integrate import odeint
+from brian2 import units
 
 
 # This function extracts sympy expressions from the class neuron (neuron_snap) that are then used by auto, and runs an ode to find the steady state
@@ -143,9 +144,7 @@ class generic_neuron_from_json():
 
 
         ##### Defining units as 1 to replace later (erase them..)
-        baseunits2 = [('mV', 1), ('ms', 1), ('second', 1), ('cm2', 1), ('ulitre', 1), ('uF', 1), ('psiemens', 1),
-                      ('um2', 1), ('msiemens', 1), ('cm', 1), ('kelvin', 1), ('mM', 1), ('mol', 1), ('uA', 1),
-                      ('mjoule', 1), ('coulomb', 1), ('ufarad', 1)]
+        baseunits2 = [(unit, 1) for unit in units.__all__]
         # louisiane: replaced "cm3" with "litre"
         ##### Replacing units for ones.. in the expressions..
         varrhs = [(i, sympy.S(j).subs(baseunits2))
