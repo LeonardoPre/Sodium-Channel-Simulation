@@ -14,7 +14,7 @@
 # 	kbath = bath potassium concentration
 #	glia = strength of glia
 
-par rho=01.25, epsilon=1.2, kbath=4.0, glia=66
+par rho=01.25, epsilon=1.2, kbath=8.0, glia=66
 
 # Below are the fits to the average potassium and sodium membrane currents.
 # The published paper has a few typographical errors. Most importantly, note
@@ -59,6 +59,6 @@ nai'=0.04714*Ina((ko/ki),(nai/nao))-3.0*ipumps
 
 ####
 
-@ TOTAL=1000,BOUND=10000
+@ TOTAL=100,BOUND=10000
 done
 
