@@ -1,7 +1,7 @@
 {
   "ode": [
-    "dK_o/dt = (0.33*I_Kinf - 14.0 * I_pump- I_glia - I_diff)*mM/second",
-    "dNa_i/dt = (0.04714 * I_Nainf - 3.0 * I_pump)mM/second"
+    "dK_o/dt = (0.33*I_Kinf- 14.0 * I_pump- I_glia - I_diff)*mM/second",
+    "dNa_i/dt = (0.04714 * I_Nainf - 3.0 * I_pump)*mM/second"
  ],
  "definitions":
  {
@@ -26,7 +26,7 @@
    "g_lK": "A_lK * exp(-lambdA_lK * K_o_i)",
    "I_pump": "(rho/(1.0+exp((25.0*mM-Na_i)/(3.0*mM)))*(1.0/(1.0+exp(5.5-K_o/mM))))",
    "I_glia": "G_glia/(1.0+ exp((18*mM-K_o)/(2.5*mM)))",
-   "I_diff": "epsilon*(K_o - k_oinf)"
+   "I_diff": "epsilon*(K_o - k_oinf)/mM"
  },
  "parameters":
 {
