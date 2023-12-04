@@ -49,7 +49,7 @@
    "lambdA_lK": "32.5",
    "rho": "1.25",
    "epsilon": "1.2",
-   "k_oinf": "4.0 * mM",
+   "k_oinf": "8.0 * mM",
    "G_glia": "66",
    "my_beta": "7.0"
  }
