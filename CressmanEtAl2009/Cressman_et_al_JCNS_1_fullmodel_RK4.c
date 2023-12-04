@@ -14,7 +14,7 @@ void rk4(double [], double [], int, double, double, double [],
 /* Global variables */
 double alpha_n, alpha_m, alpha_h, beta_n, beta_m, beta_h, m_inf,
 	Kin, Naout, E_k, E_na, E_cl, E_ca, Ina, Ik, Icl, Itildepump, Itildeglia, Itildediffusion,
-	Cm, g_na, g_naL, g_k, g_kL, g_ahp, g_clL, g_ca, gamma, beta, tau, phi,
+	Cm, g_na, g_naL, g_k, g_kL, g_ahp, g_clL, g_ca, gamma2, beta, tau, phi,
 	rho, glia, epsilon, kbath;
 
 int main()
@@ -47,7 +47,7 @@ int main()
 
 	/* set parameters */
 
-	gamma = 0.044494542;
+	gamma2 = 0.044494542;
 	tau = 1000.0;
 	beta = 7.0;
 
@@ -109,7 +109,6 @@ int main()
 }
 
 /*****/
-
 void FullModel(double x, double y[], double dydx[])
 {
 	alpha_n = 0.01 * (y[1]+34.0)/( 1.0 - exp(-0.1 * (y[1]+34.0)) );
@@ -146,8 +145,8 @@ void FullModel(double x, double y[], double dydx[])
 	dydx[1] = (1.0/Cm)*(-Ina -Ik -Icl);
 	dydx[2] = phi*(alpha_n*(1-y[2])-beta_n*y[2]);
 	dydx[3] = phi*(alpha_h*(1-y[3])-beta_h*y[3]);
-	dydx[4] = (1/tau)*(gamma*beta*Ik -2.0*beta*Itildepump -Itildeglia -Itildediffusion);
-	dydx[5] = (1/tau)*(-gamma*Ina -3.0*Itildepump);
+	dydx[4] = (1/tau)*(0.33*Ik -2.0*beta*Itildepump -Itildeglia -Itildediffusion);
+	dydx[5] = (1/tau)*(-0.33/7.0*Ina -3.0*Itildepump);
 	dydx[6] = -0.002*g_ca*(y[1]-E_ca)/(1+exp(-(y[1]+25.0)/2.5)) -y[6]/80.0;
 
 }
