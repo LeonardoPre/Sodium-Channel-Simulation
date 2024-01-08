@@ -128,12 +128,12 @@ class generic_neuron_from_json():
         ## Definning location of file
         import os
         if dir_file == []:
-            p = {"modfile": "../cfg/" + s_name_model,  # This the file of the model
+            p = {"modfile": s_name_model,  # This the file of the model
                  "workdir": os.getcwd(),
                  "bifpar": bifpar
                  }
         else:
-            p = {"modfile": "cfg/" + s_name_model,  # This the file of the model
+            p = {"modfile": s_name_model,  # This the file of the model
                  "workdir": os.getenv("HOME") + dir_file,
                  "bifpar": bifpar
                  }
