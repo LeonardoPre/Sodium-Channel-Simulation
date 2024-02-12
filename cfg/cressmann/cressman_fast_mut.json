@@ -1,0 +1,64 @@
+{
+  "ode": [
+   "C*dv/dt = I_Na + I_K + I_Cl",
+   "dn/dt = psi*(alpha_n*(1-n)-beta_n*n)",
+   "dh/dt = psi*((h_inf - h)/tau_h)"
+ ],
+ "definitions":
+ {
+ },
+ "init_states":
+ {
+    "n": "0.08553",
+    "h": "0.96859",
+    "v": "-50 * mV"
+ },
+ "functions":
+ {
+   "m_inf": "alpha_m/(alpha_m+beta_m)",
+   "alpha_m": "0.1*(v/mV + 30)/(1 - exp(-0.1*(v + 30 * mV)/mV))",
+   "beta_m": "4*exp(-(v+55 * mV) / (18 * mV))",
+   "alpha_n": "0.01*(v/mV + 34)/(1-exp(-0.1*(v + 34 * mV)/mV))",
+   "beta_n": "0.125*exp(-(v+44*mV)/(80*mV))",
+   "alpha_h": "0.07*exp(-(v+30*mV)/(20*mV))",
+   "beta_h": "1/(1+exp(-0.1*(v+14*mV)/mV))",
+   "I_Na": "-g_Na* (m_inf**3)*h*(v - V_Na)-g_NaL*(v-V_Na)",
+   "I_K": " -(g_K*(n**4)+(g_AHP*Ca_i)/(1*mM+Ca_i))*(v-V_K)-g_KL*(v-V_K)",
+   "I_Cl": " -g_ClL*(v-V_Cl)",
+   "I_pump": "(rho/(1.0+exp((25.0*mM-Na_i)/(3.0*mM)))*(1.0/(1.0+exp(5.5-K_o/mM))))",
+   "I_glia": "G_glia/(1.0+ exp((18*mM-K_o)/(2.5*mM)))",
+   "I_diff": "epsilon*(K_o - k_oinf)",
+   "V_Na": "26.64*log(Na_o/Na_i) * mV",
+   "V_K": "26.64*log(K_o/K_i) * mV",
+   "V_Cl": "26.64*log(Cl_i/Cl_o) * mV",
+   "K_i": "158.0 * mM - Na_i",
+   "Na_o": "144.0 * mM - my_beta*(Na_i - 18*mM)",
+   "h_inf": "alpha_h/(alpha_h+beta_h)*0.95 + 0.05",
+   "tau_h": "1/(alpha_h+beta_h)"
+ },
+ "parameters":
+ {
+   "C": "1 * uF/cm**2",
+   "g_Na": "100* uS/cm**2",
+   "g_K": "40 * uS/cm**2",
+   "g_AHP": "0.01 * uS/cm**2",
+   "g_KL": "0.05 * uS/cm**2",
+   "g_NaL": "0.0175 * uS/cm**2",
+   "g_ClL": "0.05 *uS/cm**2",
+   "psi": "3 * second**(-1)",
+   "V_Cl": "-81.93 *  mV",
+   "g_Ca": "0.1 * uS/cm**2",
+   "V_Ca": "120 * mV",
+   "my_beta": "7.0",
+   "rho": "1.25 * mM/second",
+   "G_glia": "200.0/3.0 * mM/second",
+   "epsilon": "4.0/3.0 * 1/second",
+   "k_oinf": "8.0 * mM",
+   "Cl_i": "6.0 *  mM",
+   "Cl_o": "130.0 *  mM",
+   "tau_Ca": "80*second",
+   "Ca_i": "0.0 * mM",
+   "K_o": "7.8 * mM",
+   "Na_i" : "15.5 * mM"
+ }
+}

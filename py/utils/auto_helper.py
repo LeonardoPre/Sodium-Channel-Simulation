@@ -10,7 +10,7 @@ def load_run(directory, run_name):
     return run
 
 # function for plotting bifurcation diagram
-def plot_bd(ax, run_names, var_idx, directory, **kwargs):
+def plot_bd(ax, run_names, var_idx, directory ,index = 0, **kwargs):
     var_col = var_idx + 2  # column index of the variable we want to plot
     colors = {1: "k", 2: '#800080'}  # black and purple
 
@@ -37,7 +37,7 @@ def plot_bd(ax, run_names, var_idx, directory, **kwargs):
                     ax.plot(param[ind_prev:ind_abs], var[ind_prev:ind_abs], color=color,
                             linestyle=':')
                 if ips == 2:  # limit cycles
-                    var_low = bd[1, :]
+                    var_low = bd[index, :]
                     if ind < 0:
                         ax.plot(param[ind_prev:ind_abs], var_low[ind_prev:ind_abs],
                                 color=color,

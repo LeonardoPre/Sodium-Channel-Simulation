@@ -1,0 +1,44 @@
+{
+  "ode": [
+    "C*dv/dt = - I_Na - I_K - I_L + I_app",
+    "dh/dt = 5*(alpha_h*(1-h)-beta_h*h)",
+    "dn/dt = 5*(alpha_n*(1-n)-beta_n*n)"
+  ],
+  "definitions":
+  {
+	  "I_Na" : "g_Na*h*m_inf**3*(v-E_Na)",
+	  "I_K" : "g_K*n**4*(v-E_K)",
+	  "I_L" : "g_L*(v-E_L)"
+  },
+  "init_states":
+  {
+    "v" : "-60 * mV",
+    "h" : "0.1",
+    "n" : "0.6"
+  },
+  "functions":
+  {
+    "m_inf": "alpha_m/(alpha_m+beta_m)",
+    "alpha_n": "0.01*(-v-34*mV)/(exp((-v-34*mV)/(10*mV))-1)/(mV*ms)",
+    "beta_n": "0.125*exp((-v-44*mV)/(80*mV))/ms",
+    "alpha_m": "0.1*(-v-35*mV)/(exp((-v-35*mV)/(10*mV))-1)/(mV*ms)",
+    "beta_m": "4*exp((-v-60*mV)/(18*mV))/ms",
+    "alpha_h": "0.07*exp((-v-58*mV)/(20*mV))/ms",
+    "beta_h": "1/(exp((-v-28*mV)/(10*mV))+1)/ms"
+  },
+  "parameters":
+  {
+    "C" : "1 * ufarad / (cm ** 2)",
+    "g_Na": "35 * msiemens / (cm ** 2)",
+    "g_K": "9 * msiemens / (cm ** 2)",
+    "g_L": "0.1 * msiemens / (cm ** 2)",
+    "E_Na": "55 * mV",
+    "E_K": "-90 * mV",
+    "E_L": "-65 * mV",
+    "I_app": "2 * uA / (cm ** 2)"
+  },
+  "comments":
+  {
+  }
+
+}
