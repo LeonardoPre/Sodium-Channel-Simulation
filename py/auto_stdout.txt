@@ -1,4 +1,4 @@
-<json_auto_helper.generic_neuron_from_json object at 0x7f03edfb86d0>
+<json_auto_helper.generic_neuron_from_json object at 0x7fbe8a1b40d0>
 {'I_app': 0.0}
 initvar {1: 0, 2: 0, 3: 0, 4: 0}
 initpar {1: 0.0, 11: 0}
@@ -25,7 +25,7 @@ Starting wang_I_app ...
    1  9000       12   4.32746E+02   1.64278E+01  -1.63926E+01   9.93962E-01   6.87560E-03   4.10964E-01
    1     1  EP   13   4.82706E+02   1.44378E+01  -1.43967E+01   9.94860E-01   5.48734E-03   4.41124E-01
 
- Total Time    0.269E+01
+ Total Time    0.256E+00
 wang_I_app ... done
 Saving to b.wang_no_mut_branch_eq_fwd, s.wang_no_mut_branch_eq_fwd, and d.wang_no_mut_branch_eq_fwd ... done
 
@@ -136,7 +136,7 @@ Starting wang_I_app ...
    1  9900      100  -4.98036E+01   5.63037E+02  -5.63036E+02   6.03840E-20   1.00000E+00   6.37496E-19
    1     1  EP  101  -5.03011E+01   5.68012E+02  -5.68011E+02   3.80360E-20   1.00000E+00   4.30714E-19
 
- Total Time    0.277E+01
+ Total Time    0.251E+00
 wang_I_app ... done
 Saving to b.wang_no_mut_branch_eq_bwd, s.wang_no_mut_branch_eq_bwd, and d.wang_no_mut_branch_eq_bwd ... done
 
@@ -158,9 +158,3 @@ Starting wang_I_app ...
    2  7434  LP   24   1.83674E+00  -6.31980E+01  -6.31974E+01   7.69254E-01   7.14297E-01   2.96971E-02   1.57024E+01
    2  7880  LP   25   1.33864E+00  -8.49826E+01   2.54116E+01   9.64499E-01   9.06765E-01   3.55428E-01   2.80133E+01
    2  8000       26   1.35605E+00  -8.56319E+01   3.29532E+01   9.54922E-01   9.11315E-01   4.10275E-01   1.84097E+01
-   2  9000       27   3.56131E+01  -7.50346E+01   2.46068E+01   9.42563E-01   4.35992E-01   3.93150E-01   2.91243E+00
-   2     1  EP   28   8.30956E+01  -6.06443E+01   5.50427E+00   9.67583E-01   1.85104E-01   3.04746E-01   2.02212E+00
-
- Total Time    0.141E+02
-wang_I_app ... done
-Saving to b.wang_no_mut_branch_lc, s.wang_no_mut_branch_lc, and d.wang_no_mut_branch_lc ... done

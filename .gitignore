@@ -1,4 +1,7 @@
 *.ipynb_checkpoints/
 __pycache__/
 py/fort.*
-py/output
+py/output/*
+figs/*
+output_wang/*
+output_wang_cressman/*

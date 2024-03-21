@@ -33,7 +33,7 @@
     "beta_m": "0.1133/ms*(v_shifted+30.253*mV)/(exp((v_shifted+30.253*mV)/(2.848*mV))-1)*q_m",
     "alpha_h": "0.00105/ms*exp(-(v_shifted+30*mV)/(20*mV))*q_h",
     "beta_h": "4.827/ms/(exp(-(v_shifted+18.646*mV)/(12.452*mV))+1)*q_h",
-    "h_inf": "alpha_h/(alpha_h+beta_h) * 0.9 + 0.1",
+    "h_inf": "alpha_h/(alpha_h+beta_h) * ((1-aleph) + aleph)*tau",
     "tau_h": "1/(alpha_h+beta_h)"
   },
   "parameters":
@@ -49,7 +49,9 @@
     "temp_diff": "11.5 * kelvin",
     "Q10_m": "2.2",
     "Q10_h": "2.9",
-    "Q10_n": "3.0"
+    "Q10_n": "3.0",
+    "aleph": "0.1",
+    "tau": "1"
   },
   "comments":
   {
