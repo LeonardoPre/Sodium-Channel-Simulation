@@ -155,7 +155,7 @@ def h_inf_mut(v):
     temp_diff = 1.5 * b2.kelvin
     q_h = 2.9**(temp_diff/(10*b2.kelvin))
     beta_h = 4.827/b2.ms/(b2.exp(-(v_shifted+18.646*b2.mV)/(12.452*b2.mV))-1)*q_h
-    alpha_h = 0.00105/b2.ms*b2.exp((-v_shifted + 30* b2.mV)/(20*b2.mV))*q_h
+    alpha_h = 0.00105/b2.ms*b2.exp(-(v_shifted - 30* b2.mV)/(20*b2.mV))*q_h
     return alpha_h/(alpha_h + beta_h) * 0.9 + 0.1
 
 def m_inf_wt(v):
