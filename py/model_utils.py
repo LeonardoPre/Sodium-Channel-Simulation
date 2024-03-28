@@ -215,7 +215,7 @@ def run_auto(bif_par, output_dir_auto, model = "wang", model_path = "../cfg/wang
         print("\nLimit cycles\n")
         #branch of limit cycles: start from the Hopf bifurcation
         #important AUTO parameters here are: IRS, ICP, IPS and IPLT."K_i": "158.0 * mM - Na_i",
-        branch_lc = auto.run(s=f'{model}_branch_eq_fwd', IRS='HB1',
+        branch_lc = auto.run(s=f'{model}_branch_eq_fwd', IRS='HB2',
                             e=f"wang_{bif_par}", c=f"wang_{bif_par}", parnames=parnames, unames=unames,
                             ICP=[bif_par, 'period'], IPS=2, IPLT=-1, 
                             NTST=300, DS=0.1,

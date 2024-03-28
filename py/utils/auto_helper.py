@@ -82,3 +82,36 @@ def plot_special_points(ax, directory, run_names, var_idx, types):
                     this_type = "SN"
                 ax.plot(par_val, var_val, '.', label=this_type,
                         color=colors_bif[this_type])
+
+def plot_freq(ax, mod, run_names, color = "b", **kwargs):
+    for idx, run_name in enumerate(run_names):
+        colors = {1: "k", 2: '#800080'}  # black and purple
+        run = load_run(mod, run_name)  # load bifurcation diagram
+        # run = auto.loadbd(run_name)  # load bifurcation diagram
+        br = run[0]
+        stability_changes = br.stability()
+        constants = br.c
+        ips = constants["IPS"]  # steady states or limit cycles
+        #color = colors[ips]
+        bd = br.toarray()  # bifurcation diagram as np array
+
+        param = bd[0, :]
+        var = bd[2, :]
+        ind_prev = 0
+
+        for ind in stability_changes:
+            ind_abs = abs(ind)
+            if ips == 2:
+                var_low = bd[1, :]
+                T = bd[-1, :]  # plot also frequency?
+                f = 1000 / T
+                if ind < 0:
+                    ax.plot(param[ind_prev:ind_abs], f[ind_prev:ind_abs],
+                            color=color,
+                            linestyle='-', **kwargs)
+                else:
+                    ax.plot(param[ind_prev:ind_abs], f[ind_prev:ind_abs],
+                            color=color,
+                            linestyle=':', **kwargs)
+
+            ind_prev = ind_abs - 1
