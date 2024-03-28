@@ -10,6 +10,7 @@ import numpy as np
 import os
 import re
 
+from scipy.signal import find_peaks
 from utils import auto_helper
 from contextlib import contextmanager
 from json_auto_helper import generic_neuron_from_json, get_expressions_and_ss
@@ -42,6 +43,12 @@ def na_entry_ratio(solution, x_limits: tuple[float, float] = (5.6*10**-3, 8.25*1
     ax = axes[0]
     ax.plot(x_subset, v_subset)
     ax.tick_params(axis='both', which='major', labelsize=8)
+    
+    peaks, _ = find_peaks(v_subset)
+    max_peak = np.argmax(v_subset)
+    for peak in peaks:
+        if peak <= max_peak:
+            ax.axvline(x_subset[peak], color='red', linestyle='--') #vertical line at each local maximum
     ax = axes[1]
     ax.plot(x_subset, y_subset)
     ax.tick_params(axis='both', which='major', labelsize=8)
