@@ -185,8 +185,8 @@ def create_autofiles(json_path, bif_par: str, auto_dir, params_bif):
         unames, parnames = autoutils.writeFP(f"wang_{bif_par}", bifpar=params_auto_bif, rhs=rhs, var=var, bc=[], ic=[])
     return unames, parnames, inits_for_auto, params_auto_bif
 
-def run_auto(bif_par, output_dir_auto, model = "wang", model_path = "../cfg/wang_buzsaki_hu.json") -> tuple[str, str, str]:
-    unames, parnames, inits_for_auto, params_auto_bif = create_autofiles(model_path, bif_par, output_dir_auto, {bif_par: "0.0 * uA / (cm ** 2)"})
+def run_auto(bif_par, output_dir_auto, model = "wang", model_path = "../cfg/wang_buzsaki_hu.json", bif_par_val: str = "0.0 * uA / (cm ** 2)") -> tuple[str, str, str]:
+    unames, parnames, inits_for_auto, params_auto_bif = create_autofiles(model_path, bif_par, output_dir_auto, {bif_par: bif_par_val})
     
     fname_eq_fwd = f'{model}_branch_eq_fwd'
     fname_eq_bwd = f'{model}_branch_eq_bwd'
