@@ -83,7 +83,7 @@ def plot_special_points(ax, directory, run_names, var_idx, types):
                 ax.plot(par_val, var_val, '.', label=this_type,
                         color=colors_bif[this_type])
 
-def plot_freq(ax, mod, run_names, color = "b", **kwargs):
+def plot_freq(ax, mod, run_names, color = "b",show_instable = False, **kwargs):
     for idx, run_name in enumerate(run_names):
         colors = {1: "k", 2: '#800080'}  # black and purple
         run = load_run(mod, run_name)  # load bifurcation diagram
@@ -109,7 +109,7 @@ def plot_freq(ax, mod, run_names, color = "b", **kwargs):
                     ax.plot(param[ind_prev:ind_abs], f[ind_prev:ind_abs],
                             color=color,
                             linestyle='-', **kwargs)
-                else:
+                elif show_instable:
                     ax.plot(param[ind_prev:ind_abs], f[ind_prev:ind_abs],
                             color=color,
                             linestyle=':', **kwargs)

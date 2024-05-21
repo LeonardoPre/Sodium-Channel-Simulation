@@ -25,129 +25,243 @@ def temp_chdir(where):
     finally:
         os.chdir(old)
 
-def na_entry_ratio(solution, x_limits: tuple[float, float] = (5.6*10**-3, 8.25*10**-3), path = None, xticks = None, y_limits = None ):
-    plt.rcParams['text.usetex'] = True
-    x = np.array(solution["t"])
-    y = np.array(solution["I_Na"].flatten())
-    v = np.array(solution["v"].flatten())
 
-    # Get the indices corresponding to the x limits
-    start_index = np.where(x >= x_limits[0])[0][0]
-    end_index = np.where(x <= x_limits[1])[0][-1]
+class Metrics:
 
-    # Get the subset of x and y values within the x limits
-    x_subset = x[start_index:end_index+1]
-    y_subset = y[start_index:end_index+1]
-    v_subset = v[start_index:end_index+1]
-    fig,axes = plt.subplots(2,1, sharex=True, figsize=(9, 9))
-    ax = axes[0]
-    ax.plot(x_subset, v_subset)
-    ax.tick_params(axis='both', which='major', labelsize=8)
+    def __init__(self, solution, mutation:bool = False, labelsize = 14, ticksize = 10, titlesize = 16, legendsize = 10, path:str|None = None):
+        self.solution = solution
+        self.mutation = mutation 
+        #sizes
+        self.ticksize = ticksize
+        self.labelsize = labelsize
+        self.titlesize = titlesize
+        self.legendsize = legendsize
+        
+
+        self.path = path
+
+        #let matplotlib use TeX
+        plt.rcParams['text.usetex'] = True
+        
+
     
-    peaks, _ = find_peaks(v_subset)
-    max_peak = np.argmax(v_subset)
-    for peak in peaks:
-        if peak <= max_peak:
-            ax.axvline(x_subset[peak], color='red', linestyle='--') #vertical line at each local maximum
-    ax = axes[1]
-    ax.plot(x_subset, y_subset)
-    ax.tick_params(axis='both', which='major', labelsize=8)
-    if y_limits:
-        ax.set_ylim(y_limits)
-    ax.fill_between(x_subset, y_subset,color='lime', alpha = 0.5, interpolate=True)
-    ax.plot(x_subset[:np.argmax(v_subset)], y_subset[:np.argmax(v_subset)])
-    ax.fill_between(x_subset[:np.argmax(v_subset)], y_subset[:np.argmax(v_subset)], color='lightcoral', interpolate=True)
-    # Calculate the integral using the trapezoidal rule
-    if xticks:
-        ax.set_xticks(xticks)
-    if path:
-        fig.savefig(path)
-    #ax.tick_params(axis='both', which='minor', labelsize=6)
-    integral = np.trapz(y_subset, x_subset)
-    integral_until_peak = np.trapz(y_subset[:np.argmax(v_subset)], x_subset[:np.argmax(v_subset)])
-    print(integral, integral_until_peak)
-    return round(integral/integral_until_peak, 2)
-
-def charge_seperation(solution, x_limits, path = None, xticks = None, y_limits = None, labelsize = 12):
-    plt.rcParams['text.usetex'] = True
-    unit_i_na = solution["I_Na"].get_best_unit()
-    unit_v = solution["v"].get_best_unit()
-    t = np.array(solution["t"])
-    i_na = np.array(solution["I_Na"].flatten())
-    i_k = np.array(solution["I_K"].flatten())
-    i_k = i_k * -1
-    start_index = np.where(t >= x_limits[0])[0][0]
-    end_index = np.where(t <= x_limits[1])[0][-1]
-    # Get the subset of x and y values within the x limits
-    t_subset = t[start_index:end_index+1]
-    i_na_subset = i_na[start_index:end_index+1]
-    i_k_subset = i_k[start_index:end_index+1]
-
-    shared = np.maximum(i_na_subset, i_k_subset)
-    area_na = np.trapz(i_na_subset, t_subset)
-    fig, ax = plt.subplots()
-    ax.tick_params(axis='both', which='major', labelsize=labelsize)
-    ax.plot(t_subset, i_na_subset)
-    ax.plot(t_subset, i_k_subset)
-    ax.set_xlabel("Time (ms)", fontsize=labelsize)
-    ax.set_ylabel(r"Na current ($\frac{\mu A}{cm^2})$ ", fontsize=labelsize)
-    if xticks:  
-        ax.set_xticks(xticks)
-    if y_limits:
-        ax.set_ylim(y_limits)
-    ax.fill_between(t_subset, i_na_subset, color='lime', alpha = 0.5, interpolate=True)
-    ax.fill_between(t_subset, shared, color='lightcoral', interpolate=True)
-    if path:
-        fig.savefig(path)
-
-    shared_area = np.trapz(shared, t_subset)
-    area_non_overlap = area_na - shared_area
-    return round(area_non_overlap/area_na, 2)
+    def _save_fig(self, fig, filename):
+        if self.mutation:
+            fig.savefig(os.path.join(self.path, f"{filename}_mut.png"))
+        else:
+            fig.savefig(os.path.join(self.path, f"{filename}_no_mut.png"))
 
 
-def _dist(a, b):
-    return np.linalg.norm(a-b)
+    def io_integral(self, fig = None, ax = None, x_limits: tuple[float, float] = (5.6*10**-3, 8.25*10**-3), xticks = None, yticks = None, y_limits = None ):
+        unit = (b2.uA/b2.cm2)
+        I_Na = np.array((self.solution["I_Na"]/unit).flatten())
+        I_K = np.array((self.solution["I_K"]/unit).flatten())
+        x = np.array(self.solution["t"]/b2.second)
 
-def na_charge_to_min(solution, x_limits, path = None, coords: tuple[float, float] = (0.0, 0.0),
-                      font_size = 8,
-                      labelsize = 12,
-                      xticks = None,
-                      ylimits = None):
-    plt.rcParams['text.usetex'] = True
-    unit_i_na = solution["I_Na"].get_best_unit()
-    unit_v = solution["v"].get_best_unit()
+        # Get the indices corresponding to the x limits
+        start_index = np.where(x >= x_limits[0])[0][0]
+        end_index = np.where(x <= x_limits[1])[0][-1]
 
-    t = np.array(solution["t"]/b2.ms)
-    i_na = np.array((solution["I_Na"]/(b2.uA/b2.cm2)).flatten())
-    v = np.array(solution["v"]/b2.mV.flatten())
+        if ax is None or fig is None:
+            fig, ax = plt.subplots()
 
-    start_index = np.where(t >= x_limits[0])[0][0]
-    end_index = np.where(t <= x_limits[1])[0][-1]
-    t_subset = t[start_index:end_index+1]
-    i_na_subset = i_na[start_index:end_index+1]
-    v_subset = v[start_index:end_index+1]
-    integral = np.trapz(i_na_subset, t_subset)
-    max_v = np.max(v_subset)
-    min_v = np.min(v_subset)
-    C_m = 0.9 
-    fig, ax = plt.subplots()
-    #ax.plot(t_subset, v_subset)
-    ax.plot(t_subset, i_na_subset)
-    ax.tick_params(axis='both', which='major', labelsize=labelsize)
-    ax.set_xlabel("Time (ms)", fontsize=labelsize)
-    ax.set_ylabel(r"Na current ($\frac{\mu A}{cm^2} $ ", fontsize=labelsize)
-    if xticks:
-        ax.set_xticks(xticks)
-    if ylimits:
-        ax.set_ylim(ylimits)
-    ax.fill_between(t_subset, i_na_subset, color='cyan', alpha = 0.5, interpolate=True)
-    x, y = coords
-    ax.text(x, y, round(abs(integral/(_dist(max_v,min_v)* C_m)), 3), fontsize=font_size)
+        ax.plot(x, I_Na)
+        ax.tick_params(axis='both', which='major', labelsize=self.ticksize)
+        ax.set_xlabel("Time (ms)", fontsize=self.labelsize)
+        ax.set_ylabel(r"current ($\frac{{\mu A}}{{cm^2}}$)", fontsize=self.labelsize)
+        ax.set_xlim(x_limits)
+        ax.fill_between(x, I_Na, color='lightblue', alpha=0.5)
+        ax.plot(x, I_K, c = 'red')
+        ax.fill_between(x, I_K, color='coral', alpha=0.5)
+        
+        if xticks is not None:
+            ax.set_xticks(xticks)
+        
+        if yticks is not None:
+            ax.set_yticks(yticks)
 
-    if path:
-        fig.savefig(path)
-    return abs(integral/(_dist(max_v,min_v)* C_m))
+        if self.path:
+            self._save_fig(fig, "io_integral")
 
+        # Get the subset of x and y values within the x limits
+        x_subset = x[start_index:end_index+1]
+        I_K_subset = I_K[start_index:end_index+1]
+        I_Na_subset = I_Na[start_index:end_index+1]
+
+        #ax.tick_params(axis='both', which='minor', labelsize=6)
+        return np.trapz(I_K_subset, x_subset), np.trapz(I_Na_subset, x_subset)
+
+    def na_entry_ratio(self, axes: None|tuple[plt.Axes, plt.Axes] = None, fig = None, x_limits: tuple[float, float] = (5.6*10**-3, 8.25*10**-3), xticks = None,yticks = None, y_limits = None):
+        x = np.array(self.solution["t"])
+        y = np.array(self.solution["I_Na"].flatten())
+        v = np.array(self.solution["v"].flatten())
+
+        # Get the indices corresponding to the x limits
+        start_index = np.where(x >= x_limits[0])[0][0]
+        end_index = np.where(x <= x_limits[1])[0][-1]
+
+        # Get the subset of x and y values within the x limits
+        x_subset = x[start_index:end_index+1]
+        y_subset = y[start_index:end_index+1]
+        v_subset = v[start_index:end_index+1]
+        
+        if axes is None or fig is None:
+            fig,axes = plt.subplots(2,1, sharex=True, figsize=(9, 9))
+
+        #set the tick attributes
+        for ax in axes:
+            ax.tick_params(axis='both', which='major', labelsize=self.ticksize)
+
+        ax = axes[0]
+        ax.plot(x_subset, v_subset)
+        
+        peaks, _ = find_peaks(v_subset)
+        max_peak = np.argmax(v_subset)
+
+        for peak in peaks:
+            if peak <= max_peak:
+                ax.axvline(x_subset[peak], color='red', linestyle='--') #vertical line at each local maximum
+
+
+        ax = axes[1]
+        ax.plot(x_subset, y_subset)
+
+        ax.fill_between(x_subset, y_subset,color='lime', alpha = 0.5, interpolate=True)
+        ax.plot(x_subset[:np.argmax(v_subset)], y_subset[:np.argmax(v_subset)])
+        ax.fill_between(x_subset[:np.argmax(v_subset)], y_subset[:np.argmax(v_subset)], color='lightcoral', interpolate=True)
+        
+        #set the y and x axis
+        axes[0].set_ylabel(r"Voltage ($mV$)", fontsize=self.labelsize)
+        axes[1].set_ylabel(r"Na current ($\frac{\mu A}{cm^2})$ ", fontsize=self.labelsize)
+        axes[1].set_xlabel(r"Time $(ms)$", fontsize=self.labelsize)
+        
+        if xticks is not None:
+            ax.set_xticks(xticks)
+        
+        if yticks is not None:
+            ax.set_yticks(yticks)
+
+        if y_limits:
+            ax.set_ylim(y_limits)
+        
+        if self.path:
+            self._save_fig(fig, "na_entry_ratio")
+        #ax.tick_params(axis='both', which='minor', labelsize=6)
+        integral = np.trapz(y_subset, x_subset)
+        integral_until_peak = np.trapz(y_subset[:np.argmax(v_subset)], x_subset[:np.argmax(v_subset)])
+        print(integral, integral_until_peak)
+        return round(integral/integral_until_peak, 2)
+
+    def charge_seperation(self,x_limits, ax = None, fig = None, xticks = None, y_limits = None, yticks = None):
+        plt.rcParams['text.usetex'] = True
+        t = np.array(self.solution["t"])
+        i_na = np.array(self.solution["I_Na"].flatten())
+        i_k = np.array(self.solution["I_K"].flatten())
+        i_k = i_k * -1
+        start_index = np.where(t >= x_limits[0])[0][0]
+        end_index = np.where(t <= x_limits[1])[0][-1]
+        # Get the subset of x and y values within the x limits
+        t_subset = t[start_index:end_index+1]
+        i_na_subset = i_na[start_index:end_index+1]
+        i_k_subset = i_k[start_index:end_index+1]
+
+        shared = np.maximum(i_na_subset, i_k_subset)
+        area_na = np.trapz(i_na_subset, t_subset)
+        
+        if ax is None or fig is None:
+            fig, ax = plt.subplots()
+        
+        ax.tick_params(axis='both', which='major', labelsize=self.ticksize)
+        ax.plot(t_subset, i_na_subset)
+        ax.plot(t_subset, i_k_subset)
+        ax.set_xlabel("Time (ms)", fontsize=self.labelsize)
+        ax.set_ylabel(r"Na current ($\frac{\mu A}{cm^2})$ ", fontsize=self.labelsize)
+        
+        ax.fill_between(t_subset, i_na_subset, color='lime', alpha = 0.5, interpolate=True)
+        ax.fill_between(t_subset, shared, color='lightcoral', interpolate=True)
+        #optional Arguments
+        if xticks is not None:  
+            ax.set_xticks(xticks)
+        
+        if yticks is not None:
+            ax.set_yticks(yticks)
+
+        if y_limits:
+            ax.set_ylim(y_limits)
+        
+        if self.path:
+            self._save_fig(fig, "charge_seperation")
+
+
+        shared_area = np.trapz(shared, t_subset)
+        area_non_overlap = area_na - shared_area
+        return round(area_non_overlap/area_na, 2)
+
+    @staticmethod
+    def _dist(a, b):
+        return np.linalg.norm(a-b)
+
+    def na_charge_to_min(self, x_limits, fig = None, ax = None, coords: tuple[float, float] = (0.0, 0.0),xticks = None, ylimits = None, yticks = None):
+
+        t = np.array(self.solution["t"]/b2.ms)
+        i_na = np.array((self.solution["I_Na"]/(b2.uA/b2.cm2)).flatten())
+        v = np.array(self.solution["v"]/b2.mV.flatten())
+
+        start_index = np.where(t >= x_limits[0])[0][0]
+        end_index = np.where(t <= x_limits[1])[0][-1]
+        t_subset = t[start_index:end_index+1]
+        i_na_subset = i_na[start_index:end_index+1]
+        v_subset = v[start_index:end_index+1]
+        integral = np.trapz(i_na_subset, t_subset)
+        max_v = np.max(v_subset)
+        min_v = np.min(v_subset)
+        C_m = 0.9
+        
+        if ax is None or fig is None:
+            fig, ax = plt.subplots()
+        
+        #ax.plot(t_subset, v_subset)
+        ax.plot(t_subset, i_na_subset)
+        ax.tick_params(axis='both', which='major', labelsize=self.ticksize)
+        ax.set_xlabel("Time (ms)", fontsize=self.labelsize)
+        ax.set_ylabel(r"Na current ($\frac{\mu A}{cm^2}) $ ", fontsize=self.labelsize)
+        
+       
+        ax.fill_between(t_subset, i_na_subset, color='cyan', alpha = 0.5, interpolate=True)
+        x, y = coords
+        ax.text(x, y, round(abs(integral/(self._dist(max_v,min_v)* C_m)), 3), fontsize=self.labelsize)
+
+
+        if xticks:
+            ax.set_xticks(xticks)
+        
+        if yticks is not None:
+            ax.set_yticks(yticks)
+
+        if ylimits:
+            ax.set_ylim(ylimits)
+        
+        if self.path:
+            self._save_fig(fig, "na_charge_to_min")
+
+        return abs(integral/(self._dist(max_v,min_v)* C_m))
+
+
+def tau_h_wt(v):
+    v_shifted = v-20*b2.mV
+    temp_diff = 1.5 * b2.kelvin
+    q_h = 2.9**(temp_diff/(10*b2.kelvin))
+    beta_h = 4.827/b2.ms/(b2.exp(-(v_shifted+18.646*b2.mV)/(12.452*b2.mV))-1)*q_h
+    alpha_h = 0.00105/b2.ms*b2.exp(-v_shifted/(20*b2.mV))*q_h
+    return 1/(alpha_h + beta_h)
+
+def tau_h_mut(v):
+    v_shifted = v-20*b2.mV
+    temp_diff = 1.5 * b2.kelvin
+    q_h = 2.9**(temp_diff/(10*b2.kelvin))
+    alpha_h = 0.00105/b2.ms*b2.exp(-(v_shifted-10*b2.mV)/(20*b2.mV))*q_h
+    beta_h = 4.827/b2.ms/(b2.exp(-(v_shifted-10*b2.mV+18.646*b2.mV)/(12.452*b2.mV))+1)*q_h
+    return 1/(alpha_h + beta_h)
 
 def h_inf_wt(v):
     v_shifted = v-20*b2.mV
@@ -161,8 +275,8 @@ def h_inf_mut(v):
     v_shifted = v-20*b2.mV
     temp_diff = 1.5 * b2.kelvin
     q_h = 2.9**(temp_diff/(10*b2.kelvin))
-    beta_h = 4.827/b2.ms/(b2.exp(-(v_shifted+18.646*b2.mV)/(12.452*b2.mV))-1)*q_h
-    alpha_h = 0.00105/b2.ms*b2.exp(-(v_shifted - 30* b2.mV)/(20*b2.mV))*q_h
+    alpha_h = 0.00105/b2.ms*b2.exp(-(v_shifted-10*b2.mV)/(20*b2.mV))*q_h
+    beta_h = 4.827/b2.ms/(b2.exp(-(v_shifted-10*b2.mV+18.646*b2.mV)/(12.452*b2.mV))+1)*q_h
     return alpha_h/(alpha_h + beta_h) * 0.9 + 0.1
 
 def m_inf_wt(v):

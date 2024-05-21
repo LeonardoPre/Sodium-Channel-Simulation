@@ -1,1 +1,9 @@
-Plot the dI curve
+ADJUST THE TICKS
+Put the images on top of each other in LateX
+
+Only small incremental steps to the full mutation (maybe have it a bit higher than now)
+- Look at the bifurcation/metrics/f-I curve
+go from not mutated (in steps of 1) to 15 in both/one of the parameters
+
+Bifurcation diagram
+- Mutated bifurcation look at the first bif point - what is happening here
