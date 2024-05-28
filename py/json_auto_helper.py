@@ -114,7 +114,7 @@ def load_mod(modfile, bp):
 
 class generic_neuron_from_json():
 
-    def __init__(self, s_name_model, dir_file=[], strIapp='I_app'):
+    def __init__(self, s_name_model, dir_file=[], strIapp='I_app', mut_par = 0):
         ### Creates a class generic_neuron_from_json() which contains all the expressions that describe the dynamics of [s_name_model]
         ## s_name_model= file name efample: 'MTM_W_PNAs_Temp_snapshot_constleak.json'
         ## dir_file= path of the file containning cfg/

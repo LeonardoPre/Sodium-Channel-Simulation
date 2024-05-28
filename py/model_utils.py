@@ -295,8 +295,13 @@ def m_inf_mut(v):
     alpha_m = 0.2567/b2.ms*(-(v_shifted+80.84*b2.mV))/(np.exp(-(v_shifted+80.84*b2.mV)/(9.722*b2.mV))-1)*q_m
     return alpha_m/(alpha_m+beta_m)
 
-def create_autofiles(json_path, bif_par: str, auto_dir, params_bif):
+def create_autofiles(json_path, bif_par: str, auto_dir, params_bif, mut_val: float = 0):
+    #mutval bigger than 0
+
     neuron_snap = generic_neuron_from_json(json_path, strIapp=bif_par)
+    
+    neuron_snap.p["mut_fac"] = mut_val
+    
     print(neuron_snap)
     params_auto_bif = {bif_par: float(re.findall(r"[-+]?\d*\.\d+|[-+]?\d+", params_bif[bif_par])[0])}  # bifurcation parameters for auto (without physical units)
     print(params_auto_bif)
@@ -309,6 +314,7 @@ def create_autofiles(json_path, bif_par: str, auto_dir, params_bif):
 def run_auto(bif_par, output_dir_auto, model = "wang", model_path = "../cfg/wang_buzsaki_hu.json", bif_par_val: str = "0.0 * uA / (cm ** 2)") -> tuple[str, str, str]:
     unames, parnames, inits_for_auto, params_auto_bif = create_autofiles(model_path, bif_par, output_dir_auto, {bif_par: bif_par_val})
     
+
     fname_eq_fwd = f'{model}_branch_eq_fwd'
     fname_eq_bwd = f'{model}_branch_eq_bwd'
     fname_lc = f'{model}_branch_lc'
