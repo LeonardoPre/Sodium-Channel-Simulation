@@ -298,9 +298,9 @@ def m_inf_mut(v):
 def create_autofiles(json_path, bif_par: str, auto_dir, params_bif, mut_val: float = 0):
     #mutval bigger than 0
 
-    neuron_snap = generic_neuron_from_json(json_path, strIapp=bif_par)
+    neuron_snap = generic_neuron_from_json(json_path, strIapp=bif_par, mut_par=mut_val)
     
-    neuron_snap.p["mut_fac"] = mut_val
+    #neuron_snap.p["mut_fac"] = mut_val
     
     print(neuron_snap)
     params_auto_bif = {bif_par: float(re.findall(r"[-+]?\d*\.\d+|[-+]?\d+", params_bif[bif_par])[0])}  # bifurcation parameters for auto (without physical units)

@@ -46,7 +46,7 @@ def get_expressions_and_ss(neuron_snap, bifpar, autobifpart, strIapp):
 
 
 
-def load_mod(modfile, bp):
+def load_mod(modfile, bp, mut_par=0):
     ### Loads expressions from the json file
     nakdic = json.load(open(modfile))
     ### Auxiliary functions..
@@ -55,6 +55,10 @@ def load_mod(modfile, bp):
     defdic = dict([(j, k.split(":")[0]) for j, k in nakdic["definitions"].items()])
     ### Parameters
     pardic = dict([(j, k) for j, k in nakdic["parameters"].items()])
+
+    if mut_par != 0:
+        pardic["mut_fac"] = f"{mut_par}*mV"
+
     ### Initial conditions
     icdic0 = [[j, k] for j, k in nakdic["init_states"].items()]
     icdic = [(i, str(S(str(S(str(S(str(S(j).subs(defdic))).subs(fundic))).subs(fundic))).subs(pardic))) for i, j in
@@ -140,7 +144,8 @@ class generic_neuron_from_json():
 
         ##### getting expressions for currents, membrane potentials and odes
         sde, currents, mem_pot, s_description, d_inicond, d_pars, ss_currents = load_mod(p["modfile"],
-                                                                                         p['bifpar'].keys())
+                                                                                         p['bifpar'].keys(),
+                                                                                         mut_par = mut_par)
 
 
         ##### Defining units as 1 to replace later (erase them..)

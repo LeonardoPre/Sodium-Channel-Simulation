@@ -44,7 +44,7 @@ if __name__ == "__main__":
     bif_par = "I_app"
     bif_par_val = "0.0*uA / (cm**2)"
 
-    for step in range(1, 15):
+    for step in range(0, 15):
     
         #change parameter
         unames, parnames, inits_for_auto, params_auto_bif = model_utils.create_autofiles(MODEL_PATH, bif_par, AUTODIR, {bif_par: bif_par_val}, mut_val=step)
