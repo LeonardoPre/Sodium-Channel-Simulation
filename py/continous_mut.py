@@ -8,6 +8,7 @@ import matplotlib.pyplot as plt
 from utils import auto_helper
 from contextlib import redirect_stdout
 from json_auto_helper import generic_neuron_from_json, get_expressions_and_ss
+import glob
 
 MUT = "wang_MUT"
 MODEL = "wang_no_mut"
@@ -35,6 +36,11 @@ if __name__ == "__main__":
     os.chdir("py")
     main_dir = os.getcwd()
 
+    # Delete all files from CONTDIR
+    file_list = glob.glob(os.path.join(CONTDIR, "*"))
+    for file_path in file_list:
+        os.remove(file_path)
+
     #allow latex rendering
     plt.rcParams.update({"text.usetex": True, "font.family": "Helvetica"})
 
@@ -55,38 +61,43 @@ if __name__ == "__main__":
         fname_lc = f'{MODEL_NAME}_{step}_branch_lc'
 
 
-        with model_utils.temp_chdir(AUTODIR):
-            print("forward\n")
-            branch_eq_fwd = auto.run(inits_for_auto, PAR = params_auto_bif,
+        try:
+            with model_utils.temp_chdir(AUTODIR):
+                
+                print("forward\n")
+                branch_eq_fwd = auto.run(inits_for_auto, PAR = params_auto_bif,
+                                        e=f"wang_{bif_par}", c=f"wang_{bif_par}", parnames=parnames, unames=unames,
+                                        ICP=[bif_par],
+                                        ILP=1,
+                                        NMX=10000,
+                                        NPR=1000)
+                auto.sv(branch_eq_fwd, fname_eq_fwd)
+                print("\n")
+                print("backward\n")
+                branch_eq_bwd = auto.run(inits_for_auto, PAR = params_auto_bif,
+                                        e=f"wang_{bif_par}", c=f"wang_{bif_par}", parnames=parnames, unames=unames,
+                                        DS="-",
+                                        ICP=[bif_par],
+                                        ILP=1,
+                                        NMX=10000,
+                                        NPR=100,
+                                        UZSTOP={1: 0})
+                auto.sv(branch_eq_bwd, fname_eq_bwd)
+                print("\nLimit cycles\n")
+                #branch of limit cycles: start from the Hopf bifurcation
+                #important AUTO parameters here are: IRS, ICP, IPS and IPLT."K_i": "158.0 * mM - Na_i",
+                branch_lc = auto.run(s=fname_eq_fwd, IRS='HB2',
                                     e=f"wang_{bif_par}", c=f"wang_{bif_par}", parnames=parnames, unames=unames,
-                                    ICP=[bif_par],
+                                    ICP=[bif_par, 'period'], IPS=2, IPLT=-1,
+                                    NTST=300, DS=0.1,
                                     ILP=1,
-                                    NMX=10000,
-                                    NPR=1000)
-            auto.sv(branch_eq_fwd, fname_eq_fwd)
-            print("\n")
-            print("backward\n")
-            branch_eq_bwd = auto.run(inits_for_auto, PAR = params_auto_bif,
-                                    e=f"wang_{bif_par}", c=f"wang_{bif_par}", parnames=parnames, unames=unames,
-                                    DS="-",
-                                    ICP=[bif_par],
-                                    ILP=1,
-                                    NMX=10000,
-                                    NPR=100,
-                                    UZSTOP={1: 0})
-            auto.sv(branch_eq_bwd, fname_eq_bwd)
-            print("\nLimit cycles\n")
-            #branch of limit cycles: start from the Hopf bifurcation
-            #important AUTO parameters here are: IRS, ICP, IPS and IPLT."K_i": "158.0 * mM - Na_i",
-            branch_lc = auto.run(s=fname_eq_fwd, IRS='HB2',
-                                e=f"wang_{bif_par}", c=f"wang_{bif_par}", parnames=parnames, unames=unames,
-                                ICP=[bif_par, 'period'], IPS=2, IPLT=-1,
-                                NTST=300, DS=0.1,
-                                ILP=1,
-                                NMX=10000, 
-                                NPR=1000, STOP="LP23")
+                                    NMX=10000, 
+                                    NPR=1000, STOP="LP23")
 
-            auto.sv(branch_lc, fname_lc)
+                auto.sv(branch_lc, fname_lc)
 
-        plot(step)
+            plot(step)
+        except Exception as e:
+            print(e)
+            continue
         
