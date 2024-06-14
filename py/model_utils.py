@@ -295,7 +295,7 @@ def m_inf_mut(v):
     alpha_m = 0.2567/b2.ms*(-(v_shifted+80.84*b2.mV))/(np.exp(-(v_shifted+80.84*b2.mV)/(9.722*b2.mV))-1)*q_m
     return alpha_m/(alpha_m+beta_m)
 
-def create_autofiles(json_path, bif_par: str, auto_dir, params_bif, mut_val: float = 0):
+def create_autofiles(json_path, bif_par: str, auto_dir, params_bif, mut_val: float = None):
     #mutval bigger than 0
 
     neuron_snap = generic_neuron_from_json(json_path, strIapp=bif_par, mut_par=mut_val)
@@ -306,7 +306,7 @@ def create_autofiles(json_path, bif_par: str, auto_dir, params_bif, mut_val: flo
     params_auto_bif = {bif_par: float(re.findall(r"[-+]?\d*\.\d+|[-+]?\d+", params_bif[bif_par])[0])}  # bifurcation parameters for auto (without physical units)
     print(params_auto_bif)
     # extract information useful to create auto files (variable names, right hand side of differential equation, ...)
-    var, rhs, spike_criterion, jac, inits_for_auto = get_expressions_and_ss(neuron_snap, params_bif, params_auto_bif, bif_par)
+    var, rhs, spike_criterion, jac, inits_for_auto = get_expressions_and_ss(neuron_snap, params_bif, params_auto_bif, bif_par, mut_val = mut_val)
     with temp_chdir(auto_dir):
         unames, parnames = autoutils.writeFP(f"wang_{bif_par}", bifpar=params_auto_bif, rhs=rhs, var=var, bc=[], ic=[])
     return unames, parnames, inits_for_auto, params_auto_bif

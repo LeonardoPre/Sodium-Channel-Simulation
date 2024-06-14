@@ -16,7 +16,7 @@ def get_expressions_and_ss(neuron_snap, bifpar, autobifpart, strIapp, mut_val=0)
     neuron_fromgen_4sim = copy(neuron_snap)
     # Creating a copy of neuron model to give to auto
     neuron_fromgen_4auto = copy(neuron_snap)
-    neuron_fromgen_4auto.changing_pars(bifpar, pars4auto=True, strIapp=strIapp, mut_par=mut_val)
+    neuron_fromgen_4auto.changing_pars(bifpar, pars4auto=True, strIapp=strIapp, mut_val=mut_val)
     #### Extracting expressions
     s_svars = neuron_fromgen_4auto.s_state_vars
     svarsexp = neuron_fromgen_4auto.svarsexp
@@ -34,7 +34,7 @@ def get_expressions_and_ss(neuron_snap, bifpar, autobifpart, strIapp, mut_val=0)
     ##############################333##############################333##############################333
     ############## # Running model with ode, to find the steady state                  ###########333#
     ##############################333##############################333##############################333
-    neuron_fromgen_4sim.changing_pars(autobifpart, strIapp=strIapp, m)  # louisiane: I replaced bifpar by autobifpar here
+    neuron_fromgen_4sim.changing_pars(autobifpart, strIapp=strIapp)  # louisiane: I replaced bifpar by autobifpar here
     # Constant input stimuli
     I_exp1 = lambda t: 0 if t < 0 else autobifpart[strIapp]
     t = np.linspace(0, 2000, int(2000.0 / 0.01))
@@ -46,9 +46,11 @@ def get_expressions_and_ss(neuron_snap, bifpar, autobifpart, strIapp, mut_val=0)
 
 
 
-def load_mod(modfile, bp, mut_par=0):
-    ### Loads expressions from the json file
+def load_mod(modfile, bp, mut_par=None):
+    ### Loads expressions from the json file#
     nakdic = json.load(open(modfile))
+    if mut_par is not None:
+        nakdic["parameters"]["mut_fac"] = f"{mut_par}*mV"
     ### Auxiliary functions..
     fundic = dict([(j, k.split(":")[0]) for j, k in nakdic["functions"].items()])
     ### Definitions..
@@ -56,9 +58,9 @@ def load_mod(modfile, bp, mut_par=0):
     ### Parameters
     pardic = dict([(j, k) for j, k in nakdic["parameters"].items()])
 
-    if mut_par != 0:
-        pardic["mut_fac"] = f"{mut_par}*mV"
-        nakdic["parameters"]["mut_fac"] = f"{mut_par}*mV"
+    ### Mutations
+    #pardic["mut_fac"] = f"{mut_par}*mV"
+    #nakdic["parameters"]["mut_fac"] = f"{mut_par}*mV"
 
     ### Initial conditions
     icdic0 = [[j, k] for j, k in nakdic["init_states"].items()]
