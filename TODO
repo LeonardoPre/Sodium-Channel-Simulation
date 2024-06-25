@@ -10,3 +10,7 @@ Bifurcation diagram
 IN PROGRESS
 - Mutated bifurcation look at the first bif point - what is happening here
 - start limit cycle from HB1 and see if it connects with other branch or not
+
+
+H inf diagram
+- do the h inf curve for the mutated neuron

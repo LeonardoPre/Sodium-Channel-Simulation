@@ -306,7 +306,7 @@ def create_autofiles(json_path, bif_par: str, auto_dir, params_bif, mut_val: flo
     params_auto_bif = {bif_par: float(re.findall(r"[-+]?\d*\.\d+|[-+]?\d+", params_bif[bif_par])[0])}  # bifurcation parameters for auto (without physical units)
     print(params_auto_bif)
     # extract information useful to create auto files (variable names, right hand side of differential equation, ...)
-    var, rhs, spike_criterion, jac, inits_for_auto = get_expressions_and_ss(neuron_snap, params_bif, params_auto_bif, bif_par, mut_val = mut_val)
+    var, rhs, spike_criterion, jac, inits_for_auto = get_expressions_and_ss(neuron_snap, params_bif, params_auto_bif, bif_par, mut_val)
     with temp_chdir(auto_dir):
         unames, parnames = autoutils.writeFP(f"wang_{bif_par}", bifpar=params_auto_bif, rhs=rhs, var=var, bc=[], ic=[])
     return unames, parnames, inits_for_auto, params_auto_bif

@@ -54,7 +54,7 @@
     "Q10_h": "2.9",
     "Q10_n": "3.0",
     "aleph": "0.1",
-    "mut_fac": "10*mV"
+    "mut_fac": "0*mV"
   },
   "comments":
   {

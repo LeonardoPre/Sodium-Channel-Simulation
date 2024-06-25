@@ -2,6 +2,7 @@
 import os
 import model_utils
 import auto
+import json
 
 import matplotlib.pyplot as plt
 
@@ -18,6 +19,7 @@ AUTODIR = "output/auto/cressmann/hopf"
 
 MODEL_NAME = "wang_buzsaki_hu_mut"
 MODEL_PATH = f"/home/preuss/sodium_channel_mutations/cfg/wang/{MODEL_NAME}.json"
+PARCHANGE_MOD = f"/home/preuss/sodium_channel_mutations/cfg/wang/{MODEL_NAME}_parchange.json"
 
 def plot(run):
     fig, ax = plt.subplots(figsize=(10, 10))
@@ -30,6 +32,7 @@ def plot(run):
     ax.legend(*[*zip(*{l:h for h,l in zip(*ax.get_legend_handles_labels())}.items())][::-1])  # legend, without repetition
     ax.set_ylabel("V (mV)", size= 15)
     
+    print(f"Saving to {os.path.realpath(os.path.join(CONTDIR, f'bifurcation_wang_{run}.png'))}")
     ax.figure.savefig(os.path.join(CONTDIR, f"bifurcation_wang_{run}.png"))
 
 if __name__ == "__main__":
@@ -53,8 +56,17 @@ if __name__ == "__main__":
     for step in range(0, 15):
         
         print(f"\nStep {step}\n")
-        #change parameter
-        unames, parnames, inits_for_auto, params_auto_bif = model_utils.create_autofiles(MODEL_PATH, bif_par, AUTODIR, {bif_par: bif_par_val}, mut_val=step)
+
+        # change parameter in json file
+
+        with open(MODEL_PATH, "r") as json_file: 
+            model_json = json.load(json_file)
+            model_json["parameters"]["mut_fac"] = f"{step}*mV"
+        
+        with open(PARCHANGE_MOD, "w") as json_file:
+            json.dump(model_json, json_file, indent=4)
+        
+        unames, parnames, inits_for_auto, params_auto_bif = model_utils.create_autofiles(PARCHANGE_MOD, bif_par, AUTODIR, {bif_par: bif_par_val})
 
         fname_eq_fwd = f'{MODEL_NAME}_{step}_branch_eq_fwd'
         fname_eq_bwd = f'{MODEL_NAME}_{step}_branch_eq_bwd'
@@ -95,9 +107,9 @@ if __name__ == "__main__":
                                     NPR=1000, STOP="LP23")
 
                 auto.sv(branch_lc, fname_lc)
-
-            plot(step)
         except Exception as e:
             print(e)
             continue
+        
+        plot(step)
         

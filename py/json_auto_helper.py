@@ -1,6 +1,7 @@
 # taken and slighlty modified from the gitlab repository of Susana Contreras
 
 import sympy
+import os
 import numpy as np
 from operator import itemgetter
 from copy import copy
@@ -11,12 +12,15 @@ from brian2 import units
 
 
 # This function extracts sympy expressions from the class neuron (neuron_snap) that are then used by auto, and runs an ode to find the steady state
-def get_expressions_and_ss(neuron_snap, bifpar, autobifpart, strIapp, mut_val=0):
+def get_expressions_and_ss(neuron_snap, bifpar, autobifpart, strIapp, mut_val=None):
     # Creating a copy of neuron model to give to ode
     neuron_fromgen_4sim = copy(neuron_snap)
     # Creating a copy of neuron model to give to auto
     neuron_fromgen_4auto = copy(neuron_snap)
-    neuron_fromgen_4auto.changing_pars(bifpar, pars4auto=True, strIapp=strIapp, mut_val=mut_val)
+    if mut_val is not None:
+        neuron_fromgen_4auto.changing_pars(bifpar, pars4auto=True, strIapp=strIapp, mut_val=mut_val)
+    else:
+        neuron_fromgen_4auto.changing_pars(bifpar, pars4auto=True, strIapp=strIapp)
     #### Extracting expressions
     s_svars = neuron_fromgen_4auto.s_state_vars
     svarsexp = neuron_fromgen_4auto.svarsexp
@@ -133,7 +137,6 @@ class generic_neuron_from_json():
                 strIapp: [str(I_app) + "* uA/cm2"]
             }
         ## Definning location of file
-        import os
         if dir_file == []:
             p = {"modfile": s_name_model,  # This the file of the model
                  "workdir": os.getcwd(),
@@ -212,7 +215,7 @@ class generic_neuron_from_json():
             if '_o' in i_s:
                 self.s_concentrations.append(i_s)
 
-    def changing_pars(self, bifpar, pars4auto=False, strIapp='I_app', mut_val=0):
+    def changing_pars(self, bifpar, pars4auto=False, strIapp='I_app', mut_val=None):
         ### Function that changes parameters (Only changes pars in the instance that calls it)
         ## bifpar= dictionary of parameters to be changed and their values
         if strIapp in bifpar:
@@ -227,7 +230,7 @@ class generic_neuron_from_json():
         ##### Recalculating expressions for currents, membrane potentials and odes
         sde, currents, mem_pot, s_description, d_inicond, d_pars, ss_currents = load_mod(p["modfile"],
                                                                                          p['bifpar'].keys(),
-                                                                                         mut_par=mut_val)
+                                                                                         mut_par = mut_val)
         baseunits2 = self.baseunits
         ### Recalculating expressions
         bifpar2 = dict([(j, k) for j, k in bifpar.items()])  # Louisiane: I changed this line, to not keep just the first digit of the parameter value
