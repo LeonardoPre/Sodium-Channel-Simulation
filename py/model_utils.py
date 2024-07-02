@@ -271,13 +271,17 @@ def h_inf_wt(v):
     alpha_h = 0.00105/b2.ms*b2.exp(-v_shifted/(20*b2.mV))*q_h
     return alpha_h/(alpha_h + beta_h)
     
-def h_inf_mut(v):
+def h_inf_mut(v, mut_val: float = None):
+    if mut_val is None:
+        mut_val = 1
+    elif mut_val < 0 or mut_val > 1:
+        raise ValueError("Mutation value must be between 0 and 1")
     v_shifted = v-20*b2.mV
     temp_diff = 1.5 * b2.kelvin
     q_h = 2.9**(temp_diff/(10*b2.kelvin))
-    alpha_h = 0.00105/b2.ms*b2.exp(-(v_shifted-10*b2.mV)/(20*b2.mV))*q_h
-    beta_h = 4.827/b2.ms/(b2.exp(-(v_shifted-10*b2.mV+18.646*b2.mV)/(12.452*b2.mV))+1)*q_h
-    return alpha_h/(alpha_h + beta_h) * 0.9 + 0.1
+    alpha_h = 0.00105/b2.ms*b2.exp(-(v_shifted-10*mut_val*b2.mV)/(20*b2.mV))*q_h
+    beta_h = 4.827/b2.ms/(b2.exp(-(v_shifted-10*mut_val*b2.mV+18.646*b2.mV)/(12.452*b2.mV))+1)*q_h
+    return alpha_h/(alpha_h + beta_h) * (1 - 0.18*mut_val) + 0.18*mut_val
 
 def m_inf_wt(v):
     v_shifted = v-20*b2.mV
@@ -294,6 +298,7 @@ def m_inf_mut(v):
     beta_m = 0.1133/b2.ms*(v_shifted+30.253*b2.mV)/(np.exp((v_shifted+30.253*b2.mV)/(2.848*b2.mV))-1)*q_m
     alpha_m = 0.2567/b2.ms*(-(v_shifted+80.84*b2.mV))/(np.exp(-(v_shifted+80.84*b2.mV)/(9.722*b2.mV))-1)*q_m
     return alpha_m/(alpha_m+beta_m)
+
 
 def create_autofiles(json_path, bif_par: str, auto_dir, params_bif, mut_val: float = None):
     #mutval bigger than 0
@@ -352,3 +357,60 @@ def run_auto(bif_par, output_dir_auto, model = "wang", model_path = "../cfg/wang
 
         auto.sv(branch_lc, fname_lc)
         return fname_eq_fwd, fname_eq_bwd, fname_lc
+    
+def run_auto_both(bif_par, output_dir_auto, model = "wang", model_path = "../cfg/wang_buzsaki_hu.json", bif_par_val: str = "0.0 * uA / (cm ** 2)") -> tuple[str, str, str, str]:
+    unames, parnames, inits_for_auto, params_auto_bif = create_autofiles(model_path, bif_par, output_dir_auto, {bif_par: bif_par_val})
+    
+
+    fname_eq_fwd = f'{model}_branch_eq_fwd'
+    fname_eq_bwd = f'{model}_branch_eq_bwd'
+    fname_lc_1 = f'{model}_branch_lc_1'
+    fname_lc_2 = f'{model}_branch_lc_2'
+
+    with temp_chdir(output_dir_auto):
+        print("forward\n")
+        branch_eq_fwd = auto.run(inits_for_auto, PAR = params_auto_bif,
+                                e=f"wang_{bif_par}", c=f"wang_{bif_par}", parnames=parnames, unames=unames,
+                                ICP=[bif_par],
+                                ILP=1,
+                                NMX=10000,
+                                NPR=1000)
+        auto.sv(branch_eq_fwd, fname_eq_fwd)
+        print("\n")
+        print("backward\n")
+        branch_eq_bwd = auto.run(inits_for_auto, PAR = params_auto_bif,
+                                e=f"wang_{bif_par}", c=f"wang_{bif_par}", parnames=parnames, unames=unames,
+                                DS="-",
+                                ICP=[bif_par],
+                                ILP=1,
+                                NMX=10000,
+                                NPR=100,
+                                UZSTOP={1: 0})
+        auto.sv(branch_eq_bwd, fname_eq_bwd)
+        print("\nLimit cycle HB2\n")
+        #branch of limit cycles: start from the Hopf bifurcation
+        #important AUTO parameters here are: IRS, ICP, IPS and IPLT."K_i": "158.0 * mM - Na_i",
+        branch_lc_1 = auto.run(s=f'{model}_branch_eq_fwd', IRS='HB2',
+                            e=f"wang_{bif_par}", c=f"wang_{bif_par}", parnames=parnames, unames=unames,
+                            ICP=[bif_par, 'period'], IPS=2, IPLT=-1, 
+                            NTST=300, DS=0.1,
+                            ILP=1,
+                            NMX=10000, 
+                            NPR=1000, STOP="LP23")
+        
+        auto.sv(branch_lc_1, fname_lc_1)
+        
+        print("\nLimit cycles HB1\n")
+        branch_lc_2 = auto.run(s=f'{model}_branch_eq_fwd', IRS='HB1',
+                            e=f"wang_{bif_par}", c=f"wang_{bif_par}", parnames=parnames, unames=unames,
+                            ICP=[bif_par, 'period'], IPS=2, IPLT=-1, 
+                            NTST=300, DS=0.1,
+                            ILP=1,
+                            NMX=10000, 
+                            NPR=1000, STOP="LP23")
+        auto.sv(branch_lc_2, fname_lc_2)
+
+
+        
+        return fname_eq_fwd, fname_eq_bwd, fname_lc_1, fname_lc_2
+    
