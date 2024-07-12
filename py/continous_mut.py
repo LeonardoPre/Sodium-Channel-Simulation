@@ -3,6 +3,7 @@ import os
 import model_utils
 import auto
 import json
+import numpy as np
 
 import matplotlib.pyplot as plt
 
@@ -53,7 +54,9 @@ if __name__ == "__main__":
     bif_par = "I_app"
     bif_par_val = "0.0*uA / (cm**2)"
 
-    for step in range(0, 15):
+    for step in np.arange(0,1.1, 0.05):
+        step = round(step, 2) 
+        print(f"{step}")
         
         print(f"\nStep {step}\n")
 
@@ -61,7 +64,7 @@ if __name__ == "__main__":
 
         with open(MODEL_PATH, "r") as json_file: 
             model_json = json.load(json_file)
-            model_json["parameters"]["mut_fac"] = f"{step}*mV"
+            model_json["parameters"]["mut_fac"] = f"{step}"
         
         with open(PARCHANGE_MOD, "w") as json_file:
             json.dump(model_json, json_file, indent=4)
