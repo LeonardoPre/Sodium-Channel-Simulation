@@ -1,0 +1,54 @@
+{
+  "ode": [
+    "C*dv/dt = - I_Na - I_K - I_L + I_app",
+    "dh/dt = (h_inf-h)/tau_h",
+    "dn/dt = (alpha_n*(1-n)-beta_n*n)",
+    "dbis/dt = (alpha_bis*(1-bis)-beta_bis*bis)"
+  ],
+  "definitions": {},
+  "init_states": {
+    "v": "-60 * mV",
+    "h": "0.1",
+    "n": "0.6",
+    "bis": "0.6"
+  },
+  "functions": {
+    "I_Na": "g_Na*h*m_inf**3*(v-E_Na)",
+    "I_K": "g_K*n**3*bis*(v-E_K)",
+    "I_L": "g_L*(v-E_L)",
+    "v_shifted": "v-20*mV",
+    "m_inf": "alpha_m/(alpha_m+beta_m)",
+    "q_m": "Q10_m**(temp_diff/(10*kelvin))",
+    "q_n": "Q10_n**(temp_diff/(10*kelvin))",
+    "q_h": "Q10_h**(temp_diff/(10*kelvin))",
+    "alpha_n": "0.0610/ms*(-(v-29.991*mV)/mV)/(exp(-(v-29.991*mV)/(27.502*mV))-1)*q_n",
+    "beta_n": "0.001504/ms*(exp(-v/(17.177*mV)))*q_n",
+    "alpha_bis": "0.0993/ms*(-(v-33.720*mV)/mV)/(exp(-(v-33.720*mV)/(12.742*mV))-1)*q_n",
+    "beta_bis": "0.1379/ms*(exp(-v/(500*mV)))*q_n",
+    "alpha_m": "0.2567/ms*(-(v_shifted+60.84*mV))/(exp(-(v_shifted+60.84*mV)/(9.722*mV))-1)*q_m",
+    "beta_m": "0.1133/ms*(v_shifted+30.253*mV)/(exp((v_shifted+30.253*mV)/(2.848*mV))-1)*q_m",
+    "alpha_h": "0.00105/ms*exp(-(v_shifted-10*mV*mut_fac)/(20*mV))*q_h",
+    "beta_h": "4.827/ms/(exp(-(v_shifted-10*mV*mut_fac+18.646*mV)/(12.452*mV))+1)*q_h",
+    "alpha_h_tau": "0.00105/ms*exp(-v_shifted/(20*mV))*q_h",
+    "beta_h_tau": "4.827/ms/(exp(-(v_shifted + 18.646*mV)/(12.452*mV))+1)*q_h",
+    "h_inf": "alpha_h/(alpha_h + beta_h) * (1 - 0.15*mut_fac) + 0.15*mut_fac",
+    "tau_h": "1/(alpha_h_tau+beta_h_tau)"
+  },
+  "parameters": {
+    "C": "0.9 * ufarad / (cm ** 2)",
+    "g_Na": "50 * msiemens / (cm ** 2)",
+    "g_K": "15 * msiemens / (cm ** 2)",
+    "g_L": "0.1 * msiemens / (cm ** 2)",
+    "E_Na": "55 * mV",
+    "E_K": "-90 * mV",
+    "E_L": "-65 * mV",
+    "I_app": "20 * uA / (cm ** 2)",
+    "temp_diff": "11.5 * kelvin",
+    "Q10_m": "2.2",
+    "Q10_h": "2.9",
+    "Q10_n": "3.0",
+    "aleph": "0.1",
+    "mut_fac": "0"
+  },
+  "comments": {}
+}
