@@ -1,11 +1,6 @@
 ADJUST THE TICKS
 Put the images on top of each other in LateX
 
-Only small incremental steps to the full mutation (maybe have it a bit higher than now)
-- Look at the bifurcation/metrics/f-I curve
-go from not mutated (in steps of 1) to 15 in both/one of the parameters
-DONE
-
 Bifurcation diagram
 IN PROGRESS
 - Mutated bifurcation look at the first bif point - what is happening here
@@ -14,3 +9,12 @@ IN PROGRESS
 
 H inf diagram
 - do the h inf curve for the mutated neuron
+
+now
+- add mutation to the cfg file DONE
+
+- beta h tau lacks 18. something 
+
+-make mut fac a float between 0 and 1 and not to 15 (only ten) DONE
+
+-add UZStop for period to avoid MX 

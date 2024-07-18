@@ -31,11 +31,11 @@
     "beta_bis": "0.1379/ms*(exp(-v/(500*mV)))*q_n",
     "alpha_m": "0.2567/ms*(-(v_shifted+60.84*mV))/(exp(-(v_shifted+60.84*mV)/(9.722*mV))-1)*q_m",
     "beta_m": "0.1133/ms*(v_shifted+30.253*mV)/(exp((v_shifted+30.253*mV)/(2.848*mV))-1)*q_m",
-    "alpha_h": "0.00105/ms*exp(-(v_shifted-mut_fac)/(20*mV))*q_h",
-    "beta_h": "4.827/ms/(exp(-(v_shifted-mut_fac+18.646*mV)/(12.452*mV))+1)*q_h",
+    "alpha_h": "0.00105/ms*exp(-(v_shifted-mut_fac*10*mV)/(20*mV))*q_h",
+    "beta_h": "4.827/ms/(exp(-(v_shifted-mut_fac*10*mV+18.646*mV)/(12.452*mV))+1)*q_h",
     "alpha_h_tau": "0.00105/ms*exp(-v_shifted/(20*mV))*q_h",
-    "beta_h_tau": "4.827/ms/(exp(-v_shifted/(12.452*mV))+1)*q_h",
-    "h_inf": "alpha_h/(alpha_h+beta_h) *(1-aleph) + aleph",
+    "beta_h_tau": "4.827/ms/(exp(-(v_shifted+18.646*mV)/(12.452*mV))+1)*q_h",
+    "h_inf": "alpha_h/(alpha_h+beta_h) *(1-aleph*mut_fac) + aleph*mut_fac",
     "tau_h": "1/(alpha_h_tau+beta_h_tau)"
     
   },
@@ -54,7 +54,7 @@
     "Q10_h": "2.9",
     "Q10_n": "3.0",
     "aleph": "0.1",
-    "mut_fac": "10*mV"
+    "mut_fac": "1"
   },
   "comments":
   {

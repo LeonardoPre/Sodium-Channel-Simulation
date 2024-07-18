@@ -407,7 +407,7 @@ def run_auto_both(bif_par, output_dir_auto, model = "wang", model_path = "../cfg
                             NTST=300, DS=0.1,
                             ILP=1,
                             NMX=10000, 
-                            NPR=1000, STOP="LP23")
+                            NPR=1000, STOP="LP23", UZSTOP={1: 0})
         auto.sv(branch_lc_2, fname_lc_2)
 
 
