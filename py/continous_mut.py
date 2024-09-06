@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 import os
-import model_utils
-import auto
 import json
+import utils.model_utils as model_utils
+import auto
 import numpy as np
 
 import matplotlib.pyplot as plt

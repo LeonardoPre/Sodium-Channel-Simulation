@@ -9,12 +9,15 @@ import pickle
 import numpy as np
 import os
 import re
+import seaborn as sns
 
 from scipy.signal import find_peaks
 from utils import auto_helper
 from contextlib import contextmanager
 from json_auto_helper import generic_neuron_from_json, get_expressions_and_ss
 
+plt.rcParams.update({
+    'legend.frameon': False})
 
 @contextmanager
 def temp_chdir(where):
@@ -28,7 +31,8 @@ def temp_chdir(where):
 
 class Metrics:
 
-    def __init__(self, solution, mutation:bool = False, labelsize = 14, ticksize = 10, titlesize = 16, legendsize = 10, path:str|None = None):
+    def __init__(self, solution, mutation: bool = False, labelsize = 14, ticksize = 10, titlesize = 16, legendsize = 10, path: str|None = None,
+                 figsize = (9, 9)):
         self.solution = solution
         self.mutation = mutation 
         #sizes
@@ -36,6 +40,8 @@ class Metrics:
         self.labelsize = labelsize
         self.titlesize = titlesize
         self.legendsize = legendsize
+        self.color_scheme = sns.color_palette("viridis", 5)
+        self.figsize = (9, 9)
         
 
         self.path = path
@@ -47,12 +53,13 @@ class Metrics:
     
     def _save_fig(self, fig, filename):
         if self.mutation:
-            fig.savefig(os.path.join(self.path, f"{filename}_mut.png"))
+            fig.savefig(os.path.join(self.path, f"{filename}_mut.png"), bbox_inches='tight')
         else:
-            fig.savefig(os.path.join(self.path, f"{filename}_no_mut.png"))
+            fig.savefig(os.path.join(self.path, f"{filename}_no_mut.png"), bbox_inches='tight')
 
 
-    def io_integral(self, fig = None, ax = None, x_limits: tuple[float, float] = (5.6*10**-3, 8.25*10**-3), xticks = None, yticks = None, y_limits = None ):
+    def io_integral(self, fig = None, ax = None, x_limits: tuple[float, float] = (5.6*10**-3, 8.25*10**-3), xticks = None, yticks = None,
+                     y_limits = None, set_labels = True):
         unit = (b2.uA/b2.cm2)
         I_Na = np.array((self.solution["I_Na"]/unit).flatten())
         I_K = np.array((self.solution["I_K"]/unit).flatten())
@@ -65,14 +72,15 @@ class Metrics:
         if ax is None or fig is None:
             fig, ax = plt.subplots()
 
-        ax.plot(x, I_Na)
+        ax.plot(x, I_Na, c = self.color_scheme[0])
         ax.tick_params(axis='both', which='major', labelsize=self.ticksize)
-        ax.set_xlabel("Time (ms)", fontsize=self.labelsize)
-        ax.set_ylabel(r"current ($\frac{{\mu A}}{{cm^2}}$)", fontsize=self.labelsize)
+        if set_labels:
+            ax.set_xlabel("Time (ms)", fontsize=self.labelsize)
+            ax.set_ylabel(r"current ($\frac{{\mu A}}{{cm^2}}$)", fontsize=self.labelsize)
         ax.set_xlim(x_limits)
-        ax.fill_between(x, I_Na, color='lightblue', alpha=0.5)
-        ax.plot(x, I_K, c = 'red')
-        ax.fill_between(x, I_K, color='coral', alpha=0.5)
+        ax.fill_between(x, I_Na, color=self.color_scheme[0], alpha=0.5)
+        ax.plot(x, I_K, c = self.color_scheme[3])
+        ax.fill_between(x, I_K, color=self.color_scheme[3], alpha=0.5)
         
         if xticks is not None:
             ax.set_xticks(xticks)
@@ -91,10 +99,11 @@ class Metrics:
         #ax.tick_params(axis='both', which='minor', labelsize=6)
         return np.trapz(I_K_subset, x_subset), np.trapz(I_Na_subset, x_subset)
 
-    def na_entry_ratio(self, axes: None|tuple[plt.Axes, plt.Axes] = None, fig = None, x_limits: tuple[float, float] = (5.6*10**-3, 8.25*10**-3), xticks = None,yticks = None, y_limits = None):
+    def na_entry_ratio(self, axes: None|tuple[plt.Axes, plt.Axes] = None, fig = None, x_limits: tuple[float, float] = (5.6*10**-3, 8.25*10**-3),
+                        xticks = None,yticks = None, y_limits = None, set_labels = True):
         x = np.array(self.solution["t"])
         y = np.array(self.solution["I_Na"].flatten())
-        v = np.array(self.solution["v"].flatten())
+        v = np.array(self.solution["v"].flatten()/b2.mV)
 
         # Get the indices corresponding to the x limits
         start_index = np.where(x >= x_limits[0])[0][0]
@@ -113,39 +122,44 @@ class Metrics:
             ax.tick_params(axis='both', which='major', labelsize=self.ticksize)
 
         ax = axes[0]
-        ax.plot(x_subset, v_subset)
+        ax.plot(x_subset, v_subset, color="black")
         
         peaks, _ = find_peaks(v_subset)
         max_peak = np.argmax(v_subset)
 
         for peak in peaks:
             if peak <= max_peak:
-                ax.axvline(x_subset[peak], color='red', linestyle='--') #vertical line at each local maximum
+                ax.axvline(x_subset[peak], color="red", linestyle='--') #vertical line at each local maximum
 
-
+        ax.set_yticks(np.arange(-80, 40, 40))
         ax = axes[1]
-        ax.plot(x_subset, y_subset)
+        ax.plot(x_subset, y_subset, color="black", linewidth = 1)
 
-        ax.fill_between(x_subset, y_subset,color='lime', alpha = 0.5, interpolate=True)
-        ax.plot(x_subset[:np.argmax(v_subset)], y_subset[:np.argmax(v_subset)])
-        ax.fill_between(x_subset[:np.argmax(v_subset)], y_subset[:np.argmax(v_subset)], color='lightcoral', interpolate=True)
+        ax.fill_between(x_subset, y_subset,color=self.color_scheme[0], alpha = 0.5, interpolate=True)
+        ax.plot(x_subset[:np.argmax(v_subset)], y_subset[:np.argmax(v_subset)], color = "black", linewidth = 1)
+        ax.fill_between(x_subset[:np.argmax(v_subset)], y_subset[:np.argmax(v_subset)], color=self.color_scheme[3], interpolate=True, alpha=0.5)
         
         #set the y and x axis
-        axes[0].set_ylabel(r"Voltage ($mV$)", fontsize=self.labelsize)
-        axes[1].set_ylabel(r"Na current ($\frac{\mu A}{cm^2})$ ", fontsize=self.labelsize)
-        axes[1].set_xlabel(r"Time $(ms)$", fontsize=self.labelsize)
+        if set_labels:
+            axes[0].set_ylabel(r"Voltage ($mV$)", fontsize=self.labelsize)
+            axes[1].set_ylabel(r"Na current ($\frac{\mu A}{cm^2})$ ", fontsize=self.labelsize)
+            axes[1].set_xlabel(r"Time $(ms)$", fontsize=self.labelsize)
         
         if xticks is not None:
             ax.set_xticks(xticks)
         
-        if yticks is not None:
-            ax.set_yticks(yticks)
+      
+
 
         if y_limits:
             ax.set_ylim(y_limits)
         
         if self.path:
             self._save_fig(fig, "na_entry_ratio")
+            if self.mutation:
+                print("Figure has been saved in: ", self.path + "na_entry_ratio" + "_mut" + ".png")
+            else:
+                print("Figure has been saved in: ", self.path + "na_entry_ratio" + "_no_mut" + ".png")
         #ax.tick_params(axis='both', which='minor', labelsize=6)
         integral = np.trapz(y_subset, x_subset)
         integral_until_peak = np.trapz(y_subset[:np.argmax(v_subset)], x_subset[:np.argmax(v_subset)])

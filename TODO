@@ -1,20 +1,3 @@
-ADJUST THE TICKS
-Put the images on top of each other in LateX
-
-Bifurcation diagram
-IN PROGRESS
-- Mutated bifurcation look at the first bif point - what is happening here
-- start limit cycle from HB1 and see if it connects with other branch or not
-
-
-H inf diagram
-- do the h inf curve for the mutated neuron
-
-now
-- add mutation to the cfg file DONE
-
-- beta h tau lacks 18. something 
-
--make mut fac a float between 0 and 1 and not to 15 (only ten) DONE
-
--add UZStop for period to avoid MX 
+add traces to poster
+apply viridis 
+no y ticks on the 2nd plot and no x ticks on the upper 2 plots

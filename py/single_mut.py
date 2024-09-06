@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 import os
-import model_utils
+import utils.model_utils as model_utils
 import auto
 import json
 import numpy as np
@@ -48,7 +48,7 @@ if __name__ == "__main__":
     bif_par = "I_app"
     bif_par_val = "0.0*uA / (cm**2)"
 
-    step = 0.23
+    step = 0.22
 
     
     step = round(step, 2) 

@@ -1,12 +1,12 @@
 import os
 import auto
+from utils import model_utils
 
 # function for loading bifurcation diagram
 def load_run(directory, run_name):
     current_dir = os.getcwd()
-    os.chdir(directory)
-    run = auto.loadbd(run_name)
-    os.chdir(current_dir)
+    with model_utils.temp_chdir(directory):
+        run = auto.loadbd(run_name)
     return run
 
 # function for plotting bifurcation diagram
