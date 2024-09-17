@@ -3,6 +3,8 @@ import auto
 from utils import model_utils
 
 # function for loading bifurcation diagram
+
+
 def load_run(directory, run_name):
     current_dir = os.getcwd()
     with model_utils.temp_chdir(directory):
@@ -10,7 +12,9 @@ def load_run(directory, run_name):
     return run
 
 # function for plotting bifurcation diagram
-def plot_bd(ax, run_names, var_idx, directory ,index = 0, **kwargs):
+
+
+def plot_bd(ax, run_names, var_idx, directory, index=0, **kwargs):
     var_col = var_idx + 2  # column index of the variable we want to plot
     colors = {1: "k", 2: '#800080'}  # black and purple
 
@@ -60,13 +64,47 @@ colors_bif = {
     "LPC": '#d62728',
     "BT": '#d62728',
     "Bautin": '#7f7f7f',
+    # "SNIC": '#e377c2',
     "SNIC": '#2ca02c',
     "Homoclinic": "#8c564b",
     "HOM": "#8c564b",
-    "SNL": "#e377c2",
+    # "SNL": "#e377c2",
+    "SNL": "k",
     "EQ": 'k',
-    "LC": '#800080'
+    "LC": '#800080',
+    "big HOM": "#008080",
+
 }
+
+
+def plot_snic_two_snl(ax, directory, run_name_sn, var_idx, par_1_min, par_1_max, par_2_min, par_2_max, **kwargs):
+
+    run = load_run(directory, run_name_sn)
+    for br in run:
+        bd = br.toarray()
+        col_idx = var_idx + 2
+        print(col_idx)
+        par_1 = bd[0, :]
+        print(min(par_1))
+        print(max(par_1))
+        par_2 = bd[col_idx, :]
+        print(min(par_2))
+        print(max(par_2))
+
+        # just keep snic
+        par_2 = par_2[(par_1 > par_1_min) & (par_1 < par_1_max)]
+        par_1 = par_1[(par_1 > par_1_min) & (par_1 < par_1_max)]
+
+        par_1 = par_1[(par_2 > par_2_min) & (par_2 < par_2_max)]
+        par_2 = par_2[(par_2 > par_2_min) & (par_2 < par_2_max)]
+
+        # # to plot until SNL
+        # par_1 = np.append(par_1, snl["I_app"]/(b2.uA/b2.cm2))
+        # par_2 = np.append(par_2, snl["K_o"]/b2.mM)
+
+        l = ax.plot(par_1, par_2, **kwargs)
+    return l
+
 
 def plot_special_points(ax, directory, run_names, var_idx, types):
     var_col = var_idx + 2
@@ -83,7 +121,23 @@ def plot_special_points(ax, directory, run_names, var_idx, types):
                 ax.plot(par_val, var_val, '.', label=this_type,
                         color=colors_bif[this_type])
 
-def plot_freq(ax, mod, run_names, color = "b",show_instable = False, **kwargs):
+
+def plot_one_special_point(ax, directory, run_name, var_idx, label_auto, label, my_s=10, label_legend=None, print_val=False, zorder=100, **kwargs):
+    if label_legend is None:
+        label_legend = label
+    var_col = var_idx + 2
+    run = load_run(directory, run_name)  # load bifurcation diagram
+    point = run(label_auto)
+    par_val = point.b['data'][0]
+    var_val = point.b['data'][var_col]
+    if print_val:
+        print(f"{label_auto}: Param= {par_val}, variable= {var_val}")
+    line = ax.scatter(par_val, var_val, label=label_legend,
+                      color=colors_bif[label], s=my_s, zorder=zorder, **kwargs)
+    return line
+
+
+def plot_freq(ax, mod, run_names, color="b", show_instable=False, **kwargs):
     for idx, run_name in enumerate(run_names):
         colors = {1: "k", 2: '#800080'}  # black and purple
         run = load_run(mod, run_name)  # load bifurcation diagram
@@ -92,7 +146,7 @@ def plot_freq(ax, mod, run_names, color = "b",show_instable = False, **kwargs):
         stability_changes = br.stability()
         constants = br.c
         ips = constants["IPS"]  # steady states or limit cycles
-        #color = colors[ips]
+        # color = colors[ips]
         bd = br.toarray()  # bifurcation diagram as np array
 
         param = bd[0, :]
