@@ -134,6 +134,7 @@ def plot_one_special_point(ax, directory, run_name, var_idx, label_auto, label, 
         print(f"{label_auto}: Param= {par_val}, variable= {var_val}")
     line = ax.scatter(par_val, var_val, label=label_legend,
                       color=colors_bif[label], s=my_s, zorder=zorder, **kwargs)
+    print(directory)
     return line
 
 
