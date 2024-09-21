@@ -72,7 +72,7 @@ colors_bif = {
     "SNL": "k",
     "EQ": 'k',
     "LC": '#800080',
-    "big HOM": "#008080",
+    "big HOM": "green",
 
 }
 

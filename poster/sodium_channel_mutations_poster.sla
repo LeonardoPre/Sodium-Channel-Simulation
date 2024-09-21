@@ -496,61 +496,7 @@
         <PAGEOBJECT XPOS="1348.2651968504" YPOS="515.8148031496" OwnPage="0" ItemID="1627932474" PTYPE="4" WIDTH="1031.87905511811" HEIGHT="52.5656692913449" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="0" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L1031.88 0 L1031.88 52.5657 L0 52.5657 L0 0 Z" copath="M0 0 L1031.88 0 L1031.88 52.5657 L0 52.5657 L0 0 Z" gXpos="2.00934392913268" gYpos="44.2885039763707" gWidth="0" gHeight="0" LAYER="1" NEXTITEM="-1" BACKITEM="-1">
             <StoryText>
                 <DefaultStyle/>
-                <ITEXT FONT="Arial Regular" FONTSIZE="40" FCOLOR="Grid Blue" FSHADE="100" CH="3.2. Switch of onset bifurcation"/>
-                <trail/>
-            </StoryText>
-        </PAGEOBJECT>
-        <PAGEOBJECT XPOS="1360.08" YPOS="562.869921259843" OwnPage="0" ItemID="1627926842" PTYPE="4" WIDTH="1000.06299212599" HEIGHT="105.516850393701" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="0" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L1000.06 0 L1000.06 105.517 L0 105.517 L0 0 Z" copath="M0 0 L1000.06 0 L1000.06 105.517 L0 105.517 L0 0 Z" gXpos="1149.24188976377" gYpos="88.5089763779507" gWidth="1031.56188416772" gHeight="1325.75244094488" LAYER="1" NEXTITEM="-1" BACKITEM="-1">
-            <StoryText>
-                <DefaultStyle/>
-                <para/>
-                <para/>
-                <ITEXT CH="-"/>
-                <trail/>
-            </StoryText>
-        </PAGEOBJECT>
-        <PAGEOBJECT XPOS="1860.11149606299" YPOS="520.039055118111" OwnPage="0" ItemID="1627951930" PTYPE="2" WIDTH="460.028976377953" HEIGHT="340.015118110236" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="0.72" LOCALSCY="0.72" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" Pagenumber="0" PFILE="../images/f_I_curve.png" PRFILE="sRGB display profile (ICC v2.2)" IRENDER="0" EMBEDDED="0" path="M0 0 L460.029 0 L460.029 340.015 L0 340.015 L0 0 Z" copath="M0 0 L460.029 0 L460.029 340.015 L0 340.015 L0 0 Z" gXpos="1860.11149606299" gYpos="520.039055118111" gWidth="0" gHeight="0" LAYER="1" NEXTITEM="-1" BACKITEM="-1"/>
-        <PAGEOBJECT XPOS="1320.07748031496" YPOS="1174.56377952756" OwnPage="0" ItemID="1627946298" PTYPE="4" WIDTH="580.036535433076" HEIGHT="185.52188976378" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="0" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L580.037 0 L580.037 185.522 L0 185.522 L0 0 Z" copath="M0 0 L580.037 0 L580.037 185.522 L0 185.522 L0 0 Z" gXpos="1109.23937007873" gYpos="700.202834645668" gWidth="1031.56188416772" gHeight="1325.75244094488" LAYER="1" NEXTITEM="-1" BACKITEM="-1">
-            <StoryText>
-                <DefaultStyle/>
-                <ITEXT FONTSIZE="32" CH="WT: excitability class 2 "/>
-                <para/>
-                <para/>
-                <ITEXT FONTSIZE="32" CH="(fold of limit cycle and subcritical Hopf "/>
-                <para/>
-                <para/>
-                <ITEXT FONTSIZE="32" CH="bifurcation) "/>
-                <para/>
-                <para/>
-                <ITEXT FONTSIZE="32" CH=" with mutation, the onset of tonic firing "/>
-                <para/>
-                <para/>
-                <ITEXT FONTSIZE="32" CH="is shifted toward stronger inputs"/>
-                <para/>
-                <para/>
-                <ITEXT FONTSIZE="32" CH="- amplitude of spikes reduced "/>
-                <para/>
-                <para/>
-                <ITEXT CH="-"/>
-                <trail/>
-            </StoryText>
-        </PAGEOBJECT>
-        <PAGEOBJECT XPOS="1920.11527559055" YPOS="1197.71716535433" OwnPage="0" ItemID="1627940666" PTYPE="4" WIDTH="560.035275590551" HEIGHT="120.007559055118" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="0" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L560.035 0 L560.035 120.008 L0 120.008 L0 0 Z" copath="M0 0 L560.035 0 L560.035 120.008 L0 120.008 L0 0 Z" gXpos="1709.27716535432" gYpos="723.356220472441" gWidth="1031.56188416772" gHeight="1325.75244094488" LAYER="1" NEXTITEM="-1" BACKITEM="-1">
-            <StoryText>
-                <DefaultStyle/>
-                <ITEXT FONTSIZE="32" CH="- the mutation shows also an effect "/>
-                <para/>
-                <para/>
-                <ITEXT FONTSIZE="32" CH="on the AP frequency"/>
-                <para/>
-                <para/>
-                <ITEXT FONTSIZE="32" CH="-it is always higher and the difference "/>
-                <para/>
-                <para/>
-                <ITEXT FONTSIZE="32" CH="increases with higher applied current "/>
-                <para/>
-                <para/>
-                <ITEXT CH="-"/>
+                <ITEXT FONT="Arial Regular" FONTSIZE="40" FCOLOR="Grid Blue" FSHADE="100" CH="3.2. Switch of spike onset bifurcation"/>
                 <trail/>
             </StoryText>
         </PAGEOBJECT>
@@ -568,81 +514,7 @@
                 <para PARENT="Subheading"/>
             </StoryText>
         </PAGEOBJECT>
-        <PAGEOBJECT XPOS="298.9474015748" YPOS="3055.7707086614" OwnPage="0" ItemID="1627986234" PTYPE="13" WIDTH="20.0012598425197" HEIGHT="20.0012598425196" FRTYPE="3" CLIPEDIT="1" PWIDTH="1" PLINEART="1" POLYC="4" POLYF="0.707106781186548" POLYR="0" POLYIR="0" POLYCUR="0" POLYOCUR="0" POLYS="0" copath="M10.0006 0 L0 10.0006 L10.0006 20.0013 L20.0013 10.0006 L10.0006 0 Z" gXpos="298.9474015748" gYpos="3055.7707086614" gWidth="0" gHeight="0" LAYER="1"/>
-        <PAGEOBJECT XPOS="1360.08" YPOS="620.039055118111" OwnPage="0" ItemID="1627980602" PTYPE="4" WIDTH="620.039055118111" HEIGHT="45.513070866142" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="0" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L620.039 0 L620.039 45.5131 L0 45.5131 L0 0 Z" copath="M0 0 L620.039 0 L620.039 45.5131 L0 45.5131 L0 0 Z" gXpos="1149.24188976377" gYpos="145.678110236218" gWidth="1031.56188416772" gHeight="1325.75244094488" LAYER="1" NEXTITEM="-1" BACKITEM="-1">
-            <StoryText>
-                <DefaultStyle/>
-                <ITEXT FONTSIZE="32" FEATURES="inherit outline shadowed" CH="Change of the neurons dynamical type "/>
-                <trail/>
-            </StoryText>
-        </PAGEOBJECT>
-        <PAGEOBJECT XPOS="1380.08125984252" YPOS="1485.33165354331" OwnPage="0" ItemID="1628068154" PTYPE="4" WIDTH="580.036535433076" HEIGHT="100.006299212599" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="0" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L580.037 0 L580.037 100.006 L0 100.006 L0 0 Z" copath="M0 0 L580.037 0 L580.037 100.006 L0 100.006 L0 0 Z" gXpos="1169.24314960629" gYpos="1010.9707086614" gWidth="1031.56188416772" gHeight="1325.75244094488" LAYER="1" NEXTITEM="-1" BACKITEM="-1">
-            <StoryText>
-                <DefaultStyle/>
-                <para/>
-                <ITEXT FONTSIZE="32" CH="- onset of spiking mediated by a "/>
-                <para/>
-                <para/>
-                <ITEXT FONTSIZE="32" CH="Hopf bifurcation and discontinuous "/>
-                <para/>
-                <para/>
-                <ITEXT FONTSIZE="32" CH="f-I curve"/>
-                <para/>
-                <para/>
-                <ITEXT CH="-"/>
-                <trail/>
-            </StoryText>
-        </PAGEOBJECT>
-        <PAGEOBJECT XPOS="1380.08125984252" YPOS="1385.3253543307" OwnPage="0" ItemID="1628008250" PTYPE="4" WIDTH="200.012598425197" HEIGHT="60.0037795275591" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="0" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L200.013 0 L200.013 60.0038 L0 60.0038 L0 0 Z" copath="M0 0 L200.013 0 L200.013 60.0038 L0 60.0038 L0 0 Z" gXpos="1169.2431496063" gYpos="910.964409448812" gWidth="1031.56188416772" gHeight="1325.75244094488" LAYER="1" NEXTITEM="-1" BACKITEM="-1">
-            <StoryText>
-                <DefaultStyle/>
-                <ITEXT FONT="Arial Regular" FONTSIZE="38" FCOLOR="soft red" FSHADE="100" CH=" "/>
-                <para PARENT="Body"/>
-                <ITEXT FONT="Arial Regular" FONTSIZE="38" FCOLOR="soft red" FSHADE="100" CH="Wildtype:"/>
-                <para PARENT="Body"/>
-                <para PARENT="Body"/>
-                <para/>
-                <para/>
-            </StoryText>
-        </PAGEOBJECT>
-        <PAGEOBJECT XPOS="1380.08125984252" YPOS="1445.32913385827" OwnPage="0" ItemID="1628005178" PTYPE="4" WIDTH="520.032755905512" HEIGHT="40.0025196850395" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="0" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L520.033 0 L520.033 40.0025 L0 40.0025 L0 0 Z" copath="M0 0 L520.033 0 L520.033 40.0025 L0 40.0025 L0 0 Z" gXpos="1169.24314960629" gYpos="970.968188976372" gWidth="1031.56188416772" gHeight="1325.75244094488" LAYER="1" NEXTITEM="-1" BACKITEM="-1">
-            <StoryText>
-                <DefaultStyle/>
-                <ITEXT FONTSIZE="32" CH=" "/>
-                <para/>
-                <para/>
-                <ITEXT FONTSIZE="32" CH="- class 2 excitability"/>
-                <para/>
-                <para/>
-                <ITEXT CH="-"/>
-                <trail/>
-            </StoryText>
-        </PAGEOBJECT>
-        <PAGEOBJECT XPOS="1900.11401574803" YPOS="1385.3253543307" OwnPage="0" ItemID="1627999546" PTYPE="4" WIDTH="300.018897637795" HEIGHT="40.0025196850393" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="0" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L300.019 0 L300.019 40.0025 L0 40.0025 L0 0 Z" copath="M0 0 L300.019 0 L300.019 40.0025 L0 40.0025 L0 0 Z" gXpos="1689.27590551181" gYpos="910.964409448812" gWidth="1031.56188416772" gHeight="1325.75244094488" LAYER="1" NEXTITEM="-1" BACKITEM="-1">
-            <StoryText>
-                <DefaultStyle/>
-                <ITEXT FONT="Arial Regular" FONTSIZE="38" FCOLOR="soft red" FSHADE="100" CH=" "/>
-                <para PARENT="Body"/>
-                <ITEXT FONT="Arial Regular" FONTSIZE="38" FCOLOR="soft red" FSHADE="100" CH="FHM-3mutation:"/>
-                <para PARENT="Body"/>
-                <para PARENT="Body"/>
-                <para/>
-                <para/>
-            </StoryText>
-        </PAGEOBJECT>
-        <PAGEOBJECT XPOS="1900.11401574803" YPOS="1445.32913385827" OwnPage="0" ItemID="1628103482" PTYPE="4" WIDTH="500.031496062993" HEIGHT="40.0025196850395" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="0" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L500.031 0 L500.031 40.0025 L0 40.0025 L0 0 Z" copath="M0 0 L500.031 0 L500.031 40.0025 L0 40.0025 L0 0 Z" gXpos="1689.2759055118" gYpos="970.968188976368" gWidth="1031.56188416772" gHeight="1325.75244094488" LAYER="1" NEXTITEM="-1" BACKITEM="-1">
-            <StoryText>
-                <DefaultStyle/>
-                <ITEXT FONTSIZE="32" CH=" "/>
-                <para/>
-                <para/>
-                <ITEXT FONTSIZE="32" CH="- Big homoclinic onset bifurcation"/>
-                <para/>
-                <para/>
-                <ITEXT CH="-"/>
-                <trail/>
-            </StoryText>
-        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="298.9474015748" YPOS="3067.10929133857" OwnPage="0" ItemID="1627986234" PTYPE="13" WIDTH="20.0012598425197" HEIGHT="20.0012598425196" FRTYPE="3" CLIPEDIT="1" PWIDTH="1" PLINEART="1" POLYC="4" POLYF="0.707106781186548" POLYR="0" POLYIR="0" POLYCUR="0" POLYOCUR="0" POLYS="0" copath="M10.0006 0 L0 10.0006 L10.0006 20.0013 L20.0013 10.0006 L10.0006 0 Z" gXpos="298.9474015748" gYpos="3067.10929133857" gWidth="0" gHeight="0" LAYER="1"/>
         <PAGEOBJECT XPOS="220.008188976378" YPOS="1598.03716535434" OwnPage="0" ItemID="1628097850" PTYPE="4" WIDTH="1000.06299212599" HEIGHT="101.593700787396" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="0" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L1000.06 0 L1000.06 101.594 L0 101.594 L0 0 Z" copath="M0 0 L1000.06 0 L1000.06 101.594 L0 101.594 L0 0 Z" gXpos="9.17007874015601" gYpos="1123.67622047245" gWidth="1031.56188416772" gHeight="1325.75244094488" LAYER="1" NEXTITEM="-1" BACKITEM="-1">
             <StoryText>
                 <DefaultStyle/>
@@ -699,12 +571,23 @@
             </StoryText>
         </PAGEOBJECT>
         <PAGEOBJECT XPOS="837.053858267718" YPOS="585.864566929134" OwnPage="0" ItemID="1628073274" PTYPE="2" WIDTH="420.185196850394" HEIGHT="222.689763779528" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="0.049278549187769" LOCALSCY="0.049278549187769" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="0" RATIO="1" Pagenumber="0" PFILE="images/nav_structure_gomez.png" PRFILE="sRGB display profile (ICC v2.2)" IRENDER="0" EMBEDDED="0" path="M0 0 L420.185 0 L420.185 222.69 L0 222.69 L0 0 Z" copath="M0 0 L420.185 0 L420.185 222.69 L0 222.69 L0 0 Z" gXpos="837.053858267718" gYpos="585.864566929134" gWidth="0" gHeight="0" LAYER="1" NEXTITEM="-1" BACKITEM="-1"/>
-        <PAGEOBJECT XPOS="1347.65291338582" YPOS="2488.81889763781" OwnPage="0" ItemID="598343483" PTYPE="4" WIDTH="512.458582677174" HEIGHT="111.344881889765" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="0" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L512.459 0 L512.459 111.345 L0 111.345 L0 0 Z" copath="M0 0 L512.459 0 L512.459 111.345 L0 111.345 L0 0 Z" gXpos="1136.8148031496" gYpos="2014.4579527559" gWidth="1031.56188416772" gHeight="1325.75244094488" LAYER="1" NEXTITEM="-1" BACKITEM="-1">
+        <PAGEOBJECT XPOS="1347.65291338582" YPOS="2488.81889763781" OwnPage="0" ItemID="598343483" PTYPE="4" WIDTH="1012.49007874017" HEIGHT="291.356220472429" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="0" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L1012.49 0 L1012.49 291.356 L0 291.356 L0 0 Z" copath="M0 0 L1012.49 0 L1012.49 291.356 L0 291.356 L0 0 Z" gXpos="1136.8148031496" gYpos="2014.4579527559" gWidth="1031.56188416772" gHeight="1325.75244094488" LAYER="1" NEXTITEM="-1" BACKITEM="-1">
             <StoryText>
                 <DefaultStyle/>
                 <ITEXT FONT="Arial Regular" FONTSIZE="32" CH="                                       "/>
                 <para PARENT="Body"/>
-                <ITEXT CH="• Phase response curve (PRC): phase advance for a perturbation at a given phase of the spike cycle"/>
+                <para PARENT="Body"/>
+                <ITEXT CH="• Less efficient spikes (plus de deplacement d'ion): consistent with extracellular K+ build-up"/>
+                <para PARENT="Body"/>
+                <para PARENT="Body"/>
+                <ITEXT CH="• Is the switch of onset bifurcation relevant for the pathology?"/>
+                <para PARENT="Body"/>
+                <ITEXT CH="In particular: PRC, network dynamics"/>
+                <para PARENT="Body"/>
+                <ITEXT CH="• Check figure paper Hu et al."/>
+                <para PARENT="Body"/>
+                <para PARENT="Body"/>
+                <ITEXT CH="p"/>
                 <para PARENT="Body"/>
             </StoryText>
         </PAGEOBJECT>
@@ -768,15 +651,8 @@
                 <para PARENT="Body"/>
             </StoryText>
         </PAGEOBJECT>
-        <PAGEOBJECT XPOS="717.843796864842" YPOS="2702.98999638807" OwnPage="0" ItemID="599414587" PTYPE="2" WIDTH="504" HEIGHT="468" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="0.72" LOCALSCY="0.72" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" Pagenumber="0" PFILE="images/trace.png" PRFILE="sRGB display profile (ICC v2.2)" IRENDER="0" EMBEDDED="0" path="M0 0 L504 0 L504 468 L0 468 L0 0 Z" copath="M0 0 L504 0 L504 468 L0 468 L0 0 Z" gXpos="717.843796864842" gYpos="2702.98999638807" gWidth="0" gHeight="0" LAYER="1" NEXTITEM="-1" BACKITEM="-1"/>
-        <PAGEOBJECT XPOS="1360.08" YPOS="1610.66834645669" OwnPage="0" ItemID="42037051" PTYPE="4" WIDTH="620.039055118111" HEIGHT="45.513070866142" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="0" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L620.039 0 L620.039 45.5131 L0 45.5131 L0 0 Z" copath="M0 0 L620.039 0 L620.039 45.5131 L0 45.5131 L0 0 Z" gXpos="1149.24188976377" gYpos="1136.30740157479" gWidth="1031.56188416772" gHeight="1325.75244094488" LAYER="1" NEXTITEM="-1" BACKITEM="-1">
-            <StoryText>
-                <DefaultStyle/>
-                <ITEXT FONTSIZE="32" FEATURES="inherit outline shadowed" CH="Transition"/>
-                <trail/>
-            </StoryText>
-        </PAGEOBJECT>
-        <PAGEOBJECT XPOS="1405.59307086614" YPOS="694.057322834647" OwnPage="0" ItemID="42033979" PTYPE="2" WIDTH="840.052913385828" HEIGHT="460.028976377953" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="0.982967898243489" LOCALSCY="0.982967898243489" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="0" RATIO="1" Pagenumber="0" PFILE="images/Bildschirmfoto vom 2024-09-12 14-15-47.png" PRFILE="sRGB display profile (ICC v2.2)" IRENDER="0" EMBEDDED="0" path="M0 0 L840.053 0 L840.053 460.029 L0 460.029 L0 0 Z" copath="M0 0 L840.053 0 L840.053 460.029 L0 460.029 L0 0 Z" gXpos="1405.59307086614" gYpos="694.057322834647" gWidth="0" gHeight="0" LAYER="1" NEXTITEM="-1" BACKITEM="-1"/>
+        <PAGEOBJECT XPOS="717.843796864842" YPOS="2702.98999638807" OwnPage="0" ItemID="599414587" PTYPE="2" WIDTH="504" HEIGHT="468" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" Pagenumber="0" PFILE="images/trace.eps" PRFILE="sRGB display profile (ICC v2.2)" IRENDER="0" EMBEDDED="0" path="M0 0 L504 0 L504 468 L0 468 L0 0 Z" copath="M0 0 L504 0 L504 468 L0 468 L0 0 Z" gXpos="717.843796864842" gYpos="2702.98999638807" gWidth="0" gHeight="0" LAYER="1" NEXTITEM="-1" BACKITEM="-1"/>
+        <PAGEOBJECT XPOS="1462.73952755905" YPOS="586.340787401575" OwnPage="0" ItemID="42033979" PTYPE="2" WIDTH="864" HEIGHT="432" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" Pagenumber="0" PFILE="images/bifurcation_wang.eps" PRFILE="sRGB display profile (ICC v2.2)" IRENDER="0" EMBEDDED="0" path="M0 0 L864 0 L864 432 L0 432 L0 0 Z" copath="M0 0 L864 0 L864 432 L0 432 L0 0 Z" gXpos="1462.73952755905" gYpos="586.340787401575" gWidth="0" gHeight="0" LAYER="1" NEXTITEM="-1" BACKITEM="-1"/>
         <PAGEOBJECT XPOS="220.028031496063" YPOS="1473.3325984252" OwnPage="0" ItemID="42876219" PTYPE="4" WIDTH="1000.0431496063" HEIGHT="124.092283464563" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="0" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L1000.04 0 L1000.04 124.092 L0 124.092 L0 0 Z" copath="M0 0 L1000.04 0 L1000.04 124.092 L0 124.092 L0 0 Z" gXpos="9.18992125984104" gYpos="998.971653543313" gWidth="1031.56188416772" gHeight="1325.75244094488" LAYER="1" NEXTITEM="-1" BACKITEM="-1">
             <StoryText>
                 <DefaultStyle/>
@@ -878,7 +754,7 @@
                 <para PARENT="Subheading"/>
             </StoryText>
         </PAGEOBJECT>
-        <PAGEOBJECT XPOS="220.028031496063" YPOS="2775.00188976378" OwnPage="0" ItemID="605646651" PTYPE="4" WIDTH="457.035590551182" HEIGHT="399.211653543303" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="0" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L457.036 0 L457.036 399.212 L0 399.212 L0 0 Z" copath="M0 0 L457.036 0 L457.036 399.212 L0 399.212 L0 0 Z" gXpos="745.173109875015" gYpos="3976.5926894459" gWidth="1031.56188416772" gHeight="1325.75244094488" LAYER="1" NEXTITEM="-1" BACKITEM="-1">
+        <PAGEOBJECT XPOS="220.028031496063" YPOS="2783.50582677166" OwnPage="0" ItemID="605646651" PTYPE="4" WIDTH="457.035590551182" HEIGHT="399.211653543303" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="0" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L457.036 0 L457.036 399.212 L0 399.212 L0 0 Z" copath="M0 0 L457.036 0 L457.036 399.212 L0 399.212 L0 0 Z" gXpos="745.173109875015" gYpos="3985.09662645378" gWidth="1031.56188416772" gHeight="1325.75244094488" LAYER="1" NEXTITEM="-1" BACKITEM="-1">
             <StoryText>
                 <DefaultStyle/>
                 <ITEXT CH="Incomplete inactivation"/>
@@ -887,9 +763,9 @@
                 <para PARENT="Body" ALIGN="1"/>
                 <ITEXT FONT="Arial Bold" CH="Greater current overlap"/>
                 <para PARENT="Body" ALIGN="1"/>
-                <ITEXT CH="↓"/>
+                <ITEXT CH="i.e. ion concentration changes "/>
                 <para PARENT="Body" ALIGN="1"/>
-                <ITEXT CH="Ion concentration changes not contributing to voltage signal"/>
+                <ITEXT CH="not contributing to voltage signal"/>
                 <para PARENT="Body" ALIGN="1"/>
                 <ITEXT CH="↓"/>
                 <para PARENT="Body" ALIGN="1"/>
@@ -907,5 +783,117 @@
                 <para PARENT="Body"/>
             </StoryText>
         </PAGEOBJECT>
+        <PAGEOBJECT XPOS="1577.25921259843" YPOS="1075.01102362204" OwnPage="0" ItemID="43483963" PTYPE="4" WIDTH="371.67874015748" HEIGHT="99.5527559055154" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="0" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L371.679 0 L371.679 99.5528 L0 99.5528 L0 0 Z" copath="M0 0 L371.679 0 L371.679 99.5528 L0 99.5528 L0 0 Z" gXpos="231.003359677161" gYpos="603.484724448834" gWidth="0" gHeight="0" LAYER="1" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle/>
+                <ITEXT CH="Fold of limit cycle / subcritical "/>
+                <ITEXT FCOLOR="soft red" FSHADE="100" CH="Hopf bifurcation"/>
+                <para PARENT="Body" ALIGN="0"/>
+                <ITEXT CH="&quot;Excitability class 2&quot;"/>
+                <para PARENT="Body" ALIGN="0"/>
+                <para PARENT="Body"/>
+                <para PARENT="Body"/>
+                <para PARENT="Body"/>
+                <para PARENT="Body"/>
+                <para PARENT="Body"/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="1979.16661417323" YPOS="1108.57322834646" OwnPage="0" ItemID="45188923" PTYPE="4" WIDTH="354.512125984252" HEIGHT="60.3212598425191" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="0" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L354.512 0 L354.512 60.3213 L0 60.3213 L0 0 Z" copath="M0 0 L354.512 0 L354.512 60.3213 L0 60.3213 L0 0 Z" gXpos="632.910761251964" gYpos="637.046929173245" gWidth="0" gHeight="0" LAYER="1" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle/>
+                <ITEXT FCOLOR="soft red" FSHADE="100" CH="Big homoclinic bifurcation"/>
+                <para PARENT="Body"/>
+                <para PARENT="Body"/>
+                <para PARENT="Body"/>
+                <para PARENT="Body"/>
+                <para PARENT="Body"/>
+                <para PARENT="Body"/>
+                <para PARENT="Body"/>
+                <para PARENT="Body"/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="1575.69165354331" YPOS="1211.09385826771" OwnPage="0" ItemID="243750714" PTYPE="4" WIDTH="332.1325984252" HEIGHT="52.1376377952802" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="0" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L332.133 0 L332.133 52.1376 L0 52.1376 L0 0 Z" copath="M0 0 L332.133 0 L332.133 52.1376 L0 52.1376 L0 0 Z" gXpos="229.435800622044" gYpos="739.567559094506" gWidth="0" gHeight="0" LAYER="1" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle/>
+                <ITEXT CH="Discontinuous "/>
+                <para PARENT="Body"/>
+                <para PARENT="Body"/>
+                <para PARENT="Body"/>
+                <para PARENT="Body"/>
+                <para PARENT="Body"/>
+                <para PARENT="Body"/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="1986.73511811024" YPOS="1211.1137007874" OwnPage="0" ItemID="610592571" PTYPE="4" WIDTH="332.1325984252" HEIGHT="52.1376377952802" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="0" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L332.133 0 L332.133 52.1376 L0 52.1376 L0 0 Z" copath="M0 0 L332.133 0 L332.133 52.1376 L0 52.1376 L0 0 Z" gXpos="640.479265188973" gYpos="739.587401614191" gWidth="0" gHeight="0" LAYER="1" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle/>
+                <ITEXT CH="Continuous "/>
+                <para PARENT="Body"/>
+                <para PARENT="Body"/>
+                <para PARENT="Body"/>
+                <para PARENT="Body"/>
+                <para PARENT="Body"/>
+                <para PARENT="Body"/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="1354.41070866142" YPOS="1098.79653543307" OwnPage="0" ItemID="606540091" PTYPE="4" WIDTH="180.011338582677" HEIGHT="61.2765354330747" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="0" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L180.011 0 L180.011 61.2765 L0 61.2765 L0 0 Z" copath="M0 0 L180.011 0 L180.011 61.2765 L0 61.2765 L0 0 Z" gXpos="8.15485574015436" gYpos="627.270236259864" gWidth="0" gHeight="0" LAYER="1" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle/>
+                <ITEXT FONT="Arial Bold" CH="Onset bifurcation"/>
+                <para PARENT="Body"/>
+                <para PARENT="Body"/>
+                <para PARENT="Body"/>
+                <para PARENT="Body"/>
+                <para PARENT="Body"/>
+                <para PARENT="Body"/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="1354.4305511811" YPOS="1206.53291338583" OwnPage="0" ItemID="243781946" PTYPE="4" WIDTH="180.011338582677" HEIGHT="32.1363779527605" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="0" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L180.011 0 L180.011 32.1364 L0 32.1364 L0 0 Z" copath="M0 0 L180.011 0 L180.011 32.1364 L0 32.1364 L0 0 Z" gXpos="8.17469825983936" gYpos="735.006614212622" gWidth="0" gHeight="0" LAYER="1" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle/>
+                <ITEXT FONT="Arial Bold" CH="f-I curve"/>
+                <para PARENT="Body"/>
+                <para PARENT="Body"/>
+                <para PARENT="Body"/>
+                <para PARENT="Body"/>
+                <para PARENT="Body"/>
+                <para PARENT="Body"/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="1360.08" YPOS="1200.07559055118" OwnPage="-1" ItemID="243609914" PTYPE="5" WIDTH="1020.0642519685" HEIGHT="1" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" SHADE="0" PLINEART="1" path="" gXpos="1360.08" gYpos="1200.07559055118" gWidth="0" gHeight="0" LAYER="1"/>
+        <PAGEOBJECT XPOS="1360.08" YPOS="2860.18015748032" OwnPage="-1" ItemID="243723066" PTYPE="5" WIDTH="1020.0642519685" HEIGHT="1" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" SHADE="0" PLINEART="1" path="" gXpos="1360.08" gYpos="2860.18015748032" gWidth="0" gHeight="0" LAYER="1"/>
+        <PAGEOBJECT XPOS="1360.0800783173" YPOS="2860.68015747418" OwnPage="0" ItemID="587906875" PTYPE="5" WIDTH="1013.44253211714" HEIGHT="1" FRTYPE="0" CLIPEDIT="0" ROT="0.00897450108121241" PWIDTH="1" PCOLOR="Black" PCOLOR2="Black" PLINEART="1" path="" gXpos="627.072519262179" gYpos="2860.69338582064" gWidth="0" gHeight="0" LAYER="1"/>
+        <PAGEOBJECT XPOS="1348.74149564013" YPOS="1180.57433070253" OwnPage="0" ItemID="46785339" PTYPE="5" WIDTH="1013.44253211714" HEIGHT="1" FRTYPE="0" CLIPEDIT="0" ROT="0.00897450108121241" PWIDTH="1" PCOLOR="Black" PCOLOR2="Black" PLINEART="1" path="" gXpos="615.733936585011" gYpos="1180.58755904899" gWidth="0" gHeight="0" LAYER="1"/>
+        <PAGEOBJECT XPOS="1348.74149564013" YPOS="1266.56614172615" OwnPage="0" ItemID="607716667" PTYPE="5" WIDTH="1013.44253211714" HEIGHT="1" FRTYPE="0" CLIPEDIT="0" ROT="0.00897450108121241" PWIDTH="1" PCOLOR="Black" PCOLOR2="Black" PLINEART="1" path="" gXpos="615.733936585008" gYpos="1266.57937007261" gWidth="0" gHeight="0" LAYER="1"/>
+        <PAGEOBJECT XPOS="1559.59259842827" YPOS="1071.92514140087" OwnPage="0" ItemID="596948283" PTYPE="5" WIDTH="279.657037859002" HEIGHT="1" FRTYPE="0" CLIPEDIT="0" ROT="89.8975605796929" PWIDTH="1" PCOLOR="Black" PCOLOR2="Black" PLINEART="1" path="" gXpos="826.585039373145" gYpos="1071.93836974733" gWidth="0" gHeight="0" LAYER="1"/>
+        <PAGEOBJECT XPOS="1357.28503937007" YPOS="1294.42677165354" OwnPage="0" ItemID="609636667" PTYPE="4" WIDTH="180.011338582677" HEIGHT="32.1363779527605" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="0" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L180.011 0 L180.011 32.1364 L0 32.1364 L0 0 Z" copath="M0 0 L180.011 0 L180.011 32.1364 L0 32.1364 L0 0 Z" gXpos="11.0291864488157" gYpos="822.900472480339" gWidth="0" gHeight="0" LAYER="1" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle/>
+                <ITEXT FONT="Arial Bold" CH="Rheobase"/>
+                <para PARENT="Body"/>
+                <para PARENT="Body"/>
+                <para PARENT="Body"/>
+                <para PARENT="Body"/>
+                <para PARENT="Body"/>
+                <para PARENT="Body"/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="1986.75496062993" YPOS="1293.33826771653" OwnPage="0" ItemID="47095611" PTYPE="4" WIDTH="332.1325984252" HEIGHT="52.1376377952802" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="0" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L332.133 0 L332.133 52.1376 L0 52.1376 L0 0 Z" copath="M0 0 L332.133 0 L332.133 52.1376 L0 52.1376 L0 0 Z" gXpos="640.499107708658" gYpos="821.811968543326" gWidth="0" gHeight="0" LAYER="1" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle/>
+                <ITEXT CH="Shifted to smaller inputs"/>
+                <para PARENT="Body"/>
+                <para PARENT="Body"/>
+                <para PARENT="Body"/>
+                <para PARENT="Body"/>
+                <para PARENT="Body"/>
+                <para PARENT="Body"/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="1959.29748031804" YPOS="1071.94498392056" OwnPage="0" ItemID="600899899" PTYPE="5" WIDTH="279.657037859002" HEIGHT="1" FRTYPE="0" CLIPEDIT="0" ROT="89.8975605796929" PWIDTH="1" PCOLOR="Black" PCOLOR2="Black" PLINEART="1" path="" gXpos="1226.28992126291" gYpos="1071.95821226702" gWidth="0" gHeight="0" LAYER="1"/>
+        <PAGEOBJECT XPOS="1780.10645669291" YPOS="1520.0957480315" OwnPage="-1" ItemID="572776251" PTYPE="5" WIDTH="100" HEIGHT="1" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" SHADE="7.32809269020663e+223" PLINEART="1" path="" gXpos="1780.10645669291" gYpos="1520.0957480315" gWidth="0" gHeight="0" LAYER="1"/>
+        <PAGEOBJECT XPOS="1540.09133858268" YPOS="1520.0957480315" OwnPage="0" ItemID="33910587" PTYPE="5" WIDTH="100" HEIGHT="1" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" SHADE="0" PLINEART="1" path="" gXpos="1540.09133858268" gYpos="1520.0957480315" gWidth="0" gHeight="0" LAYER="1"/>
+        <PAGEOBJECT XPOS="1740.10393700788" YPOS="1380.08692913386" OwnPage="0" ItemID="610813755" PTYPE="5" WIDTH="100" HEIGHT="1" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" SHADE="0" PLINEART="1" path="" endArrowIndex="2" gXpos="1740.10393700788" gYpos="1380.08692913386" gWidth="0" gHeight="0" LAYER="1"/>
+        <PAGEOBJECT XPOS="2000.62143606005" YPOS="604.061606178597" OwnPage="0" ItemID="43376955" PTYPE="5" WIDTH="160.510481996607" HEIGHT="1" FRTYPE="0" CLIPEDIT="0" ROT="180.128560214128" PWIDTH="1" PCOLOR="soft red" PCOLOR2="soft red" PLINEART="1" path="" startArrowIndex="25" gXpos="1106.60379906699" gYpos="324.058090681889" gWidth="0" gHeight="0" LAYER="1"/>
     </DOCUMENT>
 </SCRIBUSUTF8NEW>
