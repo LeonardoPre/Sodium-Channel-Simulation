@@ -399,15 +399,17 @@
                 <ITEXT FEATURES="inherit subscript" CH="V"/>
                 <ITEXT CH="1.1 channels. The Journal of Clinical Investigation, 131:21, 2021."/>
                 <para PARENT="References"/>
-                <ITEXT CH="6. Wang, X. and Buzsáki, G. Gamma oscillation by synaptic inhibition in a hippocampal interneuronal network model. The Journal of neuroscience : the official journal of the Society for Neuroscience, 16(20):6402–6413, 1996."/>
-                <para PARENT="References"/>
-                <ITEXT CH="7. Hu, H., Roth, F., Vandael, D. and Jonas, P. Complementary tuning of Na"/>
+                <ITEXT CH="6. Hu, H., Roth, F., Vandael, D. and Jonas, P. Complementary tuning of Na"/>
                 <ITEXT FEATURES="inherit superscript" CH="+"/>
                 <ITEXT CH=" and K"/>
                 <ITEXT FEATURES="inherit superscript" CH="+"/>
                 <ITEXT CH=" channel gating underlies fast and energy-efficient action potentials in gabaergic interneuron axons. Neuron, 98(1):156–165.e6, 2018."/>
                 <para PARENT="References"/>
+                <ITEXT CH="7. Wang, X. and Buzsáki, G. Gamma oscillation by synaptic inhibition in a hippocampal interneuronal network model. The Journal of neuroscience : the official journal of the Society for Neuroscience, 16(20):6402–6413, 1996."/>
+                <para PARENT="References"/>
                 <ITEXT CH="8. TODO (Lemaire 2021)"/>
+                <para PARENT="References"/>
+                <ITEXT CH="9. TODO (paper Martin)"/>
                 <para PARENT="References"/>
                 <ITEXT CH=" "/>
                 <para PARENT="References"/>
@@ -528,7 +530,7 @@
                 <para/>
             </StoryText>
         </PAGEOBJECT>
-        <PAGEOBJECT XPOS="1380.08125984252" YPOS="1948.78488188977" OwnPage="0" ItemID="1628092218" PTYPE="2" WIDTH="560.035275590552" HEIGHT="440.027716535433" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1.1765446966188" LOCALSCY="1.1765446966188" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="0" RATIO="1" Pagenumber="0" PFILE="images/codim_2.eps" PRFILE="sRGB display profile (ICC v2.2)" IRENDER="0" EMBEDDED="0" path="M0 0 L560.035 0 L560.035 440.028 L0 440.028 L0 0 Z" copath="M0 0 L560.035 0 L560.035 440.028 L0 440.028 L0 0 Z" gXpos="1380.08125984252" gYpos="1948.78488188977" gWidth="0" gHeight="0" LAYER="1" NEXTITEM="-1" BACKITEM="-1"/>
+        <PAGEOBJECT XPOS="1357.40409448819" YPOS="1948.78488188977" OwnPage="0" ItemID="1628092218" PTYPE="2" WIDTH="560.035275590552" HEIGHT="440.027716535433" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" Pagenumber="0" PFILE="images/codim_2.eps" PRFILE="sRGB display profile (ICC v2.2)" IRENDER="0" EMBEDDED="0" path="M0 0 L560.035 0 L560.035 440.028 L0 440.028 L0 0 Z" copath="M0 0 L560.035 0 L560.035 440.028 L0 440.028 L0 0 Z" gXpos="1357.40409448819" gYpos="1948.78488188977" gWidth="0" gHeight="0" LAYER="1" NEXTITEM="-1" BACKITEM="-1"/>
         <PAGEOBJECT XPOS="2285.82616942314" YPOS="220.123817311685" OwnPage="0" ItemID="606166331" PTYPE="2" WIDTH="154.00438175796" HEIGHT="83.2059464678427" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" ANNAME="Copy of BCCNlogo" LOCALSCX="0.238766483345674" LOCALSCY="0.238766483345674" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="0" RATIO="1" Pagenumber="0" PFILE="images/inr_logo_rouge.png" PRFILE="sRGB display profile (ICC v2.2)" IRENDER="0" EMBEDDED="0" path="M0 0 L154.004 0 L154.004 83.2059 L0 83.2059 L0 0 Z" copath="M0 0 L154.004 0 L154.004 83.2059 L0 83.2059 L0 0 Z" gXpos="2065.81798044679" gYpos="78.2327936896371" gWidth="0" gHeight="0" LAYER="1" NEXTITEM="-1" BACKITEM="-1"/>
         <PAGEOBJECT XPOS="168.825826771654" YPOS="80.0050393700788" OwnPage="0" ItemID="42123067" PTYPE="2" WIDTH="120.007559055118" HEIGHT="120.007559055118" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="0.833385826771653" LOCALSCY="0.833385826771653" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="0" RATIO="1" Pagenumber="0" PFILE="images/itb_logo.png" PRFILE="Embedded sRGB IEC61966-2.1" IRENDER="0" EPROF="Embedded sRGB IEC61966-2.1" path="M0 0 L120.008 0 L120.008 120.008 L0 120.008 L0 0 Z" copath="M0 0 L120.008 0 L120.008 120.008 L0 120.008 L0 0 Z" gXpos="168.825826771654" gYpos="80.0050393700788" gWidth="0" gHeight="0" LAYER="1" NEXTITEM="-1" BACKITEM="-1"/>
         <PAGEOBJECT XPOS="220.008188976378" YPOS="926.97448818898" OwnPage="0" ItemID="42831163" PTYPE="2" WIDTH="620.039055118111" HEIGHT="280.017637795276" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="0.0533688289824506" LOCALSCY="0.0533688289824506" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="0" RATIO="1" Pagenumber="0" PFILE="images/screenshot_dhifallah_fig_3.png" PRFILE="sRGB display profile (ICC v2.2)" IRENDER="0" EMBEDDED="0" path="M0 0 L620.039 0 L620.039 280.018 L0 280.018 L0 0 Z" copath="M0 0 L620.039 0 L620.039 280.018 L0 280.018 L0 0 Z" gXpos="220.008188976378" gYpos="926.97448818898" gWidth="0" gHeight="0" LAYER="1" NEXTITEM="-1" BACKITEM="-1"/>
@@ -582,7 +584,7 @@
                 <para PARENT="Body"/>
                 <ITEXT CH="• Is the switch of onset bifurcation relevant for the pathology?"/>
                 <para PARENT="Body"/>
-                <ITEXT CH="In particular: PRC, network dynamics"/>
+                <ITEXT CH="In particular: PRC, bistability network dynamics"/>
                 <para PARENT="Body"/>
                 <ITEXT CH="• Check figure paper Hu et al."/>
                 <para PARENT="Body"/>
@@ -894,6 +896,30 @@
         <PAGEOBJECT XPOS="1780.10645669291" YPOS="1520.0957480315" OwnPage="-1" ItemID="572776251" PTYPE="5" WIDTH="100" HEIGHT="1" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" SHADE="7.32809269020663e+223" PLINEART="1" path="" gXpos="1780.10645669291" gYpos="1520.0957480315" gWidth="0" gHeight="0" LAYER="1"/>
         <PAGEOBJECT XPOS="1540.09133858268" YPOS="1520.0957480315" OwnPage="0" ItemID="33910587" PTYPE="5" WIDTH="100" HEIGHT="1" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" SHADE="0" PLINEART="1" path="" gXpos="1540.09133858268" gYpos="1520.0957480315" gWidth="0" gHeight="0" LAYER="1"/>
         <PAGEOBJECT XPOS="1740.10393700788" YPOS="1380.08692913386" OwnPage="0" ItemID="610813755" PTYPE="5" WIDTH="100" HEIGHT="1" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" SHADE="0" PLINEART="1" path="" endArrowIndex="2" gXpos="1740.10393700788" gYpos="1380.08692913386" gWidth="0" gHeight="0" LAYER="1"/>
-        <PAGEOBJECT XPOS="2000.62143606005" YPOS="604.061606178597" OwnPage="0" ItemID="43376955" PTYPE="5" WIDTH="160.510481996607" HEIGHT="1" FRTYPE="0" CLIPEDIT="0" ROT="180.128560214128" PWIDTH="1" PCOLOR="soft red" PCOLOR2="soft red" PLINEART="1" path="" startArrowIndex="25" gXpos="1106.60379906699" gYpos="324.058090681889" gWidth="0" gHeight="0" LAYER="1"/>
+        <PAGEOBJECT XPOS="2000.62143606005" YPOS="604.061606178597" OwnPage="0" ItemID="43376955" PTYPE="5" WIDTH="160.510481996607" HEIGHT="1" FRTYPE="0" CLIPEDIT="0" ROT="180.128560214128" PWIDTH="1.41732283464567" PCOLOR="soft red" PCOLOR2="soft red" PLINEART="1" path="" startArrowIndex="25" gXpos="1106.60379906699" gYpos="324.058090681889" gWidth="0" gHeight="0" LAYER="1"/>
+        <PAGEOBJECT XPOS="1352.05228346457" YPOS="1899.16440944882" OwnPage="0" ItemID="1629407546" PTYPE="4" WIDTH="660.04157480315" HEIGHT="92.1401574803194" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="0" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L660.042 0 L660.042 92.1402 L0 92.1402 L0 0 Z" copath="M0 0 L660.042 0 L660.042 92.1402 L0 92.1402 L0 0 Z" gXpos="5.79643054329628" gYpos="1427.63811027561" gWidth="0" gHeight="0" LAYER="1" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle/>
+                <ITEXT CH="• Bifurcation diagram in 2 parametric dimensions"/>
+                <para PARENT="Body"/>
+                <para PARENT="Body"/>
+                <para PARENT="Body"/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="1928.93669291339" YPOS="2020.12724409449" OwnPage="0" ItemID="46662971" PTYPE="4" WIDTH="420.026456692914" HEIGHT="180.011338582677" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="0" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L420.026 0 L420.026 180.011 L0 180.011 L0 0 Z" copath="M0 0 L420.026 0 L420.026 180.011 L0 180.011 L0 0 Z" gXpos="582.680839992115" gYpos="1548.60094492129" gWidth="0" gHeight="0" LAYER="1" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle/>
+                <ITEXT CH="Degenerate version of the bifurcation structure shown in De Maesschalck et al"/>
+                <ITEXT FEATURES="inherit superscript" CH="9"/>
+                <ITEXT CH="? "/>
+                <para PARENT="Body"/>
+                <para PARENT="Body"/>
+                <para PARENT="Body"/>
+                <para PARENT="Body"/>
+                <para PARENT="Body"/>
+                <para PARENT="Body"/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="1917.28062992126" YPOS="2140.29354330709" OwnPage="0" ItemID="572919611" PTYPE="2" WIDTH="460.028976377953" HEIGHT="219.855118110235" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="0.157221112911126" LOCALSCY="0.157221112911126" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="0" RATIO="1" Pagenumber="0" PFILE="images/screenshot_martin_paper.png" PRFILE="Embedded Display" IRENDER="0" EPROF="Embedded Display" path="M0 0 L460.029 0 L460.029 219.855 L0 219.855 L0 0 Z" copath="M0 0 L460.029 0 L460.029 219.855 L0 219.855 L0 0 Z" gXpos="1917.28062992126" gYpos="2140.29354330709" gWidth="0" gHeight="0" LAYER="1" NEXTITEM="-1" BACKITEM="-1"/>
     </DOCUMENT>
 </SCRIBUSUTF8NEW>
