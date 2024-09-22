@@ -37,21 +37,51 @@ def plot_bd(ax, run_names, var_idx, directory, index=0, **kwargs):
                 if ind < 0:
                     ax.plot(param[ind_prev:ind_abs], var[ind_prev:ind_abs], color=color,
                             linestyle='-', **kwargs)
+                    # ax.scatter(param[ind_prev:ind_abs],
+                    #            var[ind_prev:ind_abs], color="blue")
                 else:
                     ax.plot(param[ind_prev:ind_abs], var[ind_prev:ind_abs], color=color,
                             linestyle=':')
+                    # ax.scatter(param[ind_prev:ind_abs],
+                    #            var[ind_prev:ind_abs], color="red")
                 if ips == 2:  # limit cycles
                     var_low = bd[index, :]
                     if ind < 0:
                         ax.plot(param[ind_prev:ind_abs], var_low[ind_prev:ind_abs],
                                 color=color,
                                 linestyle='-', **kwargs)
+                        # ax.scatter(param[ind_prev:ind_abs], var_low[ind_prev:ind_abs],
+                        #            color="blue")
                     else:
                         ax.plot(param[ind_prev:ind_abs], var_low[ind_prev:ind_abs],
                                 color=color,
                                 linestyle=':', **kwargs)
+                        # ax.scatter(param[ind_prev:ind_abs], var_low[ind_prev:ind_abs],
+                        #            color="red")
 
                 ind_prev = ind_abs - 1
+
+
+def plot_bd_fix_issue_wrong_stability(ax, run_name, var_idx, directory, LC_fold_label, index=0, **kwargs):
+    var_col = var_idx + 2  # column index of the variable we want to plot
+    colors = {1: "k", 2: '#800080'}  # black and purple
+
+    run = load_run(directory, run_name)
+    point = run(LC_fold_label)
+    var_val = point.b['data'][var_col]
+
+    for br in run:
+        constants = br.c
+        ips = constants["IPS"]
+        color = colors[ips]
+        bd = br.toarray()  # bifurcation diagram as np array
+
+        param = bd[0, :]
+        var = bd[var_col, :]
+
+        ax.plot(param[var > var_val], var[var > var_val],
+                color=color,
+                linestyle='-', **kwargs)
 
 
 colors_bif = {
@@ -65,7 +95,7 @@ colors_bif = {
     "BT": '#d62728',
     "Bautin": '#7f7f7f',
     # "SNIC": '#e377c2',
-    "SNIC": '#2ca02c',
+    "SNIC": 'C6',
     "Homoclinic": "#8c564b",
     "HOM": "#8c564b",
     # "SNL": "#e377c2",
@@ -138,7 +168,7 @@ def plot_one_special_point(ax, directory, run_name, var_idx, label_auto, label, 
     return line
 
 
-def plot_freq(ax, mod, run_names, color="b", show_instable=False, **kwargs):
+def plot_freq(ax, mod, run_names, color="b", show_instable=False, linestyle_instable=":", **kwargs):
     for idx, run_name in enumerate(run_names):
         colors = {1: "k", 2: '#800080'}  # black and purple
         run = load_run(mod, run_name)  # load bifurcation diagram
@@ -167,6 +197,6 @@ def plot_freq(ax, mod, run_names, color="b", show_instable=False, **kwargs):
                 elif show_instable:
                     ax.plot(param[ind_prev:ind_abs], f[ind_prev:ind_abs],
                             color=color,
-                            linestyle=':', **kwargs)
+                            linestyle=linestyle_instable, **kwargs)
 
             ind_prev = ind_abs - 1
