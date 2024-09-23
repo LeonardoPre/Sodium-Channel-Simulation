@@ -41,7 +41,7 @@ def plot_bd(ax, run_names, var_idx, directory, index=0, **kwargs):
                     #            var[ind_prev:ind_abs], color="blue")
                 else:
                     ax.plot(param[ind_prev:ind_abs], var[ind_prev:ind_abs], color=color,
-                            linestyle=':')
+                            linestyle=':', **kwargs)
                     # ax.scatter(param[ind_prev:ind_abs],
                     #            var[ind_prev:ind_abs], color="red")
                 if ips == 2:  # limit cycles
@@ -136,7 +136,7 @@ def plot_snic_two_snl(ax, directory, run_name_sn, var_idx, par_1_min, par_1_max,
     return l
 
 
-def plot_special_points(ax, directory, run_names, var_idx, types):
+def plot_special_points(ax, directory, run_names, var_idx, types, **kwargs):
     var_col = var_idx + 2
     for idx_type, this_type in enumerate(types):
         for idx_run, run_name in enumerate(run_names):
@@ -149,7 +149,7 @@ def plot_special_points(ax, directory, run_names, var_idx, types):
                 if this_type == "LP":
                     this_type = "SN"
                 ax.plot(par_val, var_val, '.', label=this_type,
-                        color=colors_bif[this_type])
+                        color=colors_bif[this_type], **kwargs)
 
 
 def plot_one_special_point(ax, directory, run_name, var_idx, label_auto, label, my_s=10, label_legend=None, print_val=False, zorder=100, **kwargs):
