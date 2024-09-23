@@ -1,0 +1,897 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SCRIBUSUTF8NEW Version="1.6.2">
+    <DOCUMENT ANZPAGES="1" PAGEWIDTH="2384" PAGEHEIGHT="3371" BORDERLEFT="0" BORDERRIGHT="0" BORDERTOP="0" BORDERBOTTOM="0" PRESET="-1" BleedTop="0" BleedLeft="0" BleedRight="0" BleedBottom="0" ORIENTATION="0" PAGESIZE="Custom" FIRSTNUM="1" BOOK="0" AUTOSPALTEN="0" ABSTSPALTEN="0" UNITS="1" DFONT="DejaVu Sans Book" DSIZE="12" DCOL="1" DGAP="0" TabFill="" TabWidth="36" TextDistLeft="0" TextDistRight="0" TextDistBottom="0" TextDistTop="0" FirstLineOffset="0" AUTHOR="Louisiane Lemaire" COMMENTS="A design grid for an A0 poster" KEYWORDS="Poster, Design Grid" PUBLISHER="" DOCDATE="23 October 2010" DOCTYPE="" DOCFORMAT="SLA.GZ" DOCIDENT="" DOCSOURCE="" DOCLANGINFO="None" DOCRELATION="" DOCCOVER="" DOCRIGHTS="http://creativecommons.org/licenses/by/3.0/legalcode" DOCCONTRIB="" TITLE="Poster Design Grid A0" SUBJECT="" VHOCH="33" VHOCHSC="66" VTIEF="33" VTIEFSC="66" VKAPIT="75" BASEGRID="14.4" BASEO="0" AUTOL="100" UnderlinePos="-1" UnderlineWidth="-1" StrikeThruPos="-1" StrikeThruWidth="-1" GROUPC="2" HCMS="1" DPSo="0" DPSFo="0" DPuse="1" DPgam="0" DPbla="1" DPPr="ISO Coated v2 300% (basICColor)" DPIn="sRGB display profile (ICC v2.2)" DPInCMYK="ISO Coated v2 300% (basICColor)" DPIn2="sRGB display profile (ICC v2.2)" DPIn3="ISO Coated v2 300% (basICColor)" DISc="1" DIIm="0" ALAYER="1" LANGUAGE="en_US" AUTOMATIC="1" AUTOCHECK="0" GUIDELOCK="0" SnapToGuides="1" SnapToGrid="1" SnapToElement="0" MINGRID="20.0012598425197" MAJGRID="100.00062992126" SHOWGRID="0" SHOWGUIDES="0" showcolborders="0" SHOWFRAME="0" SHOWControl="0" SHOWLAYERM="0" SHOWMARGIN="0" SHOWBASE="0" SHOWPICT="1" SHOWLINK="0" rulerMode="0" showrulers="0" showBleed="0" rulerXoffset="0" rulerYoffset="0" GuideRad="10" GRAB="4" POLYC="4" POLYF="0.707106781186548" POLYR="0" POLYIR="0" POLYCUR="0" POLYOCUR="0" POLYS="0" arcStartAngle="30" arcSweepAngle="300" spiralStartAngle="0" spiralEndAngle="1080" spiralFactor="1.2" AutoSave="1" AutoSaveTime="120000" AutoSaveCount="1" AutoSaveKeep="0" AUtoSaveInDocDir="1" AutoSaveDir="" ScratchBottom="20.0012598425197" ScratchLeft="100.00062992126" ScratchRight="100.00062992126" ScratchTop="20.0012598425197" GapHorizontal="0" GapVertical="39.9996850393701" StartArrow="0" EndArrow="0" PEN="Black" BRUSH="None" PENLINE="None" PENTEXT="Black" StrokeText="Black" TextBackGround="None" TextLineColor="None" TextBackGroundShade="100" TextLineShade="100" TextPenShade="100" TextStrokeShade="100" STIL="1" STILLINE="1" WIDTH="1" WIDTHLINE="1" PENSHADE="100" LINESHADE="100" BRUSHSHADE="100" CPICT="None" PICTSHADE="100" CSPICT="None" PICTSSHADE="100" PICTSCX="1" PICTSCY="1" PSCALE="1" PASPECT="1" EmbeddedPath="0" HalfRes="1" dispX="0.0198425196850394" dispY="0.0198425196850394" constrain="15" MINORC="#00ff00" MAJORC="#00ff00" GuideC="#000080" BaseC="#c0c0c0" renderStack="0 1 2 3 4" GridType="0" PAGEC="#ffffff" MARGC="#0000ff" RANDF="0" currentProfile="PostScript" calligraphicPenFillColor="Black" calligraphicPenLineColor="Black" calligraphicPenFillColorShade="100" calligraphicPenLineColorShade="100" calligraphicPenLineWidth="1" calligraphicPenAngle="0" calligraphicPenWidth="10" calligraphicPenStyle="1">
+        <CheckProfile Name="PDF 1.3" ignoreErrors="0" autoCheck="1" checkGlyphs="1" checkOrphans="1" checkOverflow="1" checkPictures="1" checkPartFilledImageFrames="0" checkResolution="1" checkTransparency="1" minResolution="144" maxResolution="2400" checkAnnotations="0" checkRasterPDF="1" checkForGIF="1" ignoreOffLayers="0" checkNotCMYKOrSpot="0" checkDeviceColorsAndOutputIntent="0" checkFontNotEmbedded="0" checkFontIsOpenType="0" checkAppliedMasterDifferentSide="1" checkEmptyTextFrames="1"/>
+        <CheckProfile Name="PDF 1.4" ignoreErrors="0" autoCheck="1" checkGlyphs="1" checkOrphans="1" checkOverflow="1" checkPictures="1" checkPartFilledImageFrames="0" checkResolution="1" checkTransparency="0" minResolution="144" maxResolution="2400" checkAnnotations="0" checkRasterPDF="1" checkForGIF="1" ignoreOffLayers="0" checkNotCMYKOrSpot="0" checkDeviceColorsAndOutputIntent="0" checkFontNotEmbedded="0" checkFontIsOpenType="0" checkAppliedMasterDifferentSide="1" checkEmptyTextFrames="1"/>
+        <CheckProfile Name="PDF 1.5" ignoreErrors="0" autoCheck="1" checkGlyphs="1" checkOrphans="1" checkOverflow="1" checkPictures="1" checkPartFilledImageFrames="0" checkResolution="1" checkTransparency="0" minResolution="144" maxResolution="2400" checkAnnotations="0" checkRasterPDF="1" checkForGIF="1" ignoreOffLayers="0" checkNotCMYKOrSpot="0" checkDeviceColorsAndOutputIntent="0" checkFontNotEmbedded="0" checkFontIsOpenType="0" checkAppliedMasterDifferentSide="1" checkEmptyTextFrames="1"/>
+        <CheckProfile Name="PDF 1.6" ignoreErrors="0" autoCheck="1" checkGlyphs="1" checkOrphans="1" checkOverflow="1" checkPictures="1" checkPartFilledImageFrames="0" checkResolution="1" checkTransparency="0" minResolution="144" maxResolution="2400" checkAnnotations="0" checkRasterPDF="1" checkForGIF="1" ignoreOffLayers="0" checkNotCMYKOrSpot="0" checkDeviceColorsAndOutputIntent="0" checkFontNotEmbedded="1" checkFontIsOpenType="0" checkAppliedMasterDifferentSide="1" checkEmptyTextFrames="1"/>
+        <CheckProfile Name="PDF/X-1a" ignoreErrors="0" autoCheck="1" checkGlyphs="1" checkOrphans="1" checkOverflow="1" checkPictures="1" checkPartFilledImageFrames="0" checkResolution="1" checkTransparency="1" minResolution="144" maxResolution="2400" checkAnnotations="1" checkRasterPDF="1" checkForGIF="1" ignoreOffLayers="0" checkNotCMYKOrSpot="1" checkDeviceColorsAndOutputIntent="0" checkFontNotEmbedded="1" checkFontIsOpenType="1" checkAppliedMasterDifferentSide="1" checkEmptyTextFrames="1"/>
+        <CheckProfile Name="PDF/X-3" ignoreErrors="0" autoCheck="1" checkGlyphs="1" checkOrphans="1" checkOverflow="1" checkPictures="1" checkPartFilledImageFrames="0" checkResolution="1" checkTransparency="1" minResolution="144" maxResolution="2400" checkAnnotations="1" checkRasterPDF="1" checkForGIF="1" ignoreOffLayers="0" checkNotCMYKOrSpot="0" checkDeviceColorsAndOutputIntent="0" checkFontNotEmbedded="0" checkFontIsOpenType="0" checkAppliedMasterDifferentSide="1" checkEmptyTextFrames="1"/>
+        <CheckProfile Name="PDF/X-4" ignoreErrors="0" autoCheck="1" checkGlyphs="1" checkOrphans="1" checkOverflow="1" checkPictures="1" checkPartFilledImageFrames="0" checkResolution="1" checkTransparency="0" minResolution="144" maxResolution="2400" checkAnnotations="1" checkRasterPDF="1" checkForGIF="1" ignoreOffLayers="0" checkNotCMYKOrSpot="0" checkDeviceColorsAndOutputIntent="1" checkFontNotEmbedded="1" checkFontIsOpenType="0" checkAppliedMasterDifferentSide="1" checkEmptyTextFrames="1"/>
+        <CheckProfile Name="PostScript" ignoreErrors="0" autoCheck="1" checkGlyphs="1" checkOrphans="1" checkOverflow="1" checkPictures="1" checkPartFilledImageFrames="0" checkResolution="1" checkTransparency="1" minResolution="144" maxResolution="2400" checkAnnotations="0" checkRasterPDF="1" checkForGIF="1" ignoreOffLayers="0" checkNotCMYKOrSpot="0" checkDeviceColorsAndOutputIntent="0" checkFontNotEmbedded="0" checkFontIsOpenType="0" checkAppliedMasterDifferentSide="1" checkEmptyTextFrames="1"/>
+        <COLOR NAME="Black" SPACE="CMYK" C="0" M="0" Y="0" K="100"/>
+        <COLOR NAME="Blue" SPACE="RGB" R="0" G="0" B="255"/>
+        <COLOR NAME="Cool Black" SPACE="CMYK" C="60" M="0" Y="0" K="100"/>
+        <COLOR NAME="Cyan" SPACE="CMYK" C="100" M="0" Y="0" K="0"/>
+        <COLOR NAME="FromSVG#000000" SPACE="RGB" R="0" G="0" B="0"/>
+        <COLOR NAME="FromSVG#0000d6" SPACE="RGB" R="0" G="0" B="214"/>
+        <COLOR NAME="FromSVG#231f20" SPACE="RGB" R="35" G="31" B="32"/>
+        <COLOR NAME="FromSVG#31a354" SPACE="RGB" R="49" G="163" B="84"/>
+        <COLOR NAME="FromSVG#7b7979" SPACE="RGB" R="123" G="121" B="121"/>
+        <COLOR NAME="FromSVG#addd8e" SPACE="RGB" R="173" G="221" B="142"/>
+        <COLOR NAME="FromSVG#b2b2b2" SPACE="RGB" R="178" G="178" B="178"/>
+        <COLOR NAME="FromSVG#e9e9e9" SPACE="RGB" R="233" G="233" B="233"/>
+        <COLOR NAME="FromSVG#f7fcb9" SPACE="RGB" R="247" G="252" B="185"/>
+        <COLOR NAME="FromSVG#ffffff" SPACE="RGB" R="255" G="255" B="255"/>
+        <COLOR NAME="Green" SPACE="RGB" R="0" G="255" B="0"/>
+        <COLOR NAME="Grid Blue" SPACE="RGB" R="56" G="80" B="147"/>
+        <COLOR NAME="Grid Green" SPACE="RGB" R="122" G="173" B="59"/>
+        <COLOR NAME="Grid Grey" SPACE="RGB" R="174" G="175" B="177"/>
+        <COLOR NAME="Grid Red" SPACE="RGB" R="210" G="31" B="31"/>
+        <COLOR NAME="Magenta" SPACE="CMYK" C="0" M="100" Y="0" K="0"/>
+        <COLOR NAME="Red" SPACE="RGB" R="255" G="0" B="0"/>
+        <COLOR NAME="Registration" SPACE="CMYK" C="100" M="100" Y="100" K="100" Register="1"/>
+        <COLOR NAME="Rich Black" SPACE="CMYK" C="60" M="40" Y="40" K="100"/>
+        <COLOR NAME="Warm Black" SPACE="CMYK" C="0" M="60" Y="29.8039215686275" K="100"/>
+        <COLOR NAME="White" SPACE="CMYK" C="0" M="0" Y="0" K="0"/>
+        <COLOR NAME="Yellow" SPACE="CMYK" C="0" M="0" Y="100" K="0"/>
+        <COLOR NAME="d" SPACE="RGB" R="153" G="102" B="51"/>
+        <COLOR NAME="dark blue" SPACE="CMYK" C="50" M="50" Y="0" K="50"/>
+        <COLOR NAME="soft red" SPACE="CMYK" C="0" M="65" Y="54" K="23"/>
+        <HYPHEN/>
+        <CHARSTYLE CNAME="Default Character Style" DefaultStyle="1" FONT="DejaVu Sans Book" FONTSIZE="12" FEATURES="inherit" FCOLOR="Black" FSHADE="100" SCOLOR="Black" SSHADE="100" TXTSHX="5" TXTSHY="-5" TXTOUT="1" TXTULP="-0.1" TXTULW="-0.1" TXTSTP="-0.1" TXTSTW="-0.1" SCALEH="100" SCALEV="100" BASEO="0" KERN="0" LANGUAGE="en_US"/>
+        <STYLE NAME="Default Paragraph Style" DefaultStyle="1" ALIGN="0" LINESPMode="0" LINESP="15" INDENT="0" RMARGIN="0" FIRST="0" VOR="0" NACH="0" ParagraphEffectOffset="0" DROP="0" DROPLIN="2" LANGUAGE="en_US"/>
+        <STYLE NAME="Title" ALIGN="1" LINESPMode="1" FONT="DejaVu Sans Book" FONTSIZE="85" LANGUAGE="en_US"/>
+        <STYLE NAME="Authors" ALIGN="1" LINESPMode="1" DROP="0" FONTSIZE="36" LANGUAGE="en_US"/>
+        <STYLE NAME="Heading" ALIGN="1" LINESPMode="1" VOR="0" NACH="10" BCOLOR="None" FONT="DejaVu Sans Book" FONTSIZE="50" LANGUAGE=""/>
+        <STYLE NAME="Body" ALIGN="3" LINESPMode="1" FONTSIZE="30" SCALEV="99" LANGUAGE=""/>
+        <STYLE NAME="References" ALIGN="0" LINESPMode="1" FONTSIZE="15" LANGUAGE=""/>
+        <STYLE NAME="Subheading" LINESPMode="1" NACH="5" FONT="DejaVu Sans Book" FONTSIZE="32" LANGUAGE=""/>
+        <STYLE NAME="Affiliations" ALIGN="1" LINESPMode="1" FONTSIZE="30" LANGUAGE=""/>
+        <STYLE NAME="Caption" LINESPMode="1" FONTSIZE="20" LANGUAGE=""/>
+        <TableStyle NAME="Default Table Style" DefaultStyle="1" FillColor="None" FillShade="100">
+            <TableBorderLeft>
+                <TableBorderLine Width="1" PenStyle="1" Color="Black" Shade="100"/>
+            </TableBorderLeft>
+            <TableBorderRight>
+                <TableBorderLine Width="1" PenStyle="1" Color="Black" Shade="100"/>
+            </TableBorderRight>
+            <TableBorderTop>
+                <TableBorderLine Width="1" PenStyle="1" Color="Black" Shade="100"/>
+            </TableBorderTop>
+            <TableBorderBottom>
+                <TableBorderLine Width="1" PenStyle="1" Color="Black" Shade="100"/>
+            </TableBorderBottom>
+        </TableStyle>
+        <CellStyle NAME="Default Cell Style" DefaultStyle="1" FillColor="None" FillShade="100" LeftPadding="1" RightPadding="1" TopPadding="1" BottomPadding="1">
+            <TableBorderLeft>
+                <TableBorderLine Width="1" PenStyle="1" Color="Black" Shade="100"/>
+            </TableBorderLeft>
+            <TableBorderRight>
+                <TableBorderLine Width="1" PenStyle="1" Color="Black" Shade="100"/>
+            </TableBorderRight>
+            <TableBorderTop>
+                <TableBorderLine Width="1" PenStyle="1" Color="Black" Shade="100"/>
+            </TableBorderTop>
+            <TableBorderBottom>
+                <TableBorderLine Width="1" PenStyle="1" Color="Black" Shade="100"/>
+            </TableBorderBottom>
+        </CellStyle>
+        <LAYERS NUMMER="0" LEVEL="0" NAME="Background" SICHTBAR="1" DRUCKEN="0" EDIT="0" SELECT="0" FLOW="1" TRANS="1" BLEND="0" OUTL="0" LAYERC="#000000"/>
+        <LAYERS NUMMER="1" LEVEL="1" NAME="Content" SICHTBAR="1" DRUCKEN="1" EDIT="1" SELECT="0" FLOW="1" TRANS="1" BLEND="0" OUTL="0" LAYERC="#ff0000"/>
+        <Printer firstUse="1" toFile="0" useAltPrintCommand="0" outputSeparations="0" useSpotColors="1" useColor="1" mirrorH="0" mirrorV="0" useICC="1" doGCR="0" doClip="0" setDevParam="0" useDocBleeds="1" cropMarks="0" bleedMarks="0" registrationMarks="0" colorMarks="0" includePDFMarks="1" PSLevel="3" PrintEngine="3" markLength="20" markOffset="0" BleedTop="0" BleedLeft="0" BleedRight="0" BleedBottom="0" printer="" filename="" separationName="All" printerCommand=""/>
+        <PDF firstUse="0" Thumbnails="0" Articles="0" Bookmarks="0" Compress="1" CMethod="0" Quality="0" EmbedPDF="1" MirrorH="0" MirrorV="0" Clip="0" rangeSel="0" rangeTxt="" RotateDeg="0" PresentMode="0" RecalcPic="0" FontEmbedding="0" Grayscale="0" RGBMode="0" UseProfiles="0" UseProfiles2="0" Binding="0" PicRes="300" Resolution="300" Version="14" Intent="1" Intent2="0" SolidP="sRGB display profile (ICC v2.2)" ImageP="sRGB display profile (ICC v2.2)" PrintP="ISO Coated v2 300% (basICColor)" InfoString="" BTop="0" BLeft="0" BRight="0" BBottom="0" useDocBleeds="0" cropMarks="0" bleedMarks="0" registrationMarks="0" colorMarks="0" docInfoMarks="0" markLength="1.00062992125984" markOffset="0" ImagePr="0" PassOwner="" PassUser="" Permissions="-4" Encrypt="0" UseLayers="0" UseLpi="0" UseSpotColors="1" doMultiFile="0" displayBookmarks="0" displayFullscreen="0" displayLayers="0" displayThumbs="0" hideMenuBar="0" hideToolBar="0" fitWindow="0" openAfterExport="0" PageLayout="0" openAction="">
+            <Subset Name="Arial Bold"/>
+            <Subset Name="Arial Italic"/>
+            <Subset Name="Arial Regular"/>
+            <LPI Color="" Frequency="10" Angle="0" SpotFunction="0"/>
+        </PDF>
+        <DocItemAttributes/>
+        <TablesOfContents/>
+        <NotesStyles>
+            <notesStyle Name="Default" Start="1" Endnotes="0" Type="Type_1_2_3" Range="0" Prefix="" Suffix=")" AutoHeight="1" AutoWidth="1" AutoRemove="1" AutoWeld="1" SuperNote="1" SuperMaster="1" MarksStyle="" NotesStyle=""/>
+        </NotesStyles>
+        <PageSets>
+            <Set Name="Single Page" FirstPage="0" Rows="1" Columns="1"/>
+            <Set Name="Double Sided" FirstPage="1" Rows="1" Columns="2">
+                <PageNames Name="Left Page"/>
+                <PageNames Name="Right Page"/>
+            </Set>
+            <Set Name="3-Fold" FirstPage="0" Rows="1" Columns="3">
+                <PageNames Name="Left Page"/>
+                <PageNames Name="Middle"/>
+                <PageNames Name="Right Page"/>
+            </Set>
+            <Set Name="4-Fold" FirstPage="0" Rows="1" Columns="4">
+                <PageNames Name="Left Page"/>
+                <PageNames Name="Middle Left"/>
+                <PageNames Name="Middle Right"/>
+                <PageNames Name="Right Page"/>
+            </Set>
+        </PageSets>
+        <Sections>
+            <Section Number="0" Name="0" From="0" To="0" Type="Type_1_2_3" Start="1" Reversed="0" Active="1" FillChar="0" FieldWidth="0"/>
+        </Sections>
+        <MASTERPAGE PAGEXPOS="100.00062992126" PAGEYPOS="20.0012598425197" PAGEWIDTH="2384" PAGEHEIGHT="3371" BORDERLEFT="0" BORDERRIGHT="0" BORDERTOP="0" BORDERBOTTOM="0" NUM="0" NAM="Normal" MNAM="" Size="Custom" Orientation="0" LEFT="0" PRESET="7274612" VerticalGuides="" HorizontalGuides="" AGhorizontalAutoGap="0" AGverticalAutoGap="0" AGhorizontalAutoCount="0" AGverticalAutoCount="0" AGhorizontalAutoRefer="0" AGverticalAutoRefer="0" AGSelection="0 0 0 0" pageEffectDuration="1" pageViewDuration="1" effectType="0" Dm="0" M="0" Di="0"/>
+        <PAGE PAGEXPOS="100.00062992126" PAGEYPOS="20.0012598425197" PAGEWIDTH="2384" PAGEHEIGHT="3371" BORDERLEFT="0" BORDERRIGHT="0" BORDERTOP="0" BORDERBOTTOM="0" NUM="0" NAM="" MNAM="" Size="Custom" Orientation="0" LEFT="0" PRESET="7274612" VerticalGuides="" HorizontalGuides="" AGhorizontalAutoGap="0" AGverticalAutoGap="34.9993700787402" AGhorizontalAutoCount="0" AGverticalAutoCount="0" AGhorizontalAutoRefer="0" AGverticalAutoRefer="0" AGSelection="0 0 0 0" pageEffectDuration="1" pageViewDuration="1" effectType="0" Dm="0" M="0" Di="0"/>
+        <FRAMEOBJECT InID="1332519379" XPOS="0" YPOS="0" OwnPage="-1" ItemID="1480386762" PTYPE="4" WIDTH="1029.23433070866" HEIGHT="45.5130708661416" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="0" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L1029.23 0 L1029.23 45.5131 L0 45.5131 L0 0 Z" copath="M0 0 L1029.23 0 L1029.23 45.5131 L0 45.5131 L0 0 Z" isInline="1" gXpos="0" gYpos="0" gWidth="1029.23433070866" gHeight="45.5130708661416" LAYER="1" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle/>
+                <ITEXT FONT="DejaVu Sans Book" FONTSIZE="32" CH="Neuronal activity affects ion concentrations"/>
+                <ITEXT FONTSIZE="32" CH=" ... "/>
+                <trail PARENT="Body"/>
+            </StoryText>
+        </FRAMEOBJECT>
+        <PAGEOBJECT XPOS="100.00062992126" YPOS="20.6116118425197" OwnPage="0" ItemID="1480885322" PTYPE="12" WIDTH="2383.94" HEIGHT="3370.389648" FRTYPE="3" CLIPEDIT="1" ANNAME="Group1" groupWidth="2383.94" groupHeight="3370.389648" groupClips="1" path="M0 0 L0 3370.39 L2383.94 3370.39 L2383.94 0 L0 0 Z" copath="M0 0 L10 0 L10 10 L0 10 L0 0 Z" gXpos="-1.56319401867222e-13" gYpos="-1.4210854715202e-14" gWidth="0" gHeight="0" LAYER="0">
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="111.32055984252" OwnPage="0" ItemID="1480540394" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Grey" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="90.7089480000003" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="133.99725984252" OwnPage="0" ItemID="1482827322" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Grey" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="113.385648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="156.67425984252" OwnPage="0" ItemID="1465608362" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Grey" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="136.062648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="179.35325984252" OwnPage="0" ItemID="1480736554" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Grey" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="158.741648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="202.02825984252" OwnPage="0" ItemID="1482781834" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Grey" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="181.416648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="224.70625984252" OwnPage="0" ItemID="1480441514" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Grey" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="204.094648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="270.06125984252" OwnPage="0" ItemID="1480480986" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Grey" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="249.449648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="315.41425984252" OwnPage="0" ItemID="1480408474" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Grey" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="294.802648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="338.09125984252" OwnPage="0" ItemID="1483532954" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Grey" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="317.479648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="360.77025984252" OwnPage="0" ItemID="1480496074" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Grey" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="340.158648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="383.44625984252" OwnPage="0" ItemID="1481283914" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Grey" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="362.834648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="406.12325984252" OwnPage="0" ItemID="1483583594" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Grey" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="385.511648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="451.47925984252" OwnPage="0" ItemID="1480394330" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Grey" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="430.867648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="496.83225984252" OwnPage="0" ItemID="1480849242" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Grey" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="476.220648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="519.50925984252" OwnPage="0" ItemID="1481792554" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Grey" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="498.897648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="542.18725984252" OwnPage="0" ItemID="1481777194" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Grey" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="521.575648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="564.86325984252" OwnPage="0" ItemID="1481776394" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Grey" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="544.251648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="587.54025984252" OwnPage="0" ItemID="1481816554" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Grey" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="566.928648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="632.89625984252" OwnPage="0" ItemID="1482096938" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Grey" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="612.284648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="678.24925984252" OwnPage="0" ItemID="1482137386" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Grey" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="657.637648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="700.92625984252" OwnPage="0" ItemID="1482335498" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Grey" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="680.314648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="723.60525984252" OwnPage="0" ItemID="1482796858" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Grey" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="702.993648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="746.28025984252" OwnPage="0" ItemID="1482599706" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Grey" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="725.668648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="768.95825984252" OwnPage="0" ItemID="1482593642" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Grey" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="748.346648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="814.31325984252" OwnPage="0" ItemID="1482582090" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Grey" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="793.701648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="859.66625984252" OwnPage="0" ItemID="1481446586" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Grey" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="839.054648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="882.34425984252" OwnPage="0" ItemID="1481458298" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Grey" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="861.732648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="905.02225984252" OwnPage="0" ItemID="1481132906" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Grey" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="884.410648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="927.69825984252" OwnPage="0" ItemID="1480954442" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Grey" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="907.086648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="950.37525984252" OwnPage="0" ItemID="1481889498" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Grey" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="929.763648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="995.73025984252" OwnPage="0" ItemID="1480422010" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Grey" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="975.118648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="1041.08125984252" OwnPage="0" ItemID="1482811834" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Grey" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="1020.469648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="1063.76125984252" OwnPage="0" ItemID="1481158106" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Grey" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="1043.149648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="1086.44125984252" OwnPage="0" ItemID="1482665370" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Grey" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="1065.829648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="1109.11125984252" OwnPage="0" ItemID="1482661242" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Grey" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="1088.499648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="1131.79125984252" OwnPage="0" ItemID="1482010378" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Grey" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="1111.179648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="1177.15125984252" OwnPage="0" ItemID="1481377290" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Grey" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="1156.539648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="1222.50125984252" OwnPage="0" ItemID="1480799962" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Grey" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="1201.889648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="1245.18125984252" OwnPage="0" ItemID="1482391946" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Grey" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="1224.569648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="1267.85125984252" OwnPage="0" ItemID="1482421786" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Grey" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="1247.239648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="1290.53125984252" OwnPage="0" ItemID="1480903946" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Grey" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="1269.919648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="1313.21125984252" OwnPage="0" ItemID="1481529562" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Grey" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="1292.599648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="1358.56125984252" OwnPage="0" ItemID="1481514730" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Grey" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="1337.949648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="1403.92125984252" OwnPage="0" ItemID="1481992858" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Grey" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="1383.309648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="1426.59125984252" OwnPage="0" ItemID="1481976042" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Grey" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="1405.979648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="1449.27125984252" OwnPage="0" ItemID="1481646858" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Grey" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="1428.659648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="1471.95125984252" OwnPage="0" ItemID="1481112250" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Grey" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="1451.339648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="1494.63125984252" OwnPage="0" ItemID="1481695610" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Grey" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="1474.019648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="1539.98125984252" OwnPage="0" ItemID="1481332058" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Grey" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="1519.369648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="1585.33125984252" OwnPage="0" ItemID="1481409290" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Grey" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="1564.719648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="1608.01125984252" OwnPage="0" ItemID="1482284362" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Grey" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="1587.399648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="1630.69125984252" OwnPage="0" ItemID="1482266714" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Grey" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="1610.079648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="1653.37125984252" OwnPage="0" ItemID="1481352042" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Grey" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="1632.759648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="1676.04125984252" OwnPage="0" ItemID="1481271706" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Grey" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="1655.429648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="1721.40125984252" OwnPage="0" ItemID="1480746826" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Grey" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="1700.789648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="1766.75125984252" OwnPage="0" ItemID="1480825994" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Grey" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="1746.139648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="1789.43125984252" OwnPage="0" ItemID="1481094778" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Grey" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="1768.819648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="1812.11125984252" OwnPage="0" ItemID="1483703354" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Grey" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="1791.499648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="1834.78125984252" OwnPage="0" ItemID="1480744170" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Grey" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="1814.169648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="1857.46125984252" OwnPage="0" ItemID="1483732330" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Grey" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="1836.849648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="1902.82125984252" OwnPage="0" ItemID="1483781578" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Grey" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="1882.209648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="1948.17125984252" OwnPage="0" ItemID="1483672090" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Grey" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="1927.559648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="1970.85125984252" OwnPage="0" ItemID="1483782570" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Grey" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="1950.239648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="1993.52125984252" OwnPage="0" ItemID="1483700618" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Grey" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="1972.909648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="2016.20125984252" OwnPage="0" ItemID="1483780090" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Grey" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="1995.589648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="2038.88125984252" OwnPage="0" ItemID="1484503450" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Grey" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="2018.269648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="2084.23125984252" OwnPage="0" ItemID="1484514074" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Grey" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="2063.619648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="2129.59125984252" OwnPage="0" ItemID="1484510858" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Grey" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="2108.979648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="2152.26125984252" OwnPage="0" ItemID="1484473562" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Grey" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="2131.649648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="2174.94125984252" OwnPage="0" ItemID="1484457018" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Grey" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="2154.329648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="2197.62125984252" OwnPage="0" ItemID="1484475306" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Grey" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="2177.009648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="2220.30125984252" OwnPage="0" ItemID="1484582730" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Grey" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="2199.689648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="2265.65125984252" OwnPage="0" ItemID="1484575482" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Grey" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="2245.039648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="2311.00125984252" OwnPage="0" ItemID="1484521578" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Grey" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="2290.389648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="2333.68125984252" OwnPage="0" ItemID="1484634042" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Grey" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="2313.069648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="2356.36125984252" OwnPage="0" ItemID="1484552090" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Grey" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="2335.749648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="2379.04125984252" OwnPage="0" ItemID="1484629258" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Grey" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="2358.429648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="2401.71125984252" OwnPage="0" ItemID="1484694922" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Grey" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="2381.099648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="2447.07125984252" OwnPage="0" ItemID="1484603194" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Grey" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="2426.459648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="2492.42125984252" OwnPage="0" ItemID="1484767210" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Grey" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="2471.809648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="2515.10125984252" OwnPage="0" ItemID="1484612266" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Grey" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="2494.489648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="2537.78125984252" OwnPage="0" ItemID="1484607706" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Grey" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="2517.169648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="2560.45125984252" OwnPage="0" ItemID="1484771114" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Grey" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="2539.839648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="2583.13125984252" OwnPage="0" ItemID="1484733786" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Grey" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="2562.519648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="2628.48125984252" OwnPage="0" ItemID="1484742858" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Grey" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="2607.869648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="2673.84125984252" OwnPage="0" ItemID="1484822042" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Grey" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="2653.229648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="2696.52125984252" OwnPage="0" ItemID="1484740218" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Grey" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="2675.909648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="2719.19125984252" OwnPage="0" ItemID="1484817898" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Grey" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="2698.579648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="2741.87125984252" OwnPage="0" ItemID="1484799626" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Grey" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="2721.259648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="2764.55125984252" OwnPage="0" ItemID="1484811322" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Grey" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="2743.939648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="2809.90125984252" OwnPage="0" ItemID="1484805034" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Grey" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="2789.289648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="2855.26125984252" OwnPage="0" ItemID="1484898810" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Grey" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="2834.649648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="2877.93125984252" OwnPage="0" ItemID="1484882394" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Grey" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="2857.319648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="2900.61125984252" OwnPage="0" ItemID="1484912458" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Grey" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="2879.999648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="2923.29125984252" OwnPage="0" ItemID="1484875882" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Grey" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="2902.679648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="2945.96125984252" OwnPage="0" ItemID="1484873626" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Grey" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="2925.349648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="2991.32125984252" OwnPage="0" ItemID="1484950794" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Grey" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="2970.709648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="3036.67125984252" OwnPage="0" ItemID="1484927834" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Grey" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="3016.059648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="3059.35125984252" OwnPage="0" ItemID="1484976314" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Grey" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="3038.739648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="3082.03125984252" OwnPage="0" ItemID="1484924458" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Grey" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="3061.419648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="3104.71125984252" OwnPage="0" ItemID="1484938186" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Grey" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="3084.099648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="3127.38125984252" OwnPage="0" ItemID="1485015418" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Grey" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="3106.769648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="3172.74125984252" OwnPage="0" ItemID="1485044970" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Grey" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="3152.129648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="3195.41125984252" OwnPage="0" ItemID="1485005370" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Grey" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="3174.799648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="3218.09125984252" OwnPage="0" ItemID="1484988954" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Grey" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="3197.479648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="3240.77125984252" OwnPage="0" ItemID="1484984714" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Grey" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="3220.159648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="3263.44125984252" OwnPage="0" ItemID="1485081258" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Grey" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="3242.829648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="3286.12125984252" OwnPage="0" ItemID="1485109466" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Grey" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="3265.509648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="3308.80125984252" OwnPage="0" ItemID="1485057610" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Grey" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="3288.189648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="3331.48125984252" OwnPage="0" ItemID="1485069722" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Grey" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="3310.869648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="3354.15125984252" OwnPage="0" ItemID="1485053434" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Grey" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="3333.539648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="3376.83125984252" OwnPage="0" ItemID="1485063018" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Grey" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="3356.219648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="247.38325984252" OwnPage="0" ItemID="1485169674" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Blue" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="226.771648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="428.80025984252" OwnPage="0" ItemID="1485122490" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Blue" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="408.188648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="610.21725984252" OwnPage="0" ItemID="1485117738" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Blue" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="589.605648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="791.63525984252" OwnPage="0" ItemID="1485213562" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Blue" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="771.023648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="973.05225984252" OwnPage="0" ItemID="1485131610" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Blue" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="952.440648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="1154.47125984252" OwnPage="0" ItemID="1485222602" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Blue" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="1133.859648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="1335.89125984252" OwnPage="0" ItemID="1485232106" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Blue" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="1315.279648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="1517.30125984252" OwnPage="0" ItemID="1485178138" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Blue" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="1496.689648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="1698.72125984252" OwnPage="0" ItemID="1485195402" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Blue" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="1678.109648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="1880.14125984252" OwnPage="0" ItemID="1485307610" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Blue" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="1859.529648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="2061.55125984252" OwnPage="0" ItemID="1485291066" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Blue" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="2040.939648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="2242.97125984252" OwnPage="0" ItemID="1485253706" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Blue" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="2222.359648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="2424.39125984252" OwnPage="0" ItemID="1485249082" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Blue" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="2403.779648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="2605.81125984252" OwnPage="0" ItemID="1485261002" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Blue" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="2585.199648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="2787.22125984252" OwnPage="0" ItemID="1485356666" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Blue" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="2766.609648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="2968.64125984252" OwnPage="0" ItemID="1485366778" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Blue" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="2948.029648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="3150.06125984252" OwnPage="0" ItemID="1485313802" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Blue" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="3129.449648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="428.80025984252" OwnPage="0" ItemID="1485363050" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Blue" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="408.188648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="610.21725984252" OwnPage="0" ItemID="1485314714" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Blue" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="589.605648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="791.63525984252" OwnPage="0" ItemID="1485422522" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Blue" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="771.023648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="973.05225984252" OwnPage="0" ItemID="1485434154" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Blue" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="952.440648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="1154.47125984252" OwnPage="0" ItemID="1485427546" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Blue" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="1133.859648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="1335.89125984252" OwnPage="0" ItemID="1485391594" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Blue" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="1315.279648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="1517.30125984252" OwnPage="0" ItemID="1485375178" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Blue" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="1496.689648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="1698.72125984252" OwnPage="0" ItemID="1485403258" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Blue" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="1678.109648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="1880.14125984252" OwnPage="0" ItemID="1485498650" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Blue" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="1859.529648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="2061.55125984252" OwnPage="0" ItemID="1485495434" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Blue" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="2040.939648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="2242.97125984252" OwnPage="0" ItemID="1485439546" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Blue" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="2222.359648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="2424.39125984252" OwnPage="0" ItemID="1485549642" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Blue" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="2403.779648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="2605.81125984252" OwnPage="0" ItemID="1485468074" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Blue" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="2585.199648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="2787.22125984252" OwnPage="0" ItemID="1485547482" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Blue" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="2766.609648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="2968.64125984252" OwnPage="0" ItemID="1485560058" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Blue" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="2948.029648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="3150.06125984252" OwnPage="0" ItemID="1485508202" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Blue" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="3129.449648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="292.73725984252" OwnPage="0" ItemID="1485536666" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Blue" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="272.125648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="474.15425984252" OwnPage="0" ItemID="1485628202" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Blue" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="453.542648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="655.57225984252" OwnPage="0" ItemID="1485611786" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Blue" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="634.960648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="1018.40625984252" OwnPage="0" ItemID="1485608634" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Blue" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="997.794648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="1199.82125984252" OwnPage="0" ItemID="1485572698" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Blue" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="1179.209648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="1381.24125984252" OwnPage="0" ItemID="1485601226" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Blue" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="1360.629648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="1562.66125984252" OwnPage="0" ItemID="1485680506" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Blue" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="1542.049648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="1744.08125984252" OwnPage="0" ItemID="1485689482" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Blue" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="1723.469648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="1925.49125984252" OwnPage="0" ItemID="1485673194" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Blue" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="1904.879648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="2106.91125984252" OwnPage="0" ItemID="1485684762" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Blue" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="2086.299648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="2288.33125984252" OwnPage="0" ItemID="1485661498" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Blue" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="2267.719648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="2469.74125984252" OwnPage="0" ItemID="1485744298" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Blue" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="2449.129648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="2651.16125984252" OwnPage="0" ItemID="1485741786" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Blue" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="2630.549648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="2832.58125984252" OwnPage="0" ItemID="1485704298" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Blue" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="2811.969648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="3014.00125984252" OwnPage="0" ItemID="1485753418" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Blue" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="2993.389648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="474.15425984252" OwnPage="0" ItemID="1485714426" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Blue" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="453.542648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="655.57225984252" OwnPage="0" ItemID="1485722778" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Blue" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="634.960648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="1018.40625984252" OwnPage="0" ItemID="1485806090" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Blue" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="997.794648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="1199.82125984252" OwnPage="0" ItemID="1485818298" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Blue" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="1179.209648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="1381.24125984252" OwnPage="0" ItemID="1485799370" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Blue" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="1360.629648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="1562.66125984252" OwnPage="0" ItemID="1485782826" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Blue" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="1542.049648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="1744.08125984252" OwnPage="0" ItemID="1485794650" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Blue" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="1723.469648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="1925.49125984252" OwnPage="0" ItemID="1485866618" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Blue" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="1904.879648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="2106.91125984252" OwnPage="0" ItemID="1485895146" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Blue" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="2086.299648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="2288.33125984252" OwnPage="0" ItemID="1485847322" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Blue" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="2267.719648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="2469.74125984252" OwnPage="0" ItemID="1485942442" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Blue" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="2449.129648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="2651.16125984252" OwnPage="0" ItemID="1485860490" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Blue" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="2630.549648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="2832.58125984252" OwnPage="0" ItemID="1485855802" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Blue" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="2811.969648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="3014.00125984252" OwnPage="0" ItemID="1485959642" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Blue" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="2993.389648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="209.13462992126" YPOS="111.32055984252" OwnPage="0" ItemID="1485907786" PTYPE="6" WIDTH="2165.666" HEIGHT="3084.0907" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Red" PLINEART="1" path="M0 0 L2165.67 0 L2165.67 3084.09 L0 3084.09 L0 0 Z" copath="M0 0 L2165.67 0 L2165.67 3084.09 L0 3084.09 L0 0 Z" gXpos="109.134" gYpos="90.7089480000003" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="333.85862992126" YPOS="111.32055984252" OwnPage="0" ItemID="1485924538" PTYPE="7" WIDTH="0" HEIGHT="3084.0907" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Red" PLINEART="1" path="M0 0 L0 3084.09 " copath="M0 0 L0 3084.09 L0 0 Z" gXpos="233.858" gYpos="90.7089480000003" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="379.21262992126" YPOS="111.32055984252" OwnPage="0" ItemID="1486002570" PTYPE="7" WIDTH="0" HEIGHT="3084.0907" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Red" PLINEART="1" path="M0 0 L0 3084.09 " copath="M0 0 L0 3084.09 L0 0 Z" gXpos="279.212" gYpos="90.7089480000003" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="503.93862992126" YPOS="111.32055984252" OwnPage="0" ItemID="1485920746" PTYPE="7" WIDTH="0" HEIGHT="3084.0907" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Red" PLINEART="1" path="M0 0 L0 3084.09 " copath="M0 0 L0 3084.09 L0 0 Z" gXpos="403.938" gYpos="90.7089480000003" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="549.29262992126" YPOS="111.32055984252" OwnPage="0" ItemID="1485999898" PTYPE="7" WIDTH="0" HEIGHT="3084.0907" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Red" PLINEART="1" path="M0 0 L0 3084.09 " copath="M0 0 L0 3084.09 L0 0 Z" gXpos="449.292" gYpos="90.7089480000003" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="674.01662992126" YPOS="111.32055984252" OwnPage="0" ItemID="1485971514" PTYPE="7" WIDTH="0" HEIGHT="3084.0907" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Red" PLINEART="1" path="M0 0 L0 3084.09 " copath="M0 0 L0 3084.09 L0 0 Z" gXpos="574.016" gYpos="90.7089480000003" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="719.37062992126" YPOS="111.32055984252" OwnPage="0" ItemID="1485969322" PTYPE="7" WIDTH="0" HEIGHT="3084.0907" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Red" PLINEART="1" path="M0 0 L0 3084.09 " copath="M0 0 L0 3084.09 L0 0 Z" gXpos="619.37" gYpos="90.7089480000003" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="844.09562992126" YPOS="111.32055984252" OwnPage="0" ItemID="1485981146" PTYPE="7" WIDTH="0" HEIGHT="3084.0907" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Red" PLINEART="1" path="M0 0 L0 3084.09 " copath="M0 0 L0 3084.09 L0 0 Z" gXpos="744.095" gYpos="90.7089480000003" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="889.44962992126" YPOS="111.32055984252" OwnPage="0" ItemID="1486080874" PTYPE="7" WIDTH="0" HEIGHT="3084.0907" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Red" PLINEART="1" path="M0 0 L0 3084.09 " copath="M0 0 L0 3084.09 L0 0 Z" gXpos="789.449" gYpos="90.7089480000003" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="1014.17362992126" YPOS="111.32055984252" OwnPage="0" ItemID="1486064458" PTYPE="7" WIDTH="0" HEIGHT="3084.0907" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Red" PLINEART="1" path="M0 0 L0 3084.09 " copath="M0 0 L0 3084.09 L0 0 Z" gXpos="914.173" gYpos="90.7089480000003" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="1059.52762992126" YPOS="111.32055984252" OwnPage="0" ItemID="1486094074" PTYPE="7" WIDTH="0" HEIGHT="3084.0907" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Red" PLINEART="1" path="M0 0 L0 3084.09 " copath="M0 0 L0 3084.09 L0 0 Z" gXpos="959.527" gYpos="90.7089480000003" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="1184.25062992126" YPOS="111.32055984252" OwnPage="0" ItemID="1486033818" PTYPE="7" WIDTH="0" HEIGHT="3084.0907" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Red" PLINEART="1" path="M0 0 L0 3084.09 " copath="M0 0 L0 3084.09 L0 0 Z" gXpos="1084.25" gYpos="90.7089480000003" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="1229.61062992126" YPOS="111.32055984252" OwnPage="0" ItemID="1486045450" PTYPE="7" WIDTH="0" HEIGHT="3084.0907" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Red" PLINEART="1" path="M0 0 L0 3084.09 " copath="M0 0 L0 3084.09 L0 0 Z" gXpos="1129.61" gYpos="90.7089480000003" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="1354.33062992126" YPOS="111.32055984252" OwnPage="0" ItemID="1486140602" PTYPE="7" WIDTH="0" HEIGHT="3084.0907" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Red" PLINEART="1" path="M0 0 L0 3084.09 " copath="M0 0 L0 3084.09 L0 0 Z" gXpos="1254.33" gYpos="90.7089480000003" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="1399.69062992126" YPOS="111.32055984252" OwnPage="0" ItemID="1486109386" PTYPE="7" WIDTH="0" HEIGHT="3084.0907" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Red" PLINEART="1" path="M0 0 L0 3084.09 " copath="M0 0 L0 3084.09 L0 0 Z" gXpos="1299.69" gYpos="90.7089480000003" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="1524.41062992126" YPOS="111.32055984252" OwnPage="0" ItemID="1486158378" PTYPE="7" WIDTH="0" HEIGHT="3084.0907" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Red" PLINEART="1" path="M0 0 L0 3084.09 " copath="M0 0 L0 3084.09 L0 0 Z" gXpos="1424.41" gYpos="90.7089480000003" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="1569.76062992126" YPOS="111.32055984252" OwnPage="0" ItemID="1486104666" PTYPE="7" WIDTH="0" HEIGHT="3084.0907" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Red" PLINEART="1" path="M0 0 L0 3084.09 " copath="M0 0 L0 3084.09 L0 0 Z" gXpos="1469.76" gYpos="90.7089480000003" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="1694.49062992126" YPOS="111.32055984252" OwnPage="0" ItemID="1486114170" PTYPE="7" WIDTH="0" HEIGHT="3084.0907" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Red" PLINEART="1" path="M0 0 L0 3084.09 " copath="M0 0 L0 3084.09 L0 0 Z" gXpos="1594.49" gYpos="90.7089480000003" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="1739.84062992126" YPOS="111.32055984252" OwnPage="0" ItemID="1486205162" PTYPE="7" WIDTH="0" HEIGHT="3084.0907" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Red" PLINEART="1" path="M0 0 L0 3084.09 " copath="M0 0 L0 3084.09 L0 0 Z" gXpos="1639.84" gYpos="90.7089480000003" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="1864.57062992126" YPOS="111.32055984252" OwnPage="0" ItemID="1486218778" PTYPE="7" WIDTH="0" HEIGHT="3084.0907" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Red" PLINEART="1" path="M0 0 L0 3084.09 " copath="M0 0 L0 3084.09 L0 0 Z" gXpos="1764.57" gYpos="90.7089480000003" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="1909.92062992126" YPOS="111.32055984252" OwnPage="0" ItemID="1486165418" PTYPE="7" WIDTH="0" HEIGHT="3084.0907" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Red" PLINEART="1" path="M0 0 L0 3084.09 " copath="M0 0 L0 3084.09 L0 0 Z" gXpos="1809.92" gYpos="90.7089480000003" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="2034.65062992126" YPOS="111.32055984252" OwnPage="0" ItemID="1486214538" PTYPE="7" WIDTH="0" HEIGHT="3084.0907" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Red" PLINEART="1" path="M0 0 L0 3084.09 " copath="M0 0 L0 3084.09 L0 0 Z" gXpos="1934.65" gYpos="90.7089480000003" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="2080.00062992126" YPOS="111.32055984252" OwnPage="0" ItemID="1486166842" PTYPE="7" WIDTH="0" HEIGHT="3084.0907" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Red" PLINEART="1" path="M0 0 L0 3084.09 " copath="M0 0 L0 3084.09 L0 0 Z" gXpos="1980" gYpos="90.7089480000003" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="2204.72062992126" YPOS="111.32055984252" OwnPage="0" ItemID="1486273754" PTYPE="7" WIDTH="0" HEIGHT="3084.0907" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Red" PLINEART="1" path="M0 0 L0 3084.09 " copath="M0 0 L0 3084.09 L0 0 Z" gXpos="2104.72" gYpos="90.7089480000003" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="2250.08062992126" YPOS="111.32055984252" OwnPage="0" ItemID="1486283338" PTYPE="7" WIDTH="0" HEIGHT="3084.0907" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Red" PLINEART="1" path="M0 0 L0 3084.09 " copath="M0 0 L0 3084.09 L0 0 Z" gXpos="2150.08" gYpos="90.7089480000003" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="82.9739598425197" OwnPage="0" ItemID="1486279162" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Green" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="62.362348" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="162.36292992126" YPOS="20.6116118425197" OwnPage="0" ItemID="1486243594" PTYPE="7" WIDTH="0" HEIGHT="3370.389648" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Green" PLINEART="1" path="M0 0 L0 3370.39 " copath="M0 0 L0 3370.39 L0 0 Z" gXpos="62.3623" gYpos="0" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="2421.57062992126" YPOS="20.6116118425197" OwnPage="0" ItemID="1486227306" PTYPE="7" WIDTH="0" HEIGHT="3370.389648" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Green" PLINEART="1" path="M0 0 L0 3370.39 " copath="M0 0 L0 3370.39 L0 0 Z" gXpos="2321.57" gYpos="0" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="3328.64125984252" OwnPage="0" ItemID="1486244506" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.283465" PCOLOR2="Grid Green" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="3308.029648" gWidth="0" gHeight="0" LAYER="0"/>
+            <PAGEOBJECT XPOS="100.00062992126" YPOS="836.98925984252" OwnPage="0" ItemID="1486352314" PTYPE="7" WIDTH="2383.94" HEIGHT="0" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.566929" PCOLOR2="Grid Red" PLINEART="1" path="M0 0 L2383.94 0 " copath="M0 0 L2383.94 0 L0 0 Z" gXpos="0" gYpos="816.377648" gWidth="0" gHeight="0" LAYER="0"/>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="320.014488188977" YPOS="111.344881889764" OwnPage="0" ItemID="1480803754" PTYPE="4" WIDTH="1940.12220472441" HEIGHT="368.685354330709" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" ANNAME="Title" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="0" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L1940.12 0 L1940.12 368.685 L0 368.685 L0 0 Z" copath="M0 0 L1940.12 0 L1940.12 368.685 L0 368.685 L0 0 Z" gXpos="-234.967721456693" gYpos="-46.9727682086604" gWidth="0" gHeight="0" PSTYLE="Title" LAYER="1" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle PARENT="Title"/>
+                <ITEXT FONT="DejaVu Sans Book" FONTSIZE="77" FCOLOR="Grid Blue" FSHADE="100" CH="Migraine mutations of a Na"/>
+                <ITEXT FONT="DejaVu Sans Book" FONTSIZE="77" FEATURES="inherit superscript" FCOLOR="Grid Blue" FSHADE="100" CH="+"/>
+                <ITEXT FONT="DejaVu Sans Book" FONTSIZE="77" FCOLOR="Grid Blue" FSHADE="100" CH=" channel cause an "/>
+                <para/>
+                <ITEXT FONT="DejaVu Sans Book" FONTSIZE="77" FCOLOR="Grid Blue" FSHADE="100" CH="excitability switch and energetically expensive spikes"/>
+                <trail/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="200.006929133859" YPOS="288.932642716535" OwnPage="0" ItemID="1486302474" PTYPE="4" WIDTH="2180.13732283465" HEIGHT="151.095073818898" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" ANNAME="Authors" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="0" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L2180.14 0 L2180.14 151.095 L0 151.095 L0 0 Z" copath="M0 0 L2180.14 0 L2180.14 151.095 L0 151.095 L0 0 Z" gXpos="-1.46371803566581e-12" gYpos="-8.82141732283461" gWidth="0" gHeight="0" PSTYLE="Authors" LAYER="1" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle PARENT="Authors"/>
+                <ITEXT FEATURES="inherit" CH="Leonardo Preuss"/>
+                <ITEXT FEATURES="inherit superscript" CH="1,2"/>
+                <ITEXT CH=", Jan-Hendrik Schleimer"/>
+                <ITEXT FEATURES="inherit superscript" CH="1,2"/>
+                <ITEXT CH=", "/>
+                <ITEXT FEATURES="inherit" CH="Louisiane Lemaire"/>
+                <ITEXT FEATURES="inherit superscript" CH="3"/>
+                <ITEXT CH=", Susanne Schreiber"/>
+                <ITEXT FEATURES="inherit superscript" CH="1,2"/>
+                <para PARENT="Authors"/>
+                <ITEXT FONTSIZE="24" FEATURES="inherit superscript" CH="1"/>
+                <ITEXT FONTSIZE="24" CH=" Institute for Theoretical Biology, Humboldt-University of Berlin, Germany"/>
+                <para PARENT="Affiliations"/>
+                <ITEXT FONTSIZE="24" FEATURES="inherit superscript" CH="2"/>
+                <ITEXT FONTSIZE="24" FEATURES="inherit" CH=" Bernstein Center for Computational Neuroscience, Humboldt-University of Berlin, Germany"/>
+                <ITEXT FEATURES="inherit" CH=" "/>
+                <para PARENT="Affiliations"/>
+                <ITEXT FEATURES="inherit superscript" CH="3"/>
+                <ITEXT CH=" "/>
+                <ITEXT FONTSIZE="24" CH="MathNeuro team, Inria Branch at the University of Montpellier, France"/>
+                <para PARENT="Affiliations"/>
+                <para PARENT="Affiliations"/>
+                <para PARENT="Affiliations"/>
+                <para PARENT="Affiliations"/>
+                <para PARENT="Affiliations"/>
+                <para PARENT="Affiliations"/>
+                <para PARENT="Affiliations"/>
+                <para PARENT="Affiliations"/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="2288.66081509243" YPOS="81.2261795164093" OwnPage="0" ItemID="1486678826" PTYPE="2" WIDTH="133.209421128025" HEIGHT="122.256025208001" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" ANNAME="BCCNlogo" LOCALSCX="0.119390649617188" LOCALSCY="0.119390649617188" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="0" RATIO="1" Pagenumber="0" PFILE="images/hu_berlin_logo.png" PRFILE="sRGB display profile (ICC v2.2)" IRENDER="0" EMBEDDED="0" path="M0 0 L133.209 0 L133.209 122.256 L0 122.256 L0 0 Z" copath="M0 0 L133.209 0 L133.209 122.256 L0 122.256 L0 0 Z" gXpos="2068.65262611609" gYpos="-60.6648441056385" gWidth="0" gHeight="0" LAYER="1" NEXTITEM="-1" BACKITEM="-1"/>
+        <PAGEOBJECT XPOS="172.885039370068" YPOS="207.033309550001" OwnPage="0" ItemID="1486637450" PTYPE="2" WIDTH="116.855433070867" HEIGHT="98.1786589539374" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="0.467421732283468" LOCALSCY="0.467421732283468" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="0" RATIO="1" Pagenumber="0" PFILE="images/bccn_berlin.gif" PRFILE="sRGB display profile (ICC v2.2)" IRENDER="0" EMBEDDED="0" path="M0 0 L116.855 0 L116.855 98.1787 L0 98.1787 L0 0 Z" copath="M0 0 L116.855 0 L116.855 98.1787 L0 98.1787 L0 0 Z" gXpos="-1907.95811023624" gYpos="65.196850393701" gWidth="0" gHeight="0" LAYER="1" NEXTITEM="-1" BACKITEM="-1"/>
+        <PAGEOBJECT XPOS="1360.08" YPOS="2920.18393700788" OwnPage="0" ItemID="1486419418" PTYPE="4" WIDTH="1020.06425196851" HEIGHT="260.01637795276" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="0" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L1020.06 0 L1020.06 260.016 L0 260.016 L0 0 Z" copath="M0 0 L1020.06 0 L1020.06 260.016 L0 260.016 L0 0 Z" gXpos="9.17007903149055" gYpos="71.5011023622245" gWidth="0" gHeight="0" LAYER="1" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle/>
+                <ITEXT CH="References"/>
+                <para PARENT="Subheading"/>
+                <ITEXT CH="1. Alonso Gómez C. Towards new therapeutic strategies based on cannabinoids for Dravet syndrome. Doctoral dissertation, 2022."/>
+                <para PARENT="References"/>
+                <ITEXT CH="2. Dichgans, M., Freilinger, T., Eckstein, G., Babini, E., Lorenz-Depiereux, B., Biskup, S., Ferrari, M., Herzog, J., van den Maagdenberg, A., Pusch M. and Strom, T. Mutation in the neuronal voltage-gated sodium channel "/>
+                <ITEXT FONT="DejaVu Sans Book" CH="SCN1A"/>
+                <ITEXT CH=" in familial hemiplegic migraine. The Lancet, 366:9483, 2005."/>
+                <para PARENT="References"/>
+                <ITEXT CH="3. Cestèle, S. Schiavon E., Rusconi, R. and Mantegazza, M. Nonfunctional Na"/>
+                <ITEXT FEATURES="inherit subscript" CH="V"/>
+                <ITEXT CH="1.1 familial hemiplegic migraine mutant transformed into gain of function by partial rescue of folding defects. PNAS, 110:43, 2013."/>
+                <para PARENT="References"/>
+                <ITEXT CH="4. Dhifallah, S., Lancaster, E., Merrill, S., Leroudier, N., Mantegazza, M. and Cestèle S. Gain of function for the "/>
+                <ITEXT FONT="DejaVu Sans Book" CH="SCN1A"/>
+                <ITEXT CH="/hNa"/>
+                <ITEXT FEATURES="inherit subscript" CH="V"/>
+                <ITEXT CH="1.1-L1670W mutation responsible for familial hemiplegic migraine. Frontiers in molecular neuroscience, 11:232, 2018."/>
+                <para PARENT="References"/>
+                <ITEXT CH="5. Chever, O., Zerimech, S., Scalmani, P., et al. Initiation of migraine-related cortical spreading depolarization by hyperactivity of GABAergic neurons and Na"/>
+                <ITEXT FEATURES="inherit subscript" CH="V"/>
+                <ITEXT CH="1.1 channels. The Journal of Clinical Investigation, 131:21, 2021."/>
+                <para PARENT="References"/>
+                <ITEXT CH="6. Wang, X. and Buzsáki, G. Gamma oscillation by synaptic inhibition in a hippocampal interneuronal network model. The Journal of neuroscience : the official journal of the Society for Neuroscience, 16(20):6402–6413, 1996."/>
+                <para PARENT="References"/>
+                <ITEXT CH="7. Hu, H., Roth, F., Vandael, D. and Jonas, P. Complementary tuning of Na"/>
+                <ITEXT FEATURES="inherit superscript" CH="+"/>
+                <ITEXT CH=" and K"/>
+                <ITEXT FEATURES="inherit superscript" CH="+"/>
+                <ITEXT CH=" channel gating underlies fast and energy-efficient action potentials in gabaergic interneuron axons. Neuron, 98(1):156–165.e6, 2018."/>
+                <para PARENT="References"/>
+                <ITEXT CH=" "/>
+                <para PARENT="References"/>
+                <para PARENT="References"/>
+                <para PARENT="References"/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="1062.28346456692" YPOS="2574.65196850393" OwnPage="0" ItemID="1490079178" PTYPE="2" WIDTH="49.1187401574839" HEIGHT="60.0037795275593" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="0.259756621331426" LOCALSCY="0.259756621331426" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="0" RATIO="1" Pagenumber="0" PFILE="../../siam_2023/fig/lit/arrow.png" PRFILE="Apple RGB" IRENDER="0" EMBEDDED="0" path="M0 0 L49.1187 0 L49.1187 60.0038 L0 60.0038 L0 0 Z" copath="M0 0 L49.1187 0 L49.1187 60.0038 L0 60.0038 L0 0 Z" gXpos="1062.28346456692" gYpos="2574.65196850394" gWidth="0" gHeight="0" LAYER="1" NEXTITEM="-1" BACKITEM="-1"/>
+        <PAGEOBJECT XPOS="211.413543307084" YPOS="512.028818897638" OwnPage="0" ItemID="1489080954" PTYPE="4" WIDTH="1031.87905511811" HEIGHT="56.1929133858292" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PCOLOR="Grid Blue" PCOLOR2="Grid Blue" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="0" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L1031.88 0 L1031.88 56.1929 L0 56.1929 L0 0 Z" copath="M0 0 L1031.88 0 L1031.88 56.1929 L0 56.1929 L0 0 Z" gXpos="-1134.84230961418" gYpos="40.5025197244115" gWidth="0" gHeight="0" LAYER="1" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle/>
+                <trail/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="211.413543307084" YPOS="520.191496062991" OwnPage="0" ItemID="1490200234" PTYPE="4" WIDTH="1031.87905511811" HEIGHT="65.0381102362212" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="0" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L1031.88 0 L1031.88 65.0381 L0 65.0381 L0 0 Z" copath="M0 0 L1031.88 0 L1031.88 65.0381 L0 65.0381 L0 0 Z" gXpos="-1134.84230961418" gYpos="48.6651968897639" gWidth="0" gHeight="0" LAYER="1" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle/>
+                <ITEXT FONT="DejaVu Sans Book" FONTSIZE="50" FCOLOR="White" FSHADE="100" CH="1. Motivation"/>
+                <para PARENT="Heading"/>
+                <para PARENT="Subheading"/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="207.693385826773" YPOS="1731.15322834647" OwnPage="0" ItemID="1489102714" PTYPE="4" WIDTH="1031.87905511811" HEIGHT="56.1929133858292" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PCOLOR="Grid Blue" PCOLOR2="Grid Blue" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="0" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L1031.88 0 L1031.88 56.1929 L0 56.1929 L0 0 Z" copath="M0 0 L1031.88 0 L1031.88 56.1929 L0 56.1929 L0 0 Z" gXpos="-1138.56246709449" gYpos="1259.62692917324" gWidth="0" gHeight="0" LAYER="1" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle/>
+                <trail/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="200.006929133863" YPOS="1739.15716535434" OwnPage="0" ItemID="1489094778" PTYPE="4" WIDTH="1040.06551181102" HEIGHT="60.0037795275591" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="0" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L1040.07 0 L1040.07 60.0038 L0 60.0038 L0 0 Z" copath="M0 0 L1040.07 0 L1040.07 60.0038 L0 60.0038 L0 0 Z" gXpos="-1146.2489237874" gYpos="1267.63086618111" gWidth="0" gHeight="0" LAYER="1" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle/>
+                <ITEXT FONT="DejaVu Sans Book" FONTSIZE="50" FCOLOR="White" FSHADE="100" CH="2. Model"/>
+                <para PARENT="Heading"/>
+                <para PARENT="Subheading"/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="200.506929133859" YPOS="2497.16409448817" OwnPage="0" ItemID="1489052442" PTYPE="4" WIDTH="1019.0642519685" HEIGHT="56.1929133858292" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PCOLOR="Grid Blue" PCOLOR2="Grid Blue" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="0" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L1019.06 0 L1019.06 56.1929 L0 56.1929 L0 0 Z" copath="M0 0 L1019.06 0 L1019.06 56.1929 L0 56.1929 L0 0 Z" gXpos="-1145.7489237874" gYpos="2025.63779531498" gWidth="0" gHeight="0" LAYER="1" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle/>
+                <trail/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="188.192125984253" YPOS="2505.1918110236" OwnPage="0" ItemID="1490195018" PTYPE="4" WIDTH="1031.87905511811" HEIGHT="65.0381102362212" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="0" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L1031.88 0 L1031.88 65.0381 L0 65.0381 L0 0 Z" copath="M0 0 L1031.88 0 L1031.88 65.0381 L0 65.0381 L0 0 Z" gXpos="-1158.06372693701" gYpos="2033.66551185041" gWidth="0" gHeight="0" LAYER="1" NEXTITEM="1490475434" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle/>
+                <ITEXT FONT="DejaVu Sans Book" FONTSIZE="50" FCOLOR="White" FSHADE="100" CH="3. Results"/>
+                <para PARENT="Heading"/>
+                <para PARENT="Subheading"/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="208.193385826773" YPOS="2566.46551181103" OwnPage="0" ItemID="1490168234" PTYPE="4" WIDTH="1031.87905511811" HEIGHT="52.5656692913449" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="0" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L1031.88 0 L1031.88 52.5657 L0 52.5657 L0 0 Z" copath="M0 0 L1031.88 0 L1031.88 52.5657 L0 52.5657 L0 0 Z" gXpos="-1138.06246709449" gYpos="2094.9392126378" gWidth="0" gHeight="0" LAYER="1" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle/>
+                <ITEXT FONT="DejaVu Sans Book" FONTSIZE="40" FCOLOR="Grid Blue" FSHADE="100" CH="3.1. Energy"/>
+                <trail/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="740.04094488189" YPOS="360.022677165355" OwnPage="0" ItemID="1490269642" PTYPE="4" WIDTH="100" HEIGHT="100" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="0" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L100 0 L100 100 L0 100 L0 0 Z" copath="M0 0 L100 0 L100 100 L0 100 L0 0 Z" gXpos="740.04094488189" gYpos="360.022677165355" gWidth="0" gHeight="0" LAYER="1" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle/>
+                <trail/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="240.009448818898" YPOS="775.944566929137" OwnPage="0" ItemID="1490182394" PTYPE="4" WIDTH="100" HEIGHT="100" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="0" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L100 0 L100 100 L0 100 L0 0 Z" copath="M0 0 L100 0 L100 100 L0 100 L0 0 Z" gXpos="240.009448818898" gYpos="775.944566929137" gWidth="0" gHeight="0" LAYER="1" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle/>
+                <trail/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="320.014488188977" YPOS="1127.6220472441" OwnPage="0" ItemID="1490179610" PTYPE="4" WIDTH="100" HEIGHT="100" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="0" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L100 0 L100 100 L0 100 L0 0 Z" copath="M0 0 L100 0 L100 100 L0 100 L0 0 Z" gXpos="320.014488188977" gYpos="1127.6220472441" gWidth="0" gHeight="0" LAYER="1" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle/>
+                <trail/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="728.861102362205" YPOS="2349.58110236218" OwnPage="0" ItemID="1490272666" PTYPE="4" WIDTH="491.210078740158" HEIGHT="79.0752755905678" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="0" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L491.21 0 L491.21 79.0753 L0 79.0753 L0 0 Z" copath="M0 0 L491.21 0 L491.21 79.0753 L0 79.0753 L0 0 Z" gXpos="-617.394750559054" gYpos="1878.05480318897" gWidth="0" gHeight="0" LAYER="1" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle/>
+                <ITEXT CH="- Is "/>
+                <ITEXT FONT="DejaVu Sans Book" CH="metabolic efficiency preserved"/>
+                <ITEXT CH=" in the pathological case"/>
+                <ITEXT FONT="DejaVu Sans Book" CH="?"/>
+                <para PARENT="Body"/>
+                <para PARENT="Body"/>
+                <para PARENT="Body"/>
+                <para PARENT="Body"/>
+                <para PARENT="Body"/>
+                <para PARENT="Body"/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="728.861102362205" YPOS="2248.93984251968" OwnPage="0" ItemID="1490299002" PTYPE="4" WIDTH="500.031496062992" HEIGHT="99.5527559055154" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="0" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L500.031 0 L500.031 99.5528 L0 99.5528 L0 0 Z" copath="M0 0 L500.031 0 L500.031 99.5528 L0 99.5528 L0 0 Z" gXpos="-617.394750559058" gYpos="1777.41354334646" gWidth="0" gHeight="0" LAYER="1" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle/>
+                <ITEXT CH="- Parameter γ: continuous transition from wild type to mutant channels"/>
+                <para PARENT="Body"/>
+                <para PARENT="Body"/>
+                <para PARENT="Body"/>
+                <para PARENT="Body"/>
+                <para PARENT="Body"/>
+                <para PARENT="Body"/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="220.008188976378" YPOS="2737.02047244094" OwnPage="0" ItemID="1490252234" PTYPE="2" WIDTH="620.039055118111" HEIGHT="280.017637795275" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="0.808395117494278" LOCALSCY="0.808395117494278" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="0" RATIO="1" Pagenumber="0" PFILE="../images/overlap_Na_K.png" PRFILE="sRGB display profile (ICC v2.2)" IRENDER="0" EMBEDDED="0" path="M0 0 L620.039 0 L620.039 280.018 L0 280.018 L0 0 Z" copath="M0 0 L620.039 0 L620.039 280.018 L0 280.018 L0 0 Z" gXpos="220.008188976378" gYpos="2737.02047244094" gWidth="0" gHeight="0" LAYER="1" NEXTITEM="-1" BACKITEM="-1"/>
+        <PAGEOBJECT XPOS="1348.2651968504" YPOS="515.8148031496" OwnPage="0" ItemID="1490401562" PTYPE="4" WIDTH="1031.87905511811" HEIGHT="52.5656692913449" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="0" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L1031.88 0 L1031.88 52.5657 L0 52.5657 L0 0 Z" copath="M0 0 L1031.88 0 L1031.88 52.5657 L0 52.5657 L0 0 Z" gXpos="2.00934392913268" gYpos="44.2885039763707" gWidth="0" gHeight="0" LAYER="1" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle/>
+                <ITEXT FONT="DejaVu Sans Book" FONTSIZE="40" FCOLOR="Grid Blue" FSHADE="100" CH="3.1. Switch of Onset"/>
+                <trail/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="1360.08" YPOS="562.869921259843" OwnPage="0" ItemID="1490393706" PTYPE="4" WIDTH="1000.06299212599" HEIGHT="105.516850393701" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="0" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L1000.06 0 L1000.06 105.517 L0 105.517 L0 0 Z" copath="M0 0 L1000.06 0 L1000.06 105.517 L0 105.517 L0 0 Z" gXpos="1149.24188976377" gYpos="88.5089763779507" gWidth="1031.56188416772" gHeight="1325.75244094488" LAYER="1" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle/>
+                <para/>
+                <para/>
+                <ITEXT CH="-"/>
+                <trail/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="1860.11149606299" YPOS="520.039055118111" OwnPage="0" ItemID="1490417338" PTYPE="2" WIDTH="460.028976377953" HEIGHT="340.015118110236" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="0.72" LOCALSCY="0.72" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" Pagenumber="0" PFILE="../images/f_I_curve.png" PRFILE="sRGB display profile (ICC v2.2)" IRENDER="0" EMBEDDED="0" path="M0 0 L460.029 0 L460.029 340.015 L0 340.015 L0 0 Z" copath="M0 0 L460.029 0 L460.029 340.015 L0 340.015 L0 0 Z" gXpos="1860.11149606299" gYpos="520.039055118111" gWidth="0" gHeight="0" LAYER="1" NEXTITEM="-1" BACKITEM="-1"/>
+        <PAGEOBJECT XPOS="1320.07748031496" YPOS="1174.56377952756" OwnPage="0" ItemID="1490426138" PTYPE="4" WIDTH="580.036535433076" HEIGHT="185.52188976378" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="0" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L580.037 0 L580.037 185.522 L0 185.522 L0 0 Z" copath="M0 0 L580.037 0 L580.037 185.522 L0 185.522 L0 0 Z" gXpos="1109.23937007873" gYpos="700.202834645668" gWidth="1031.56188416772" gHeight="1325.75244094488" LAYER="1" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle/>
+                <ITEXT FONTSIZE="32" CH="WT: excitability class 2 "/>
+                <para/>
+                <para/>
+                <ITEXT FONTSIZE="32" CH="(fold of limit cycle and subcritical "/>
+                <para/>
+                <para/>
+                <ITEXT FONTSIZE="32" CH="Hopf "/>
+                <para/>
+                <para/>
+                <ITEXT FONTSIZE="32" CH="bifurcation) "/>
+                <para/>
+                <para/>
+                <ITEXT FONTSIZE="32" CH="with mutation, the onset of tonic "/>
+                <para/>
+                <para/>
+                <ITEXT FONTSIZE="32" CH="firing "/>
+                <para/>
+                <para/>
+                <ITEXT FONTSIZE="32" CH="is shifted toward stronger inputs"/>
+                <para/>
+                <para/>
+                <ITEXT FONTSIZE="32" CH="- amplitude of spikes reduced "/>
+                <para/>
+                <para/>
+                <ITEXT CH="-"/>
+                <trail/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="1920.11527559055" YPOS="1197.71716535433" OwnPage="0" ItemID="1490440922" PTYPE="4" WIDTH="560.035275590551" HEIGHT="120.007559055118" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="0" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L560.035 0 L560.035 120.008 L0 120.008 L0 0 Z" copath="M0 0 L560.035 0 L560.035 120.008 L0 120.008 L0 0 Z" gXpos="1709.27716535432" gYpos="723.356220472441" gWidth="1031.56188416772" gHeight="1325.75244094488" LAYER="1" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle/>
+                <ITEXT FONTSIZE="32" CH="- the mutation shows also an effect "/>
+                <para/>
+                <para/>
+                <ITEXT FONTSIZE="32" CH="on the AP frequency"/>
+                <para/>
+                <para/>
+                <ITEXT FONTSIZE="32" CH="-it is always higher and the difference "/>
+                <para/>
+                <para/>
+                <ITEXT FONTSIZE="32" CH="increases with higher applied current "/>
+                <para/>
+                <para/>
+                <ITEXT CH="-"/>
+                <trail/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="1300.07622047244" YPOS="2460.15496062992" OwnPage="0" ItemID="1490475434" PTYPE="4" WIDTH="100" HEIGHT="100" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="0" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L100 0 L100 100 L0 100 L0 0 Z" copath="M0 0 L100 0 L100 100 L0 100 L0 0 Z" gXpos="1300.07622047244" gYpos="2460.15496062992" gWidth="0" gHeight="0" LAYER="1" NEXTITEM="-1" BACKITEM="1490195018"/>
+        <PAGEOBJECT XPOS="1360.58" YPOS="2420.65244094488" OwnPage="0" ItemID="1490434746" PTYPE="4" WIDTH="1019.0642519685" HEIGHT="56.1929133858292" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PCOLOR="Grid Blue" PCOLOR2="Grid Blue" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="0" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L1019.06 0 L1019.06 56.1929 L0 56.1929 L0 0 Z" copath="M0 0 L1019.06 0 L1019.06 56.1929 L0 56.1929 L0 0 Z" gXpos="14.3241470787423" gYpos="1949.12614177167" gWidth="0" gHeight="0" LAYER="1" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle/>
+                <trail/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="1360.08" YPOS="2428.65637795275" OwnPage="0" ItemID="1490619610" PTYPE="4" WIDTH="1031.87905511811" HEIGHT="65.0381102362212" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="0" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L1031.88 0 L1031.88 65.0381 L0 65.0381 L0 0 Z" copath="M0 0 L1031.88 0 L1031.88 65.0381 L0 65.0381 L0 0 Z" gXpos="13.824147078738" gYpos="1957.13007877953" gWidth="0" gHeight="0" LAYER="1" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle/>
+                <ITEXT FONT="DejaVu Sans Book" FONTSIZE="50" FCOLOR="White" FSHADE="100" CH="4. Discussion"/>
+                <para PARENT="Heading"/>
+                <para PARENT="Subheading"/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="720.039685039371" YPOS="2651.34614173228" OwnPage="0" ItemID="1490525226" PTYPE="4" WIDTH="409.195275881889" HEIGHT="82.6809448818901" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="0" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L409.195 0 L409.195 82.6809 L0 82.6809 L0 0 Z" copath="M0 0 L409.195 0 L409.195 82.6809 L0 82.6809 L0 0 Z" gXpos="-626.216167881892" gYpos="2179.81984255905" gWidth="0" gHeight="0" LAYER="1" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle/>
+                <ITEXT FONT="DejaVu Sans Book" FCOLOR="soft red" FSHADE="100" CH="-&gt; increased metabolic cost"/>
+                <para PARENT="Body"/>
+                <para PARENT="Body"/>
+                <para PARENT="Body"/>
+                <para PARENT="Body"/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="880.049763779528" YPOS="2897.0305511811" OwnPage="0" ItemID="1490799898" PTYPE="13" WIDTH="20.0012598425197" HEIGHT="20.0012598425196" FRTYPE="3" CLIPEDIT="1" PWIDTH="1" PLINEART="1" POLYC="4" POLYF="0.707106781186548" POLYR="0" POLYIR="0" POLYCUR="0" POLYOCUR="0" POLYS="0" copath="M10.0006 0 L0 10.0006 L10.0006 20.0013 L20.0013 10.0006 L10.0006 0 Z" gXpos="880.049763779528" gYpos="2897.0305511811" gWidth="0" gHeight="0" LAYER="1"/>
+        <PAGEOBJECT XPOS="340.015748031497" YPOS="2622.52346456693" OwnPage="0" ItemID="1490764138" PTYPE="4" WIDTH="380.023937007874" HEIGHT="160.010078740158" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="0" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L380.024 0 L380.024 160.01 L0 160.01 L0 0 Z" copath="M0 0 L380.024 0 L380.024 160.01 L0 160.01 L0 0 Z" gXpos="340.015748031497" gYpos="2622.52346456693" gWidth="0" gHeight="0" LAYER="1" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle/>
+                <ITEXT FONTSIZE="28" CH="Incomplete"/>
+                <para/>
+                <para/>
+                <ITEXT FONTSIZE="28" CH="inactivation of Na+ channels "/>
+                <para/>
+                <para/>
+                <ITEXT FONTSIZE="28" CH="leads to greater overlap"/>
+                <para/>
+                <para/>
+                <ITEXT FONTSIZE="28" CH="between the Na+ and K+ "/>
+                <para/>
+                <para/>
+                <ITEXT FONTSIZE="28" CH="currents"/>
+                <trail/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="1360.08" YPOS="620.039055118111" OwnPage="0" ItemID="1490861642" PTYPE="4" WIDTH="620.039055118111" HEIGHT="45.513070866142" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="0" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L620.039 0 L620.039 45.5131 L0 45.5131 L0 0 Z" copath="M0 0 L620.039 0 L620.039 45.5131 L0 45.5131 L0 0 Z" gXpos="1149.24188976377" gYpos="145.678110236218" gWidth="1031.56188416772" gHeight="1325.75244094488" LAYER="1" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle/>
+                <ITEXT FONTSIZE="32" FEATURES="inherit outline shadowed" CH="Change of the neurons dynamical type "/>
+                <trail/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="1380.08125984252" YPOS="1485.33165354331" OwnPage="0" ItemID="1490824410" PTYPE="4" WIDTH="580.036535433076" HEIGHT="100.006299212599" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="0" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L580.037 0 L580.037 100.006 L0 100.006 L0 0 Z" copath="M0 0 L580.037 0 L580.037 100.006 L0 100.006 L0 0 Z" gXpos="1169.24314960629" gYpos="1010.9707086614" gWidth="1031.56188416772" gHeight="1325.75244094488" LAYER="1" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle/>
+                <para/>
+                <ITEXT FONTSIZE="32" CH="- onset of spiking mediated by a "/>
+                <para/>
+                <para/>
+                <ITEXT FONTSIZE="32" CH="Hopf bifurcation and discontinuous "/>
+                <para/>
+                <para/>
+                <ITEXT FONTSIZE="32" CH="f-I curve"/>
+                <para/>
+                <para/>
+                <ITEXT CH="-"/>
+                <trail/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="1380.08125984252" YPOS="1385.3253543307" OwnPage="0" ItemID="1490815274" PTYPE="4" WIDTH="200.012598425197" HEIGHT="60.0037795275591" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="0" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L200.013 0 L200.013 60.0038 L0 60.0038 L0 0 Z" copath="M0 0 L200.013 0 L200.013 60.0038 L0 60.0038 L0 0 Z" gXpos="1169.2431496063" gYpos="910.964409448812" gWidth="1031.56188416772" gHeight="1325.75244094488" LAYER="1" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle/>
+                <ITEXT FONT="DejaVu Sans Book" FONTSIZE="38" FCOLOR="soft red" FSHADE="100" CH=" "/>
+                <para PARENT="Body"/>
+                <ITEXT FONT="DejaVu Sans Book" FONTSIZE="38" FCOLOR="soft red" FSHADE="100" CH="Wildtype:"/>
+                <para PARENT="Body"/>
+                <para PARENT="Body"/>
+                <para/>
+                <para/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="1380.08125984252" YPOS="1445.32913385827" OwnPage="0" ItemID="1490991706" PTYPE="4" WIDTH="520.032755905512" HEIGHT="40.0025196850395" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="0" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L520.033 0 L520.033 40.0025 L0 40.0025 L0 0 Z" copath="M0 0 L520.033 0 L520.033 40.0025 L0 40.0025 L0 0 Z" gXpos="1169.24314960629" gYpos="970.968188976372" gWidth="1031.56188416772" gHeight="1325.75244094488" LAYER="1" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle/>
+                <ITEXT FONTSIZE="32" CH=" "/>
+                <para/>
+                <para/>
+                <ITEXT FONTSIZE="32" CH="- class 2 excitability"/>
+                <para/>
+                <para/>
+                <ITEXT CH="-"/>
+                <trail/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="1900.11401574803" YPOS="1385.3253543307" OwnPage="0" ItemID="1490950938" PTYPE="4" WIDTH="300.018897637795" HEIGHT="40.0025196850393" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="0" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L300.019 0 L300.019 40.0025 L0 40.0025 L0 0 Z" copath="M0 0 L300.019 0 L300.019 40.0025 L0 40.0025 L0 0 Z" gXpos="1689.27590551181" gYpos="910.964409448812" gWidth="1031.56188416772" gHeight="1325.75244094488" LAYER="1" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle/>
+                <ITEXT FONT="DejaVu Sans Book" FONTSIZE="38" FCOLOR="soft red" FSHADE="100" CH=" "/>
+                <para PARENT="Body"/>
+                <ITEXT FONT="DejaVu Sans Book" FONTSIZE="38" FCOLOR="soft red" FSHADE="100" CH="FHM-3mutation:"/>
+                <para PARENT="Body"/>
+                <para PARENT="Body"/>
+                <para/>
+                <para/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="1900.11401574803" YPOS="1445.32913385827" OwnPage="0" ItemID="1491036058" PTYPE="4" WIDTH="500.031496062993" HEIGHT="40.0025196850395" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="0" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L500.031 0 L500.031 40.0025 L0 40.0025 L0 0 Z" copath="M0 0 L500.031 0 L500.031 40.0025 L0 40.0025 L0 0 Z" gXpos="1689.2759055118" gYpos="970.968188976368" gWidth="1031.56188416772" gHeight="1325.75244094488" LAYER="1" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle/>
+                <ITEXT FONTSIZE="32" CH=" "/>
+                <para/>
+                <para/>
+                <ITEXT FONTSIZE="32" CH="- Big homoclinic onset bifurcation"/>
+                <para/>
+                <para/>
+                <ITEXT CH="-"/>
+                <trail/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="220.008188976378" YPOS="1598.03716535434" OwnPage="0" ItemID="1491120730" PTYPE="4" WIDTH="1000.06299212599" HEIGHT="101.593700787396" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="0" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L1000.06 0 L1000.06 101.594 L0 101.594 L0 0 Z" copath="M0 0 L1000.06 0 L1000.06 101.594 L0 101.594 L0 0 Z" gXpos="9.17007874015601" gYpos="1123.67622047245" gWidth="1031.56188416772" gHeight="1325.75244094488" LAYER="1" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle/>
+                <ITEXT FONT="DejaVu Sans Book" FONTSIZE="38" FCOLOR="soft red" FSHADE="100" CH=" "/>
+                <para PARENT="Body"/>
+                <ITEXT FONT="DejaVu Sans Book" FONTSIZE="38" FCOLOR="Black" FSHADE="100" CH="→ We investigate this questions in an experimentally-constrained model of fast-spiking inhibitory neurons."/>
+                <para PARENT="Body"/>
+                <para/>
+                <para/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="1380.08125984252" YPOS="1948.78488188977" OwnPage="0" ItemID="1491238922" PTYPE="2" WIDTH="560.035275590552" HEIGHT="440.027716535433" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1.1765446966188" LOCALSCY="1.1765446966188" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="0" RATIO="1" Pagenumber="0" PFILE="images/codim_2.eps" PRFILE="sRGB display profile (ICC v2.2)" IRENDER="0" EMBEDDED="0" path="M0 0 L560.035 0 L560.035 440.028 L0 440.028 L0 0 Z" copath="M0 0 L560.035 0 L560.035 440.028 L0 440.028 L0 0 Z" gXpos="1380.08125984252" gYpos="1948.78488188977" gWidth="0" gHeight="0" LAYER="1" NEXTITEM="-1" BACKITEM="-1"/>
+        <PAGEOBJECT XPOS="2285.82616942314" YPOS="220.123817311685" OwnPage="0" ItemID="1491100682" PTYPE="2" WIDTH="154.00438175796" HEIGHT="83.2059464678427" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" ANNAME="Copy of BCCNlogo" LOCALSCX="0.238766483345674" LOCALSCY="0.238766483345674" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="0" RATIO="1" Pagenumber="0" PFILE="images/inr_logo_rouge.png" PRFILE="sRGB display profile (ICC v2.2)" IRENDER="0" EMBEDDED="0" path="M0 0 L154.004 0 L154.004 83.2059 L0 83.2059 L0 0 Z" copath="M0 0 L154.004 0 L154.004 83.2059 L0 83.2059 L0 0 Z" gXpos="2065.81798044679" gYpos="78.2327936896371" gWidth="0" gHeight="0" LAYER="1" NEXTITEM="-1" BACKITEM="-1"/>
+        <PAGEOBJECT XPOS="168.825826771654" YPOS="80.0050393700788" OwnPage="0" ItemID="1491185866" PTYPE="2" WIDTH="120.007559055118" HEIGHT="120.007559055118" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="0.833385826771653" LOCALSCY="0.833385826771653" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="0" RATIO="1" Pagenumber="0" PFILE="images/itb_logo.png" PRFILE="Embedded sRGB IEC61966-2.1" IRENDER="0" EPROF="Embedded sRGB IEC61966-2.1" path="M0 0 L120.008 0 L120.008 120.008 L0 120.008 L0 0 Z" copath="M0 0 L120.008 0 L120.008 120.008 L0 120.008 L0 0 Z" gXpos="168.825826771654" gYpos="80.0050393700788" gWidth="0" gHeight="0" LAYER="1" NEXTITEM="-1" BACKITEM="-1"/>
+        <PAGEOBJECT XPOS="220.008188976378" YPOS="926.97448818898" OwnPage="0" ItemID="1491320586" PTYPE="2" WIDTH="620.039055118111" HEIGHT="280.017637795276" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="0.0533688289824506" LOCALSCY="0.0533688289824506" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="0" RATIO="1" Pagenumber="0" PFILE="images/screenshot_dhifallah_fig_3.png" PRFILE="sRGB display profile (ICC v2.2)" IRENDER="0" EMBEDDED="0" path="M0 0 L620.039 0 L620.039 280.018 L0 280.018 L0 0 Z" copath="M0 0 L620.039 0 L620.039 280.018 L0 280.018 L0 0 Z" gXpos="220.008188976378" gYpos="926.97448818898" gWidth="0" gHeight="0" LAYER="1" NEXTITEM="-1" BACKITEM="-1"/>
+        <PAGEOBJECT XPOS="210.838109944883" YPOS="611.535118110236" OwnPage="0" ItemID="1491336170" PTYPE="4" WIDTH="609.207874307086" HEIGHT="111.503622047244" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="0" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L609.208 0 L609.208 111.504 L0 111.504 L0 0 Z" copath="M0 0 L609.208 0 L609.208 111.504 L0 111.504 L0 0 Z" gXpos="-1135.41774297638" gYpos="140.008818937007" gWidth="0" gHeight="0" LAYER="1" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle/>
+                <ITEXT FONT="DejaVu Sans Book" FONTSIZE="30" SCALEV="100" CH="• Na"/>
+                <ITEXT FONT="DejaVu Sans Book" FONTSIZE="30" FEATURES="inherit subscript" SCALEV="100" CH="V"/>
+                <ITEXT FONT="DejaVu Sans Book" FONTSIZE="30" SCALEV="100" CH="1.1, a voltage-gated sodium channel  mainly expressed in fast-spiking inhibitory neurons, is the target of many mutations."/>
+                <para PARENT="Body"/>
+                <para PARENT="Body"/>
+                <para PARENT="Body"/>
+                <para PARENT="Body"/>
+                <para PARENT="Body"/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="210.857952464568" YPOS="846.830551181106" OwnPage="0" ItemID="1491867098" PTYPE="4" WIDTH="1009.23307115748" HEIGHT="82.6809448818901" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="0" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L1009.23 0 L1009.23 82.6809 L0 82.6809 L0 0 Z" copath="M0 0 L1009.23 0 L1009.23 82.6809 L0 82.6809 L0 0 Z" gXpos="-1135.39790045669" gYpos="375.304252007873" gWidth="0" gHeight="0" LAYER="1" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle/>
+                <ITEXT FONTSIZE="32" CH="• "/>
+                <ITEXT FONT="DejaVu Sans Book" FONTSIZE="32" CH="In particular, "/>
+                <ITEXT CH="FHM-3, a severe type of "/>
+                <ITEXT FONT="DejaVu Sans Book" CH="migraine"/>
+                <ITEXT CH=" with aura, is caused by "/>
+                <ITEXT FONT="DejaVu Sans Book" CH="gain-of-function mutations"/>
+                <ITEXT CH=" of Na"/>
+                <ITEXT FEATURES="inherit subscript" CH="V"/>
+                <ITEXT CH="1.1"/>
+                <ITEXT FEATURES="inherit superscript" CH="2,3"/>
+                <ITEXT CH="."/>
+                <para PARENT="Body"/>
+                <para PARENT="Body"/>
+                <para PARENT="Body"/>
+                <para PARENT="Body"/>
+                <para PARENT="Body"/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="837.053858267718" YPOS="585.864566929134" OwnPage="0" ItemID="1491277658" PTYPE="2" WIDTH="420.185196850394" HEIGHT="222.689763779528" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="0.049278549187769" LOCALSCY="0.049278549187769" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="0" RATIO="1" Pagenumber="0" PFILE="images/nav_structure_gomez.png" PRFILE="sRGB display profile (ICC v2.2)" IRENDER="0" EMBEDDED="0" path="M0 0 L420.185 0 L420.185 222.69 L0 222.69 L0 0 Z" copath="M0 0 L420.185 0 L420.185 222.69 L0 222.69 L0 0 Z" gXpos="837.053858267718" gYpos="585.864566929134" gWidth="0" gHeight="0" LAYER="1" NEXTITEM="-1" BACKITEM="-1"/>
+        <PAGEOBJECT XPOS="1347.65291338582" YPOS="2488.81889763781" OwnPage="0" ItemID="1491323930" PTYPE="4" WIDTH="512.458582677174" HEIGHT="111.344881889765" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="0" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L512.459 0 L512.459 111.345 L0 111.345 L0 0 Z" copath="M0 0 L512.459 0 L512.459 111.345 L0 111.345 L0 0 Z" gXpos="1136.8148031496" gYpos="2014.4579527559" gWidth="1031.56188416772" gHeight="1325.75244094488" LAYER="1" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle/>
+                <ITEXT FONT="DejaVu Sans Book" FONTSIZE="32" CH="                                       "/>
+                <para PARENT="Body"/>
+                <ITEXT CH="• Phase response curve (PRC): phase advance for a perturbation at a given phase of the spike cycle"/>
+                <para PARENT="Body"/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="502.415432779524" YPOS="761.652283464569" OwnPage="0" ItemID="1492401866" PTYPE="4" WIDTH="349.15181131496" HEIGHT="35.8809448818881" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="0" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L349.152 0 L349.152 35.8809 L0 35.8809 L0 0 Z" copath="M0 0 L349.152 0 L349.152 35.8809 L0 35.8809 L0 0 Z" gXpos="-843.840420141728" gYpos="290.125984291338" gWidth="0" gHeight="0" LAYER="1" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle/>
+                <ITEXT FONTSIZE="20" CH="Schematic representation of Na"/>
+                <ITEXT FONTSIZE="20" FEATURES="inherit subscript" CH="V"/>
+                <ITEXT FONTSIZE="20" CH="1.1"/>
+                <ITEXT FONTSIZE="20" FEATURES="inherit superscript" CH="1"/>
+                <ITEXT FONTSIZE="20" CH=" "/>
+                <para PARENT="Body"/>
+                <para PARENT="Body"/>
+                <para PARENT="Body"/>
+                <para PARENT="Body"/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="848.551181102363" YPOS="994.711181102358" OwnPage="0" ItemID="1492030234" PTYPE="4" WIDTH="391.52125984252" HEIGHT="131.346141732285" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="0" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L391.521 0 L391.521 131.346 L0 131.346 L0 0 Z" copath="M0 0 L391.521 0 L391.521 131.346 L0 131.346 L0 0 Z" gXpos="1373.69625948132" gYpos="2196.3019807845" gWidth="1031.56188416772" gHeight="1325.75244094488" LAYER="1" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle/>
+                <ITEXT FONT="DejaVu Sans Book" FONTSIZE="30" SCALEV="100" CH="E.g. with the FHM-3 mutation L1670W, Na"/>
+                <ITEXT FONT="DejaVu Sans Book" FONTSIZE="30" FEATURES="inherit subscript" SCALEV="100" CH="V"/>
+                <ITEXT FONT="DejaVu Sans Book" FONTSIZE="30" SCALEV="100" CH="1.1 inactivat"/>
+                <ITEXT CH="es at larger voltages"/>
+                <ITEXT FEATURES="inherit superscript" CH="4"/>
+                <ITEXT CH="."/>
+                <para PARENT="Body"/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="220.008188976378" YPOS="1226.3811023622" OwnPage="0" ItemID="1492231610" PTYPE="4" WIDTH="1000.06299212599" HEIGHT="128.352755905514" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="0" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L1000.06 0 L1000.06 128.353 L0 128.353 L0 0 Z" copath="M0 0 L1000.06 0 L1000.06 128.353 L0 128.353 L0 0 Z" gXpos="745.153267355335" gYpos="2427.97190204434" gWidth="1031.56188416772" gHeight="1325.75244094488" LAYER="1" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle/>
+                <ITEXT FONT="DejaVu Sans Book" FONTSIZE="32" CH="                                       "/>
+                <para PARENT="Body"/>
+                <ITEXT FONT="DejaVu Sans Book" CH="• "/>
+                <ITEXT FONT="DejaVu Sans Book" FONTSIZE="30" SCALEV="100" CH="The proposed pathological mechanism of migraine with aura is cortical spreading depolarization (CSD)"/>
+                <ITEXT CH=", a wave of network hyperexcitability followed by the silencing of neuronal firing."/>
+                <para PARENT="Body"/>
+                <para PARENT="Body"/>
+                <para PARENT="Body"/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="220.028031496063" YPOS="1362.46393700787" OwnPage="0" ItemID="1492694186" PTYPE="4" WIDTH="1000.06299212599" HEIGHT="83.772283464571" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="0" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L1000.06 0 L1000.06 83.7723 L0 83.7723 L0 0 Z" copath="M0 0 L1000.06 0 L1000.06 83.7723 L0 83.7723 L0 0 Z" gXpos="745.17310987502" gYpos="2564.05473669001" gWidth="1031.56188416772" gHeight="1325.75244094488" LAYER="1" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle/>
+                <ITEXT FONT="DejaVu Sans Book" FONTSIZE="32" CH="                                       "/>
+                <para PARENT="Body"/>
+                <ITEXT CH="• "/>
+                <ITEXT FONT="DejaVu Sans Book" CH="Extracellular potassium build-up"/>
+                <ITEXT CH=" is thought to be involved in the onset and propagation of this wave"/>
+                <ITEXT FEATURES="inherit superscript" CH="5"/>
+                <ITEXT CH="."/>
+                <para PARENT="Body"/>
+                <para PARENT="Body"/>
+                <para PARENT="Body"/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="200.006929133859" YPOS="2760.17385826772" OwnPage="0" ItemID="1492799146" PTYPE="2" WIDTH="1020.0642519685" HEIGHT="471.843779527571" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1.17960944881893" LOCALSCY="1.17960944881893" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="0" RATIO="1" Pagenumber="0" PFILE="images/trace.png" PRFILE="sRGB display profile (ICC v2.2)" IRENDER="0" EMBEDDED="0" path="M0 0 L1020.06 0 L1020.06 471.844 L0 471.844 L0 0 Z" copath="M0 0 L1020.06 0 L1020.06 471.844 L0 471.844 L0 0 Z" gXpos="200.006929133859" gYpos="2760.17385826772" gWidth="0" gHeight="0" LAYER="1" NEXTITEM="-1" BACKITEM="-1"/>
+        <PAGEOBJECT XPOS="1360.08" YPOS="1610.66834645669" OwnPage="0" ItemID="1492596122" PTYPE="4" WIDTH="620.039055118111" HEIGHT="45.513070866142" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="0" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L620.039 0 L620.039 45.5131 L0 45.5131 L0 0 Z" copath="M0 0 L620.039 0 L620.039 45.5131 L0 45.5131 L0 0 Z" gXpos="1149.24188976377" gYpos="1136.30740157479" gWidth="1031.56188416772" gHeight="1325.75244094488" LAYER="1" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle/>
+                <ITEXT FONTSIZE="32" FEATURES="inherit outline shadowed" CH="Transition"/>
+                <trail/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="1360.08" YPOS="680.04283464567" OwnPage="0" ItemID="1492613514" PTYPE="2" WIDTH="840.052913385828" HEIGHT="460.028976377953" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="0.920057952755906" LOCALSCY="0.920057952755906" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="0" RATIO="1" Pagenumber="0" PFILE="images/bifurcation_wang.png" PRFILE="sRGB display profile (ICC v2.2)" IRENDER="0" EMBEDDED="0" path="M0 0 L840.053 0 L840.053 460.029 L0 460.029 L0 0 Z" copath="M0 0 L840.053 0 L840.053 460.029 L0 460.029 L0 0 Z" gXpos="1360.08" gYpos="680.04283464567" gWidth="0" gHeight="0" LAYER="1" NEXTITEM="-1" BACKITEM="-1"/>
+        <PAGEOBJECT XPOS="220.028031496063" YPOS="1473.3325984252" OwnPage="0" ItemID="1492817930" PTYPE="4" WIDTH="1000.0431496063" HEIGHT="124.092283464563" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="0" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L1000.04 0 L1000.04 124.092 L0 124.092 L0 0 Z" copath="M0 0 L1000.04 0 L1000.04 124.092 L0 124.092 L0 0 Z" gXpos="9.18992125984104" gYpos="998.971653543313" gWidth="1031.56188416772" gHeight="1325.75244094488" LAYER="1" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle/>
+                <ITEXT FONT="DejaVu Sans Book" FONTSIZE="38" FCOLOR="soft red" FSHADE="100" CH=" "/>
+                <para PARENT="Body"/>
+                <ITEXT FONT="DejaVu Sans Book" FONTSIZE="38" FCOLOR="soft red" FSHADE="100" CH="How can the alteration of Na"/>
+                <ITEXT FONT="DejaVu Sans Book" FONTSIZE="38" FEATURES="inherit subscript" FCOLOR="soft red" FSHADE="100" CH="V"/>
+                <ITEXT FONT="DejaVu Sans Book" FONTSIZE="38" FCOLOR="soft red" FSHADE="100" CH="1.1 gating properties   promote potassium build-up and CSD, ultimately inducing migraine attacks?"/>
+                <para PARENT="Body"/>
+                <para/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="210.693228346457" YPOS="1466.42" OwnPage="0" ItemID="1495214090" PTYPE="6" WIDTH="1028.87921259843" HEIGHT="233.687086614174" FRTYPE="0" CLIPEDIT="1" PWIDTH="1" PCOLOR2="Black" PLINEART="1" path="M0 0 L1028.88 0 L1028.88 233.687 L0 233.687 L0 0 Z" copath="M0 0 L1028.88 0 L1028.88 233.687 L0 233.687 L0 0 Z" gXpos="210.693228346457" gYpos="1466.42" gWidth="0" gHeight="0" LAYER="1"/>
+        <PAGEOBJECT XPOS="220.008188976373" YPOS="1796.50488188976" OwnPage="0" ItemID="1495217642" PTYPE="4" WIDTH="1000.06299212599" HEIGHT="83.772283464571" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="0" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L1000.06 0 L1000.06 83.7723 L0 83.7723 L0 0 Z" copath="M0 0 L1000.06 0 L1000.06 83.7723 L0 83.7723 L0 0 Z" gXpos="745.15326735533" gYpos="2998.09568157189" gWidth="1031.56188416772" gHeight="1325.75244094488" LAYER="1" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle/>
+                <ITEXT FONT="DejaVu Sans Book" FONTSIZE="32" CH="                                       "/>
+                <para PARENT="Body"/>
+                <ITEXT CH="• Recordings in the "/>
+                <ITEXT FONT="DejaVu Sans Book" CH="axon"/>
+                <ITEXT CH=" of "/>
+                <ITEXT FONT="DejaVu Sans Book" CH="fast-spiking inhibitory neurons"/>
+                <ITEXT CH=" (PV+ basket cells) by Hu et al."/>
+                <ITEXT FEATURES="inherit superscript" CH="6"/>
+                <ITEXT CH=":"/>
+                <para PARENT="Body"/>
+                <para PARENT="Body"/>
+                <para PARENT="Body"/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="260.486929133859" YPOS="1885.01385826771" OwnPage="0" ItemID="1495445834" PTYPE="4" WIDTH="619.562834645669" HEIGHT="83.772283464571" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="0" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L619.563 0 L619.563 83.7723 L0 83.7723 L0 0 Z" copath="M0 0 L619.563 0 L619.563 83.7723 L0 83.7723 L0 0 Z" gXpos="785.632007512815" gYpos="3086.60465794984" gWidth="1031.56188416772" gHeight="1325.75244094488" LAYER="1" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle/>
+                <ITEXT FONT="DejaVu Sans Book" FONTSIZE="32" CH="                                       "/>
+                <para PARENT="Body"/>
+                <ITEXT CH="- Surprisingly "/>
+                <ITEXT FONT="DejaVu Sans Book" CH="low metabolic cost"/>
+                <ITEXT CH=" per spike, thanks to small current overlap."/>
+                <para PARENT="Body"/>
+                <para PARENT="Body"/>
+                <para PARENT="Body"/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="263.182677165355" YPOS="1972.29259842519" OwnPage="0" ItemID="1495497386" PTYPE="4" WIDTH="616.867086614173" HEIGHT="136.502362204731" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="0" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L616.867 0 L616.867 136.502 L0 136.502 L0 0 Z" copath="M0 0 L616.867 0 L616.867 136.502 L0 136.502 L0 0 Z" gXpos="788.327755544311" gYpos="3173.8833981073" gWidth="1031.56188416772" gHeight="1325.75244094488" LAYER="1" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle/>
+                <ITEXT FONT="DejaVu Sans Book" FONTSIZE="32" CH="                                       "/>
+                <para PARENT="Body"/>
+                <ITEXT CH="- "/>
+                <ITEXT FONT="DejaVu Sans Book" CH="Conductance-based model"/>
+                <ITEXT CH=" capturing this behavior (Wang-Buzsáki model"/>
+                <ITEXT FEATURES="inherit superscript" CH="7"/>
+                <ITEXT CH=", with gating dynamics fitted to voltage-clamp data)."/>
+                <para PARENT="Body"/>
+                <para PARENT="Body"/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="922.886929133859" YPOS="1871.4557480315" OwnPage="0" ItemID="1495659402" PTYPE="2" WIDTH="317.185511811024" HEIGHT="220.172598425198" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="0.0863089828057208" LOCALSCY="0.0863089828057208" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="0" RATIO="1" Pagenumber="0" PFILE="images/overlap_Na_K.png" PRFILE="sRGB display profile (ICC v2.2)" IRENDER="0" EMBEDDED="0" path="M0 0 L317.186 0 L317.186 220.173 L0 220.173 L0 0 Z" copath="M0 0 L317.186 0 L317.186 220.173 L0 220.173 L0 0 Z" gXpos="922.886929133859" gYpos="1871.4557480315" gWidth="0" gHeight="0" LAYER="1" NEXTITEM="-1" BACKITEM="-1"/>
+        <PAGEOBJECT XPOS="220.028031496058" YPOS="2128.17826771652" OwnPage="0" ItemID="1495654250" PTYPE="4" WIDTH="1000.06299212599" HEIGHT="83.772283464571" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="0" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L1000.06 0 L1000.06 83.7723 L0 83.7723 L0 0 Z" copath="M0 0 L1000.06 0 L1000.06 83.7723 L0 83.7723 L0 0 Z" gXpos="745.173109875015" gYpos="3329.76906739864" gWidth="1031.56188416772" gHeight="1325.75244094488" LAYER="1" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle/>
+                <ITEXT FONT="DejaVu Sans Book" FONTSIZE="32" CH="                                       "/>
+                <para PARENT="Body"/>
+                <ITEXT CH="• We "/>
+                <ITEXT FONT="DejaVu Sans Book" CH="implement the mutation"/>
+                <ITEXT CH=" in this model with a "/>
+                <ITEXT FONT="DejaVu Sans Book" CH="shift of the sodium inactivation curve"/>
+                <ITEXT CH=", as observed experimentally"/>
+                <ITEXT FEATURES="inherit superscript" CH="4"/>
+                <ITEXT CH="."/>
+                <para PARENT="Body"/>
+                <para PARENT="Body"/>
+                <para PARENT="Body"/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="228.512125984252" YPOS="2220.13984251969" OwnPage="0" ItemID="1495737418" PTYPE="2" WIDTH="460" HEIGHT="252" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" Pagenumber="0" PFILE="images/modeling_mutation.eps" PRFILE="sRGB display profile (ICC v2.2)" IRENDER="0" EMBEDDED="0" path="M0 0 L460 0 L460 252 L0 252 L0 0 Z" copath="M0 0 L460 0 L460 252 L0 252 L0 0 Z" gXpos="228.512125984252" gYpos="2220.13984251969" gWidth="0" gHeight="0" LAYER="1" NEXTITEM="-1" BACKITEM="-1"/>
+    </DOCUMENT>
+</SCRIBUSUTF8NEW>
