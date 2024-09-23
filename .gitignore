@@ -5,3 +5,5 @@ py/output/*
 figs/*
 output_wang/*
 output_wang_cressman/*
+*.DS_Store
+*autosave*
