@@ -13,7 +13,7 @@ from dataclasses import dataclass
 from brian2 import mV
 
 FIG_DIR = "../figs/prc"
-LOG = "../figs/prc.log"
+LOG = "../figs/prc/prc.log"
 
 @dataclass
 class InitState:
@@ -108,7 +108,7 @@ def main():
         f.write("")
 
     # Load model
-    model_name = "wang_buzsaki_hu"
+    model_name = "wang_buzsaki_hu_mut"
     path = f"../cfg/wang/{model_name}.json"
     with open(path, "r") as mp:
         model = json.load(mp)
