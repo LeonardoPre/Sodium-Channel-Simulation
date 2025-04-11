@@ -3,8 +3,8 @@ import brianutils
 import brian2 as b2
 import os
 import matplotlib.pyplot as plt
-import autoutils
-import auto
+#import autoutils
+#import auto
 import pickle
 import numpy as np
 import os
@@ -12,9 +12,9 @@ import re
 import seaborn as sns
 
 # from scipy.signal import find_peaks
-from utils import auto_helper
+#from utils import auto_helper
 from contextlib import contextmanager
-from json_auto_helper import generic_neuron_from_json, get_expressions_and_ss
+#from json_auto_helper import generic_neuron_from_json, get_expressions_and_ss
 
 plt.rcParams.update({
     'legend.frameon': False})
@@ -335,121 +335,121 @@ def m_inf_mut(v):
     return alpha_m/(alpha_m+beta_m)
 
 
-def create_autofiles(json_path, bif_par: str, auto_dir, params_bif, mut_val: float = None):
-    # mutval bigger than 0
+# def create_autofiles(json_path, bif_par: str, auto_dir, params_bif, mut_val: float = None):
+#     # mutval bigger than 0
 
-    neuron_snap = generic_neuron_from_json(
-        json_path, strIapp=bif_par, mut_par=mut_val)
+#     neuron_snap = generic_neuron_from_json(
+#         json_path, strIapp=bif_par, mut_par=mut_val)
 
-    # neuron_snap.p["mut_fac"] = mut_val
+#     # neuron_snap.p["mut_fac"] = mut_val
 
-    print(neuron_snap)
-    # bifurcation parameters for auto (without physical units)
-    params_auto_bif = {bif_par: float(re.findall(
-        r"[-+]?\d*\.\d+|[-+]?\d+", params_bif[bif_par])[0])}
-    print(params_auto_bif)
-    # extract information useful to create auto files (variable names, right hand side of differential equation, ...)
-    var, rhs, spike_criterion, jac, inits_for_auto = get_expressions_and_ss(
-        neuron_snap, params_bif, params_auto_bif, bif_par, mut_val)
-    with temp_chdir(auto_dir):
-        unames, parnames = autoutils.writeFP(
-            f"wang_{bif_par}", bifpar=params_auto_bif, rhs=rhs, var=var, bc=[], ic=[])
-    return unames, parnames, inits_for_auto, params_auto_bif
-
-
-def run_auto(bif_par, output_dir_auto, model="wang", model_path="../cfg/wang_buzsaki_hu.json", bif_par_val: str = "0.0 * uA / (cm ** 2)") -> tuple[str, str, str]:
-    unames, parnames, inits_for_auto, params_auto_bif = create_autofiles(
-        model_path, bif_par, output_dir_auto, {bif_par: bif_par_val})
-
-    fname_eq_fwd = f'{model}_branch_eq_fwd'
-    fname_eq_bwd = f'{model}_branch_eq_bwd'
-    fname_lc = f'{model}_branch_lc'
-
-    with temp_chdir(output_dir_auto):
-        print("forward\n")
-        branch_eq_fwd = auto.run(inits_for_auto, PAR=params_auto_bif,
-                                 e=f"wang_{bif_par}", c=f"wang_{bif_par}", parnames=parnames, unames=unames,
-                                 ICP=[bif_par],
-                                 ILP=1,
-                                 NMX=10000,
-                                 NPR=1000)
-        auto.sv(branch_eq_fwd, fname_eq_fwd)
-        print("\n")
-        print("backward\n")
-        branch_eq_bwd = auto.run(inits_for_auto, PAR=params_auto_bif,
-                                 e=f"wang_{bif_par}", c=f"wang_{bif_par}", parnames=parnames, unames=unames,
-                                 DS="-",
-                                 ICP=[bif_par],
-                                 ILP=1,
-                                 NMX=10000,
-                                 NPR=100,
-                                 UZSTOP={1: 0})
-        auto.sv(branch_eq_bwd, fname_eq_bwd)
-        print("\nLimit cycles\n")
-        # branch of limit cycles: start from the Hopf bifurcation
-        # important AUTO parameters here are: IRS, ICP, IPS and IPLT."K_i": "158.0 * mM - Na_i",
-        branch_lc = auto.run(s=f'{model}_branch_eq_fwd', IRS='HB2',
-                             e=f"wang_{bif_par}", c=f"wang_{bif_par}", parnames=parnames, unames=unames,
-                             ICP=[bif_par, 'period'], IPS=2, IPLT=-1,
-                             NTST=300, DS=0.1,
-                             ILP=1,
-                             NMX=10000,
-                             NPR=1000, STOP="LP23")
-
-        auto.sv(branch_lc, fname_lc)
-        return fname_eq_fwd, fname_eq_bwd, fname_lc
+#     print(neuron_snap)
+#     # bifurcation parameters for auto (without physical units)
+#     params_auto_bif = {bif_par: float(re.findall(
+#         r"[-+]?\d*\.\d+|[-+]?\d+", params_bif[bif_par])[0])}
+#     print(params_auto_bif)
+#     # extract information useful to create auto files (variable names, right hand side of differential equation, ...)
+#     var, rhs, spike_criterion, jac, inits_for_auto = get_expressions_and_ss(
+#         neuron_snap, params_bif, params_auto_bif, bif_par, mut_val)
+#     with temp_chdir(auto_dir):
+#         unames, parnames = autoutils.writeFP(
+#             f"wang_{bif_par}", bifpar=params_auto_bif, rhs=rhs, var=var, bc=[], ic=[])
+#     return unames, parnames, inits_for_auto, params_auto_bif
 
 
-def run_auto_both(bif_par, output_dir_auto, model="wang", model_path="../cfg/wang_buzsaki_hu.json", bif_par_val: str = "0.0 * uA / (cm ** 2)") -> tuple[str, str, str, str]:
-    unames, parnames, inits_for_auto, params_auto_bif = create_autofiles(
-        model_path, bif_par, output_dir_auto, {bif_par: bif_par_val})
+# def run_auto(bif_par, output_dir_auto, model="wang", model_path="../cfg/wang_buzsaki_hu.json", bif_par_val: str = "0.0 * uA / (cm ** 2)") -> tuple[str, str, str]:
+#     unames, parnames, inits_for_auto, params_auto_bif = create_autofiles(
+#         model_path, bif_par, output_dir_auto, {bif_par: bif_par_val})
 
-    fname_eq_fwd = f'{model}_branch_eq_fwd'
-    fname_eq_bwd = f'{model}_branch_eq_bwd'
-    fname_lc_1 = f'{model}_branch_lc_1'
-    fname_lc_2 = f'{model}_branch_lc_2'
+#     fname_eq_fwd = f'{model}_branch_eq_fwd'
+#     fname_eq_bwd = f'{model}_branch_eq_bwd'
+#     fname_lc = f'{model}_branch_lc'
 
-    with temp_chdir(output_dir_auto):
-        print("forward\n")
-        branch_eq_fwd = auto.run(inits_for_auto, PAR=params_auto_bif,
-                                 e=f"wang_{bif_par}", c=f"wang_{bif_par}", parnames=parnames, unames=unames,
-                                 ICP=[bif_par],
-                                 ILP=1,
-                                 NMX=10000,
-                                 NPR=1000)
-        auto.sv(branch_eq_fwd, fname_eq_fwd)
-        print("\n")
-        print("backward\n")
-        branch_eq_bwd = auto.run(inits_for_auto, PAR=params_auto_bif,
-                                 e=f"wang_{bif_par}", c=f"wang_{bif_par}", parnames=parnames, unames=unames,
-                                 DS="-",
-                                 ICP=[bif_par],
-                                 ILP=1,
-                                 NMX=10000,
-                                 NPR=100,
-                                 UZSTOP={1: 0})
-        auto.sv(branch_eq_bwd, fname_eq_bwd)
-        print("\nLimit cycle HB2\n")
-        # branch of limit cycles: start from the Hopf bifurcation
-        # important AUTO parameters here are: IRS, ICP, IPS and IPLT."K_i": "158.0 * mM - Na_i",
-        branch_lc_1 = auto.run(s=f'{model}_branch_eq_fwd', IRS='HB2',
-                               e=f"wang_{bif_par}", c=f"wang_{bif_par}", parnames=parnames, unames=unames,
-                               ICP=[bif_par, 'period'], IPS=2, IPLT=-1,
-                               NTST=300, DS=0.1,
-                               ILP=1,
-                               NMX=10000,
-                               NPR=1000, STOP="LP23")
+#     with temp_chdir(output_dir_auto):
+#         print("forward\n")
+#         branch_eq_fwd = auto.run(inits_for_auto, PAR=params_auto_bif,
+#                                  e=f"wang_{bif_par}", c=f"wang_{bif_par}", parnames=parnames, unames=unames,
+#                                  ICP=[bif_par],
+#                                  ILP=1,
+#                                  NMX=10000,
+#                                  NPR=1000)
+#         auto.sv(branch_eq_fwd, fname_eq_fwd)
+#         print("\n")
+#         print("backward\n")
+#         branch_eq_bwd = auto.run(inits_for_auto, PAR=params_auto_bif,
+#                                  e=f"wang_{bif_par}", c=f"wang_{bif_par}", parnames=parnames, unames=unames,
+#                                  DS="-",
+#                                  ICP=[bif_par],
+#                                  ILP=1,
+#                                  NMX=10000,
+#                                  NPR=100,
+#                                  UZSTOP={1: 0})
+#         auto.sv(branch_eq_bwd, fname_eq_bwd)
+#         print("\nLimit cycles\n")
+#         # branch of limit cycles: start from the Hopf bifurcation
+#         # important AUTO parameters here are: IRS, ICP, IPS and IPLT."K_i": "158.0 * mM - Na_i",
+#         branch_lc = auto.run(s=f'{model}_branch_eq_fwd', IRS='HB2',
+#                              e=f"wang_{bif_par}", c=f"wang_{bif_par}", parnames=parnames, unames=unames,
+#                              ICP=[bif_par, 'period'], IPS=2, IPLT=-1,
+#                              NTST=300, DS=0.1,
+#                              ILP=1,
+#                              NMX=10000,
+#                              NPR=1000, STOP="LP23")
 
-        auto.sv(branch_lc_1, fname_lc_1)
+#         auto.sv(branch_lc, fname_lc)
+#         return fname_eq_fwd, fname_eq_bwd, fname_lc
 
-        print("\nLimit cycles HB1\n")
-        branch_lc_2 = auto.run(s=f'{model}_branch_eq_fwd', IRS='HB1',
-                               e=f"wang_{bif_par}", c=f"wang_{bif_par}", parnames=parnames, unames=unames,
-                               ICP=[bif_par, 'period'], IPS=2, IPLT=-1,
-                               NTST=300, DS=0.1,
-                               ILP=1,
-                               NMX=10000,
-                               NPR=1000, STOP="LP23", UZSTOP={1: 0})
-        auto.sv(branch_lc_2, fname_lc_2)
 
-        return fname_eq_fwd, fname_eq_bwd, fname_lc_1, fname_lc_2
+# def run_auto_both(bif_par, output_dir_auto, model="wang", model_path="../cfg/wang_buzsaki_hu.json", bif_par_val: str = "0.0 * uA / (cm ** 2)") -> tuple[str, str, str, str]:
+#     unames, parnames, inits_for_auto, params_auto_bif = create_autofiles(
+#         model_path, bif_par, output_dir_auto, {bif_par: bif_par_val})
+
+#     fname_eq_fwd = f'{model}_branch_eq_fwd'
+#     fname_eq_bwd = f'{model}_branch_eq_bwd'
+#     fname_lc_1 = f'{model}_branch_lc_1'
+#     fname_lc_2 = f'{model}_branch_lc_2'
+
+#     with temp_chdir(output_dir_auto):
+#         print("forward\n")
+#         branch_eq_fwd = auto.run(inits_for_auto, PAR=params_auto_bif,
+#                                  e=f"wang_{bif_par}", c=f"wang_{bif_par}", parnames=parnames, unames=unames,
+#                                  ICP=[bif_par],
+#                                  ILP=1,
+#                                  NMX=10000,
+#                                  NPR=1000)
+#         auto.sv(branch_eq_fwd, fname_eq_fwd)
+#         print("\n")
+#         print("backward\n")
+#         branch_eq_bwd = auto.run(inits_for_auto, PAR=params_auto_bif,
+#                                  e=f"wang_{bif_par}", c=f"wang_{bif_par}", parnames=parnames, unames=unames,
+#                                  DS="-",
+#                                  ICP=[bif_par],
+#                                  ILP=1,
+#                                  NMX=10000,
+#                                  NPR=100,
+#                                  UZSTOP={1: 0})
+#         auto.sv(branch_eq_bwd, fname_eq_bwd)
+#         print("\nLimit cycle HB2\n")
+#         # branch of limit cycles: start from the Hopf bifurcation
+#         # important AUTO parameters here are: IRS, ICP, IPS and IPLT."K_i": "158.0 * mM - Na_i",
+#         branch_lc_1 = auto.run(s=f'{model}_branch_eq_fwd', IRS='HB2',
+#                                e=f"wang_{bif_par}", c=f"wang_{bif_par}", parnames=parnames, unames=unames,
+#                                ICP=[bif_par, 'period'], IPS=2, IPLT=-1,
+#                                NTST=300, DS=0.1,
+#                                ILP=1,
+#                                NMX=10000,
+#                                NPR=1000, STOP="LP23")
+
+#         auto.sv(branch_lc_1, fname_lc_1)
+
+#         print("\nLimit cycles HB1\n")
+#         branch_lc_2 = auto.run(s=f'{model}_branch_eq_fwd', IRS='HB1',
+#                                e=f"wang_{bif_par}", c=f"wang_{bif_par}", parnames=parnames, unames=unames,
+#                                ICP=[bif_par, 'period'], IPS=2, IPLT=-1,
+#                                NTST=300, DS=0.1,
+#                                ILP=1,
+#                                NMX=10000,
+#                                NPR=1000, STOP="LP23", UZSTOP={1: 0})
+#         auto.sv(branch_lc_2, fname_lc_2)
+
+#         return fname_eq_fwd, fname_eq_bwd, fname_lc_1, fname_lc_2
