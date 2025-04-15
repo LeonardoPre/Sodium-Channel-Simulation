@@ -11,7 +11,7 @@ import os
 import re
 import seaborn as sns
 
-# from scipy.signal import find_peaks
+from scipy.signal import find_peaks
 #from utils import auto_helper
 from contextlib import contextmanager
 #from json_auto_helper import generic_neuron_from_json, get_expressions_and_ss
@@ -47,7 +47,7 @@ class Metrics:
         self.path = path
 
         # let matplotlib use TeX
-        plt.rcParams['text.usetex'] = True
+        #plt.rcParams['text.usetex'] = True
 
     def _save_fig(self, fig, filename):
         if self.mutation:
@@ -172,7 +172,7 @@ class Metrics:
         return round(integral/integral_until_peak, 2)
 
     def charge_seperation(self, x_limits, ax=None, fig=None, xticks=None, y_limits=None, yticks=None):
-        plt.rcParams['text.usetex'] = True
+        #plt.rcParams['text.usetex'] = True
         t = np.array(self.solution["t"])
         i_na = np.array(self.solution["I_Na"].flatten())
         i_k = np.array(self.solution["I_K"].flatten())
