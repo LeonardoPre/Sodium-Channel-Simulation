@@ -215,7 +215,8 @@ class Metrics:
 
         shared_area = np.trapz(shared, t_subset)
         area_non_overlap = area_na - shared_area
-        return round(area_non_overlap/area_na, 2)
+        #return round(area_non_overlap/area_na, 2)
+        return area_non_overlap/area_na, 2
 
     @staticmethod
     def _dist(a, b):
