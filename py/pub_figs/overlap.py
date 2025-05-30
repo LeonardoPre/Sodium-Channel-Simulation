@@ -17,7 +17,7 @@ from load_model import Model
 # FIG_DIR = os.path.join(SCRIPT_DIR, "../../poster/images/")
 FIG_DIR = "../../poster/images/"
 FIG_NAME = "trace.eps"
-TIME_SPAN = 0.0025 # Default time span for x-axis zoom
+TIME_SPAN = 0.0015 # Default time span for x-axis zoom
 MAJ_TICK_WIDTH = 2 # Major tick width for plot styling
 
 # --- Helper Functions ---
@@ -123,8 +123,8 @@ def generate_overlap_plot(axes, solution_wt_data, solution_mut_data):
     configure_trace_panel(
         ax_voltage_wt, ax_current_wt,
         title_parts=[r"Wild type", r"($\lambda=0$)"],
-        time_start=0.157, # Specific time window for WT
-        current_ylim=[-4, 27],
+        time_start=0.1657, # Specific time window for WT
+        current_ylim=[-4, 20],
         is_wt_panel=True,
         show_yticklabels_voltage=True,
         show_yticklabels_current=True
@@ -135,8 +135,8 @@ def generate_overlap_plot(axes, solution_wt_data, solution_mut_data):
     configure_trace_panel(
         ax_voltage_mut, ax_current_mut,
         title_parts=[r"FHM-3 mutation", r"($\lambda=1$)"],
-        time_start=0.1615, # Specific time window for MUT
-        current_ylim=[-27, 4],
+        time_start=0.16, # Specific time window for MUT
+        current_ylim=[-25, 4],
         is_wt_panel=False,
         show_yticklabels_voltage=False,
         show_yticklabels_current=False
