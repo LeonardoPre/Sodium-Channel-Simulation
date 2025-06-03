@@ -1,0 +1,39 @@
+{
+  "ode": [
+    "C_m*dv/dt = I_app - gL*(v-EL) - gK*n**4*(v-EK) - gNa*h*m**3*(v-ENa)",
+    "dm/dt = am*(1-m)-bm*m",
+    "dh/dt = (h_inf-h)/tau_h",
+    "dn/dt = an*(1-n)-bn*n"
+  ],
+  "definitions": {},
+  "init_states": {
+    "v": "-60 * mV",
+    "m": "0.1",
+    "h": "0.6",
+    "n": "0.6"
+  },
+  "functions": {
+    "an": "0.01*(10.0-v/mV)/(exp((10.0-v/mV)/10.0)-1)",
+    "bn": "0.125*exp(-v/mV/80.0)",
+    "am": "0.1*(25.0-v/mV)/(exp((25.0-v/mV)/10.0)-1)",
+    "bm": "4.0*exp(-v/mV/18.0)",
+    "ah": "0.07*exp(-(v-10*mV*mut_fac)/mV/20.0)",
+    "bh": "1.0/(exp((30.0-(v-10*mV*mut_fac)/mV)/10.0)+1)",
+    "ah_tau": "0.07*exp(-v/mV/20.0)",
+    "bh_tau": "1.0/(exp((30.0-v/mV)/10.0)+1)",
+    "h_inf": "ah/(ah + bh) * (1 - 0.15*mut_fac) + 0.15*mut_fac",
+    "tau_h": "1/(ah_tau+bh_tau)"
+  },
+  "parameters": {
+    "I_app": "0 * uA / (cm ** 2)",
+    "mut_fac": "0",
+    "gNa": "(120 * (mS/cm2))",
+    "gK": "(36 * (mS/cm2))",
+    "gL": "(0.3 * (mS/cm2))",
+    "ENa": "115 * mV",
+    "EK": "-12 * mV",
+    "EL": "10.6 * mV",
+    "C_m": "(1*(ufarad/cm2))"
+  },
+  "comments": {}
+}
