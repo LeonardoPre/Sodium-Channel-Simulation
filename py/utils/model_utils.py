@@ -3,8 +3,8 @@ import brianutils
 import brian2 as b2
 import os
 import matplotlib.pyplot as plt
-#import autoutils
-#import auto
+# import autoutils
+# import auto
 import pickle
 import numpy as np
 import os
@@ -12,9 +12,9 @@ import re
 import seaborn as sns
 
 from scipy.signal import find_peaks
-#from utils import auto_helper
+# from utils import auto_helper
 from contextlib import contextmanager
-#from json_auto_helper import generic_neuron_from_json, get_expressions_and_ss
+# from json_auto_helper import generic_neuron_from_json, get_expressions_and_ss
 
 plt.rcParams.update({
     'legend.frameon': False})
@@ -47,7 +47,7 @@ class Metrics:
         self.path = path
 
         # let matplotlib use TeX
-        #plt.rcParams['text.usetex'] = True
+        # plt.rcParams['text.usetex'] = True
 
     def _save_fig(self, fig, filename):
         if self.mutation:
@@ -172,7 +172,7 @@ class Metrics:
         return round(integral/integral_until_peak, 2)
 
     def charge_seperation(self, x_limits, ax=None, fig=None, xticks=None, y_limits=None, yticks=None):
-        #plt.rcParams['text.usetex'] = True
+        # plt.rcParams['text.usetex'] = True
         t = np.array(self.solution["t"])
         i_na = np.array(self.solution["I_Na"].flatten())
         i_k = np.array(self.solution["I_K"].flatten())
@@ -215,7 +215,7 @@ class Metrics:
 
         shared_area = np.trapz(shared, t_subset)
         area_non_overlap = area_na - shared_area
-        #return round(area_non_overlap/area_na, 2)
+        # return round(area_non_overlap/area_na, 2)
         return area_non_overlap/area_na, 2
 
     @staticmethod
