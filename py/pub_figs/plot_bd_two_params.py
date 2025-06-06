@@ -1,4 +1,5 @@
 from utils import auto_helper
+from utils import plot_helper
 import matplotlib.pyplot as plt
 import os
 import sys
@@ -56,3 +57,14 @@ def do_plot(ax):
     ax.set_xticks([1, 1.5, 2, 2.5])
     ax.legend(
         *[*zip(*{l: h for h, l in zip(*ax.get_legend_handles_labels())}.items())][::-1], frameon=0)
+
+    # show intermediate cases
+    ax.axhline(y=0.22, color="gray", linestyle=':', zorder=-10, xmax=0.75)
+    ax.axhline(y=0.232, color="gray", linestyle=':', zorder=-10, xmax=0.75)
+    ax.axhline(y=0.24, color="gray", linestyle=':', zorder=-10, xmax=0.75)
+    plot_helper.annotate_blended(ax, r"$\lambda=0.22$", [
+        0.75, 0.22], xtrans=ax.transAxes, ytrans=ax.transData, verticalalignment='center', fontsize=9)
+    plot_helper.annotate_blended(ax, r"$\lambda=0.232$", [
+        0.75, 0.232], xtrans=ax.transAxes, ytrans=ax.transData, verticalalignment='center', fontsize=9)
+    plot_helper.annotate_blended(ax, r"$\lambda=0.24$", [
+        0.75, 0.24], xtrans=ax.transAxes, ytrans=ax.transData, verticalalignment='center', fontsize=9)

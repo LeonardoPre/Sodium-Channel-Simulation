@@ -82,3 +82,21 @@ def align_labels(fig, shift=-0.08, x=0, y=0, axs=None):
             ax.yaxis.set_label_coords(x=shift_cor_y, y=0.5)
         if x:
             ax.xaxis.set_label_coords(x=0.5, y=shift_cor_x)
+
+
+def annotate_blended(ax, text, xy, xtrans=None, ytrans=None, **kwargs):
+    from matplotlib.transforms import blended_transform_factory
+    if (xtrans is None):
+        xtrans = ax.transAxes
+    if (ytrans is None):
+        ytrans = ax.transAxes
+    trans = blended_transform_factory(x_transform=xtrans, y_transform=ytrans)
+    args = dict()
+    args.update(**kwargs)
+    return ax.annotate(text, xy, xycoords=trans, **args)
+
+
+def my_legend(ax, **kwargs):
+    handles, labels = [
+        *zip(*{l: h for h, l in zip(*ax.get_legend_handles_labels())}.items())][::-1]
+    ax.legend(handles, labels, **kwargs)
