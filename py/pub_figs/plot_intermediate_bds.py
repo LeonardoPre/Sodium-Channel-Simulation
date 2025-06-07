@@ -37,9 +37,9 @@ def my_plot_only_bd(ax, run, runs_to_plot, var_idx=0, do_inset=False, LC_fold=Fa
         ax, LC_fold_run_name, var_idx=var_idx, directory=AUTODIR, index=1, LC_fold_label=LC_fold_label, linewidth=lw)
     if SNIC:
         auto_helper.plot_one_special_point(
-            ax, AUTODIR, runs_to_plot[2], 0, 'MX1', 'SNIC', label_legend=None, linewidth=lw_dot)
+            ax, AUTODIR, runs_to_plot[2], 0, 'UZ1', 'SNIC', label_legend=None, linewidth=lw_dot)
         auto_helper.plot_one_special_point(
-            ax, AUTODIR, runs_to_plot[2], -1, 'MX1', 'SNIC', label_legend="SNIC", linewidth=lw_dot)
+            ax, AUTODIR, runs_to_plot[2], -1, 'UZ1', 'SNIC', label_legend="SNIC", linewidth=lw_dot)
     if bigHOM:
         auto_helper.plot_one_special_point(
             ax, AUTODIR, runs_to_plot[2], 0, 'UZ1', 'big HOM', label_legend=None, linewidth=lw_dot)
@@ -90,5 +90,5 @@ def do_plot_3(ax, mut_factor):
     runs_to_plot = [f'{MODEL_NAME}_{mut_factor}_branch_eq_fwd', f'{MODEL_NAME}_{mut_factor}_branch_eq_bwd',
                     f'{MODEL_NAME}_{mut_factor}_branch_lc', f'{MODEL_NAME}_{mut_factor}_branch_lc_2']
     my_plot_only_bd(ax, mut_factor, runs_to_plot, bigHOM=True, HOM=True,
-                    LC_fold_run_name=f'{MODEL_NAME}_{mut_factor}_branch_lc', LC_fold_label="UZ1")
+                    LC_fold_run_name=f'{MODEL_NAME}_{mut_factor}_branch_lc', LC_fold_label="LP1")
     plot_helper.my_legend(ax, loc=[0.25, 0.42])
