@@ -37,6 +37,12 @@ def do_plot_basic(ax):
                             0, 6], color=auto_helper.colors_bif['HOM'], label='small HOM')
     plot_codim_2_bd_diagram(ax, directory=AUTODIR, run_name='branch_big_hom', var_idxs=[
                             0, 6], color="seagreen", label='big HOM')
+    plot_codim_2_bd_diagram(ax, directory=AUTODIR, run_name='branch_snic', var_idxs=[
+                            0, 6], color=auto_helper.colors_bif['SNIC'], label='SNIC', lw=2.5)
+    auto_helper.plot_one_special_point(
+        ax, AUTODIR, 'branch_small_hom', 4, 'UZ1', 'SNL', label_legend="SNL", linewidth=2)
+    auto_helper.plot_one_special_point(
+        ax, AUTODIR, 'branch_big_hom', 4, 'UZ1', 'SNL', label_legend="SNL", linewidth=2)
 
 
 def do_plot(ax):
@@ -46,10 +52,10 @@ def do_plot(ax):
     ax.set_yticks([0.7, 0.8, 0.9])
 
     # inset
-    inset_bounds = [0.5, 0.46, 0.5, 0.45]
+    inset_bounds = [0.35, 0.46, 0.65, 0.45]
     ax_inset = ax.inset_axes(inset_bounds)
     do_plot_basic(ax_inset)
-    ax_inset.set_xlim([1, 1.9])
+    ax_inset.set_xlim([1.1, 1.9])
     ax_inset.set_ylim([0.72, 0.78])
     # ax_inset.set_xticks([])
     ax_inset.set_yticks([])

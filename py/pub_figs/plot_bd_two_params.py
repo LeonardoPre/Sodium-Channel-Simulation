@@ -44,7 +44,7 @@ def do_plot(ax):
     auto_helper.plot_snic_two_snl(ax, AUTODIR, "branch_fold_fwd",
                                   4, 1.1, 1.22, 0.229, 0.235, color="C6", label="SNIC")
     auto_helper.plot_snic_two_snl(
-        ax, AUTODIR, "branch_fold_fwd", 4, 1.1, 1.22, 0.229, 0.235, color="C6", lw=3)
+        ax, AUTODIR, "branch_fold_fwd", 4, 1.1, 1.22, 0.229, 0.235, color="C6", lw=2.5)
 
     auto_helper.plot_one_special_point(
         ax, AUTODIR, 'branch_small_hom', 4, 'MX1', 'SNL', label_legend="SNL", linewidth=2)
