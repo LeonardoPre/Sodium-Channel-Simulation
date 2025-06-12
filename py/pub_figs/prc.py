@@ -194,7 +194,7 @@ def plot_prc(ax, phase_resets, timestamps, T):
     # print(phase_resets)
     # print(timestamps)   
 
-@cache
+# @cache
 def plot_main(axes):
     eqs_wt, params_wt, functions_wt, inits_wt = load_json("wang_buzsaki_hu")
     eqs_mut, params_mut, functions_mut, inits_mut = load_json("wang_buzsaki_hu_mut")
@@ -231,11 +231,11 @@ def plot_main(axes):
     for ax in axes:
         ax.set_xlabel("phase")
 
-        # Add subcaption A and B
-        anchored_text_A = AnchoredText("A", loc="upper left", frameon=False, pad=0.4, borderpad=0.5)
-        anchored_text_B = AnchoredText("B", loc="upper left", frameon=False, pad=0.4, borderpad=0.5)
-        axes[0].add_artist(anchored_text_A)
-        axes[1].add_artist(anchored_text_B)
+        # # Add subcaption A and B
+        # anchored_text_A = AnchoredText("A", loc="upper left", frameon=False, pad=0.4, borderpad=0.5)
+        # anchored_text_B = AnchoredText("B", loc="upper left", frameon=False, pad=0.4, borderpad=0.5)
+        # axes[0].add_artist(anchored_text_A)
+        # axes[1].add_artist(anchored_text_B)
     axes[0].set_ylabel(r"iPRC ($\rm mV^{-1}$)")
     axes[0].set_xlim([0, 1])    
     axes[1].set_xticks(np.arange(0, 1.5, 0.5))
@@ -245,5 +245,5 @@ def plot_main(axes):
 
     plot_prc(axes[0], prc_wt, timestamps_wt, T_wt)
     plot_prc(axes[1], prc_mut, timestamps_mut, T_mut)
-    axes[0].set_title(r"Wild type ($\lambda = 0$)")
-    axes[1].set_title(r"Mutation ($\lambda = 1$)")
+    # axes[0].set_title(r"Wild type ($\lambda = 0$)")
+    # axes[1].set_title(r"Mutation ($\lambda = 1$)")
