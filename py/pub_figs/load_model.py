@@ -66,11 +66,12 @@ class Model:
         solution_wt = state_monitor.get_states()
         return solution_wt
     
-    @cached_property
+    @property
     def solution_wt(self):
         return self._get_solution(0)
+        
     
-    @cached_property
+    @property
     def solution_mut(self):
         return self._get_solution(1)
 
