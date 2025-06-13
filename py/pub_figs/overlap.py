@@ -2,6 +2,7 @@ import matplotlib.pyplot as plt
 import seaborn as sns # Used for palette, though not directly in refactored plot functions
 import numpy as np
 import os
+from matplotlib.cm import get_cmap
 
 import brian2 as b2
 from load_model import Model
@@ -24,6 +25,7 @@ MAJ_TICK_WIDTH = 2 # Major tick width for plot styling
 def annotate_blended(ax, text, xy, xtrans=None, ytrans=None, **kwargs):
     """Annotates text on an axis using blended transformations."""
     from matplotlib.transforms import blended_transform_factory
+
     if xtrans is None:
         xtrans = ax.transData
     if ytrans is None:
@@ -42,9 +44,10 @@ def plot_individual_traces(ax_voltage, ax_current, solution, **kwargs):
 
     ax_voltage.plot(time_s, voltage_mv, color="k", **kwargs)
 
-    # Define colors for current traces
-    color_na = "blue"
-    color_k = "red"
+    # Define colors for current traces using viridis colormap
+    viridis = get_cmap("viridis")
+    color_na = viridis(0.2)  # A color from the viridis colormap
+    color_k = viridis(0.8)  # Another color from the viridis colormap
 
     # Ensure current values are 1D numpy arrays
     i_na_values = np.array(solution["I_Na"]).flatten()
