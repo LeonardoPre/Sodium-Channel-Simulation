@@ -55,7 +55,7 @@ def plot_h_infinity(ax, v_values, dhifallah_wt, dhifallah_mut):
     ax.scatter(dhifallah_mut["x"], dhifallah_mut["y"], color=PALETTE[-1],
                alpha=0.9, label=r'$h_{\infty}$ (Dhifallah mut)')
 
-    ax.set_ylabel(r"$h_{\infty}$", size=15)
+    ax.set_ylabel(r"$h_{\infty}$")
     ax.legend(bbox_to_anchor=(1.05, 1), loc='upper right', ncol=2)
     ax.set_xlim([-90, 30])
     ax.set_ylim([0, 1])
@@ -65,9 +65,9 @@ def plot_tau_h(ax, v_values):
     ax.plot(v_values / b2.mV,
             list(map(model_utils.tau_h_mut, v_values)), # Assuming tau_h_mut can be used generally or provide wt if different
             color='black', alpha=0.9, label=r'$\tau_h$')
-    ax.set_ylabel(r"$\tau_{h}$ (ms)", size=15)
-    ax.set_xlabel(r"V (mV)", size=15)
-    ax.legend(loc='center right', ncol=1) # Adjusted ncol for single legend item
+    ax.set_ylabel(r"$\tau_{h}$ (ms)")
+    ax.set_xlabel(r"V (mV)")
+    #ax.legend(loc='center right', ncol=1) # Adjusted ncol for single legend item
 
 def plot_sigmoid(ax):
     """Main function to generate and save the plot."""

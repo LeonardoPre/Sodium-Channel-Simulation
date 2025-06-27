@@ -12,7 +12,10 @@ def voltage_trace(axes, solution_wt, solution_mut):
     ax = axes[0]
     ax.plot(solution_wt["t"]/b2.second, solution_wt["v"]/b2.mV, color=PALETTE[0])
 
+    ax.set_xticks([])
     ax.set_title("Wild-type")
+
+    ax.spines[['bottom']].set_visible(False)  # Hide the bottom spine
     #introduce padding between the two plots
 
     # mutation
@@ -27,8 +30,11 @@ def voltage_trace(axes, solution_wt, solution_mut):
     axes[0].set_ylim(-95, 45)
 
     axes[0].add_patch(red_box)
+    
+    
 
     # Add the rectangle to the mutation plot
     axes[1].add_patch(red_box_2)
     for ax in axes:
         ax.set_xlim(0.15, 0.205)
+        ax.spines[['right', 'top']].set_visible(False)
