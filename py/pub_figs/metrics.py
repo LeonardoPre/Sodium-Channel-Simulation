@@ -354,10 +354,11 @@ def metric_multiple_I_app(metric_func: str, ax: plt.Axes, I_apps: list[float], p
         color_scheme = sns.color_palette("viridis", 2)
         ax.scatter(I_apps, wt_vals, label="WT", marker='o', color=color_scheme[0])
         ax.scatter(I_apps, mut_vals, label="Mut", marker='o', color=color_scheme[1])
-        ax.set_xlabel("I_app (A/m²)")
+        ax.set_xlabel(r"$I_{\rm app}$"+u" (\u00B5A/cm\u00B2)")
         ax.set_xticklabels([tick.get_text().split()[0] for tick in ax.get_xticklabels()])
         #ax.set_ylabel(metric_func.make_title(), fontsize=14)
         ax.legend(frameon=True, edgecolor='black')  # Add a visible box around the legend
+        ax.spines[['right', 'top']].set_visible(False)
         #plt.show()
 
 def na_entry_multiple(ax: plt.Axes, I_apps: list[float], plot: bool = True):

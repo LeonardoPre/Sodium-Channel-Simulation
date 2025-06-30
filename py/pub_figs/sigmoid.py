@@ -56,7 +56,7 @@ def plot_h_infinity(ax, v_values, dhifallah_wt, dhifallah_mut):
                alpha=0.9, label=r'$h_{\infty}$ (Dhifallah mut)')
 
     ax.set_ylabel(r"$h_{\infty}$")
-    ax.legend(bbox_to_anchor=(1.05, 1), loc='upper right', ncol=2)
+    ax.legend(loc='upper right', ncol=1)
     ax.set_xlim([-90, 30])
     ax.set_ylim([0, 1])
 
