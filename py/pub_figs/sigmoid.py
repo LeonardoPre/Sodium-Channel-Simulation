@@ -51,12 +51,12 @@ def plot_h_infinity(ax, v_values, dhifallah_wt, dhifallah_mut):
             color='black', alpha=0.9, label=r'$m_{\infty}$ (all)')
 
     ax.scatter(dhifallah_wt["x"], dhifallah_wt["y"], color=PALETTE[0],
-               alpha=0.9, label=r'$h_{\infty}$ (Dhifallah wt)')
+               alpha=0.9, label=r'$h_{\infty}$')
     ax.scatter(dhifallah_mut["x"], dhifallah_mut["y"], color=PALETTE[-1],
-               alpha=0.9, label=r'$h_{\infty}$ (Dhifallah mut)')
+               alpha=0.9, label=r'$h_{\infty}$')
 
     ax.set_ylabel(r"$h_{\infty}$")
-    ax.legend(loc='upper right', ncol=1)
+    ax.legend(loc='center left', bbox_to_anchor=(1, 0.5))
     ax.set_xlim([-90, 30])
     ax.set_ylim([0, 1])
 
