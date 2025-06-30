@@ -326,7 +326,7 @@ class Metrics:
             if self.path:
                 self._save_fig(fig, "na_charge_to_min")
 
-        return abs(integral/(self._dist(max_v, min_v) * C_m))
+        return abs(integral/(self._dist(max_v, min_v) * C_m))* 1000  # Convert to mC
 
 def metric_multiple_I_app(metric_func: str, ax: plt.Axes, I_apps: list[float], plot: bool = True):
     ratios = []
@@ -356,7 +356,7 @@ def metric_multiple_I_app(metric_func: str, ax: plt.Axes, I_apps: list[float], p
         ax.scatter(I_apps, mut_vals, label="Mut", marker='o', color=color_scheme[1])
         ax.set_xlabel(r"$I_{\rm app}$"+u" (\u00B5A/cm\u00B2)")
         ax.set_xticklabels([tick.get_text().split()[0] for tick in ax.get_xticklabels()])
-        #ax.set_ylabel(metric_func.make_title(), fontsize=14)
+        ax.set_ylabel(metric_func.make_title(), fontsize=18)
         ax.legend(frameon=True, edgecolor='black')  # Add a visible box around the legend
         ax.spines[['right', 'top']].set_visible(False)
         #plt.show()

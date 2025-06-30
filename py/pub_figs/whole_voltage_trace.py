@@ -21,7 +21,7 @@ def voltage_trace(axes, solution_wt, solution_mut):
     # mutation
     ax = axes[1]
     ax.plot(solution_mut["t"]/b2.second, solution_mut["v"]/b2.mV, color=PALETTE[1])
-    ax.set_title("Mutation")
+    ax.set_title("Mutation", y=0.95 )
     # Add a red box around the mutation plot
 
     # Create a rectangle patch

@@ -36,29 +36,50 @@ def load_data(wt_path, mut_path):
         print(f"Error loading data: {e}")
         sys.exit(1)
 
-def plot_h_infinity(ax, v_values, dhifallah_wt, dhifallah_mut):
+def plot_h_infinity(ax, legend_ax, v_values, dhifallah_wt, dhifallah_mut):
     """Plots the h_infinity curves and scatter data."""
     color_ind = 0
+    labels = []
+    handles = []
     for i in np.arange(0, 1.25, 0.25):
         color = PALETTE[color_ind]
-        ax.plot(v_values / b2.mV,
+        p = ax.plot(v_values / b2.mV,
                 list(map(lambda x: model_utils.h_inf_mut(x, i), v_values)),
                 color=color, alpha=0.9, label=rf"$h_{{\infty}}$ ({i:.2f})")
+        labels.append(p[0].get_label())
+        handles.append(p[0])
         color_ind += 1
 
-    ax.plot(v_values / b2.mV,
+    p = ax.plot(v_values / b2.mV,
             list(map(model_utils.m_inf_wt, v_values)),
             color='black', alpha=0.9, label=r'$m_{\infty}$ (all)')
 
-    ax.scatter(dhifallah_wt["x"], dhifallah_wt["y"], color=PALETTE[0],
+    s1 = ax.scatter(dhifallah_wt["x"], dhifallah_wt["y"], color=PALETTE[0],
                alpha=0.9, label=r'$h_{\infty}$')
-    ax.scatter(dhifallah_mut["x"], dhifallah_mut["y"], color=PALETTE[-1],
+    s2 = ax.scatter(dhifallah_mut["x"], dhifallah_mut["y"], color=PALETTE[-1],
                alpha=0.9, label=r'$h_{\infty}$')
 
     ax.set_ylabel(r"$h_{\infty}$")
-    ax.legend(loc='center left', bbox_to_anchor=(1, 0.5))
-    ax.set_xlim([-90, 30])
-    ax.set_ylim([0, 1])
+
+    #legend
+    handles.extend([p[0], s1, s2])
+    labels.extend([h.get_label() for h in handles])
+    legend_ax.legend(
+        handles=handles, 
+        labels=labels, 
+        title=r"${\rm data}^4$", 
+        loc='upper right', 
+        frameon=True,  # Enables the box around the legend
+        fancybox=True,  # Optional: Disable rounded corners
+        edgecolor='black',  # Set the edge color of the box
+        facecolor='white',   # Set the background color of the box
+        handlelength=0.75,  # Adjust the length of the legend handles
+        bbox_to_anchor=(1.5, 1),  # Adjusted to place the legend within the plot area
+        fontsize=14,  # Adjust font size for better readability
+    )
+    #plt.gca().add_artist(legend)  # Add the legend to the plot
+    ax.set_xlim([-90, 40])
+    ax.set_ylim([0, 1.1])
 
 def plot_tau_h(ax, v_values):
     """Plots the tau_h curve."""
@@ -69,7 +90,7 @@ def plot_tau_h(ax, v_values):
     ax.set_xlabel(r"V (mV)")
     #ax.legend(loc='center right', ncol=1) # Adjusted ncol for single legend item
 
-def plot_sigmoid(ax):
+def plot_sigmoid(ax, legend_ax):
     """Main function to generate and save the plot."""
     dhifallah_wt, dhifallah_mut = load_data(DHIFALLAH_WT_DATA_PATH, DHIFALLAH_MUT_DATA_PATH)
 
@@ -82,7 +103,7 @@ def plot_sigmoid(ax):
     
     ax.spines[['right', 'top']].set_visible(False)
 
-    plot_h_infinity(ax, v_values, dhifallah_wt, dhifallah_mut)
+    plot_h_infinity(ax, legend_ax, v_values, dhifallah_wt, dhifallah_mut)
     #plot_tau_h(ax[1], v_values)
 
     plt.tight_layout(rect=[0, 0, 0.85, 1]) # Adjust layout to make space for the legend of the top plot
