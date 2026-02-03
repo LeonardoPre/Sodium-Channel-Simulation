@@ -7,3 +7,13 @@ output_wang/*
 output_wang_cressman/*
 *.DS_Store
 *autosave*
+
+# Simulation Outputs
+ouput_cressman/
+ouput_wang/
+py/output/
+
+# Python pickles and data
+*.pickle
+*.npy
+*.h5
